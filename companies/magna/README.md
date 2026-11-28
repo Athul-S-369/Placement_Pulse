@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Troy, MI, Grand Rapids, MI, Oakville, ON, Canada, Auburn Hills, MI, Newmarket, ON, Canada
+- **Locations:** Vaughan, ON, Canada, Newmarket, ON, Canada, Troy, MI, Auburn Hills, MI, Oakville, ON, Canada
 
 ## Current Opportunities
 

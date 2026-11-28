@@ -6,9 +6,9 @@
 
 **India's open-source aggregator for software internships, fresher jobs,<br>hackathons, fellowships, and placement opportunities.**
 
-[![Opportunities](https://img.shields.io/badge/Opportunities-3235-0d1117?style=flat-square&labelColor=0d1117&color=c9a84c)](#active-opportunities)
-[![Active](https://img.shields.io/badge/Active-2589-0d1117?style=flat-square&labelColor=0d1117&color=10b981)](#active-opportunities)
-[![Companies](https://img.shields.io/badge/Companies-2472-0d1117?style=flat-square&labelColor=0d1117&color=3b82f6)](#companies)
+[![Opportunities](https://img.shields.io/badge/Opportunities-3236-0d1117?style=flat-square&labelColor=0d1117&color=c9a84c)](#active-opportunities)
+[![Active](https://img.shields.io/badge/Active-2590-0d1117?style=flat-square&labelColor=0d1117&color=10b981)](#active-opportunities)
+[![Companies](https://img.shields.io/badge/Companies-2473-0d1117?style=flat-square&labelColor=0d1117&color=3b82f6)](#companies)
 [![India Only](https://img.shields.io/badge/India-Only-0d1117?style=flat-square&labelColor=FF9933&color=138808)](#)
 [![Updated](https://img.shields.io/badge/Updated-Nov%2028%202026-0d1117?style=flat-square&labelColor=0d1117&color=64748b)](#)
 
@@ -37,9 +37,9 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 
 ## Latest Run
 
-**November 28, 2026** &nbsp;—&nbsp; **90** Fresher Job &nbsp;·&nbsp; **83** Internship &nbsp;·&nbsp; **6** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
+**November 28, 2026** &nbsp;—&nbsp; **90** Fresher Job &nbsp;·&nbsp; **83** Internship &nbsp;·&nbsp; **8** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
 
-**185 opportunities** added or updated in the latest run (November 28, 2026).
+**187 opportunities** added or updated in the latest run (November 28, 2026).
 
 | Role | Company | Location | Category | Mode | Deadline |
 |------|---------|----------|----------|------|----------|
@@ -135,12 +135,14 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Data Engineer](https://apply.workable.com/neurohire-dot-a-i/j/C81E83EEFA/apply) | neurohire.ai | Remote in Canada | Fresher Job | Remote | — |
 | [C++ Developer](https://job-boards.eu.greenhouse.io/thinkcellsoftware/jobs/4844280101) | think-cell | Remote in UK | Fresher Job | Remote | — |
 | [AI Tutor – Estonian](https://job-boards.greenhouse.io/xai/jobs/5270902007) | xAI | Remote in USA, Remote in  | Fresher Job | Remote | — |
+| [Apwa Inter College General Knowledge Quiz 2026](https://unstop.com/quiz/apwa-inter-college-general-knowledge-quiz-2026-apwa-govt-degree-college-for-women-1832649) | APWA Govt Degree College for | India | Hackathon | Onsite | 2026-12-12 |
 | [NullOrigin: Beyond the Earth CTF | CyberHX International Spa...](https://unstop.com/hackathons/nullorigin-beyond-the-earth-ctf-cyberhx-international-space-cybersecurity-challenge-2027-cyber-hx-1832268) | Cyber HX | India | Hackathon | Onsite | 2027-01-31 |
 | [Cadenza Pe Bawaal: Sophisticated music meets full on desi en...](https://unstop.com/events/cadenza-pe-bawaal-sophisticated-music-meets-full-on-desi-energy-konflux-2026-musicverse-one-universe-infinite-sou-1828044) | ICFAI Business School (IBS), | India | Hackathon | Onsite | 2026-12-13 |
 | [Campus Ambassador | Chaos '27](https://unstop.com/events/campus-ambassador-chaos-27-chaos-2027-iim-ahmedabad-iim-ahmedabad-1832022) | Indian Institute of Manageme | India | Hackathon | Onsite | 2026-12-01 |
-| [Frame 2 Frame](https://unstop.com/events/frame-2-frame-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1832364) | Indian Institute of Manageme | India | Hackathon | Onsite | 2026-12-19 |
+| [Consultopia: A Consulting Utopia](https://unstop.com/competitions/consultopia-a-consulting-utopia-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1832408) | Indian Institute of Manageme | India | Hackathon | Onsite | 2026-12-17 |
+| [Paramarsh](https://unstop.com/competitions/paramarsh--1832346) | Indian Institute of Manageme | India | Hackathon | Onsite | 2026-12-05 |
 | [Indian Macro Prediction Challenge](https://unstop.com/competitions/indian-macro-prediction-challenge-indiastox-1832352) | Indiastox | India | Hackathon | Onsite | 2026-12-05 |
-| [Opniscient 2026 - The Operations Management Challenge](https://unstop.com/competitions/opniscient-2026-the-operations-management-challenge-opsession-trilogy-2026-mdi-1831013) | Management Development Insti | India | Hackathon | Onsite | 2026-12-13 |
+| [Full Stack Python + AI Free Workshop in Hyderabad – React JS...](https://unstop.com/workshops-webinars/full-stack-python-ai-free-workshop-in-hyderabad-react-js-angular-js-aws-dsa-gen-ai-quality-thought-1832370) | Quality Thought | India | Hackathon | Onsite | 2026-11-29 |
 | [Software Engineer Intern](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217) | Acuity Insurance | Remote in USA, Sheboygan, | Internship | Remote | — |
 | [Careers at Adobe](https://careers.adobe.com/us/en/) | Adobe | India | Internship | Onsite | — |
 | [Hardware Engineer Intern - Product Lifecycle Engineering](https://allegion.wd5.myworkdayjobs.com/careers/job/Indianapolis-IN---Hague-Rd/Summer-Intern---Hardware-Engineering---Indianapolis--Indiana_JR37467-1) | Allegion | Indianapolis, IN | Internship | Onsite | — |
@@ -234,7 +236,7 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 ## Active Opportunities
 
 The 50 most recently added active opportunities across all categories.
-[View all 3235 on the website.](https://athul-s-369.github.io/Placement_Pulse)
+[View all 3236 on the website.](https://athul-s-369.github.io/Placement_Pulse)
 
 | Role | Company | Location | Category | Mode | Deadline |
 |------|---------|----------|----------|------|----------|
@@ -249,6 +251,7 @@ The 50 most recently added active opportunities across all categories.
 | [Frame 2 Frame](https://unstop.com/events/frame-2-frame-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1832364) | Indian Institute of Manageme | India | Hackathon | Onsite | 2026-12-19 |
 | [NullOrigin: Beyond the Earth CTF | CyberHX International Spa...](https://unstop.com/hackathons/nullorigin-beyond-the-earth-ctf-cyberhx-international-space-cybersecurity-challenge-2027-cyber-hx-1832268) | Cyber HX | India | Hackathon | Onsite | 2027-01-31 |
 | [Cadenza Pe Bawaal: Sophisticated music meets full on desi en...](https://unstop.com/events/cadenza-pe-bawaal-sophisticated-music-meets-full-on-desi-energy-konflux-2026-musicverse-one-universe-infinite-sou-1828044) | ICFAI Business School (IBS), | India | Hackathon | Onsite | 2026-12-13 |
+| [Apwa Inter College General Knowledge Quiz 2026](https://unstop.com/quiz/apwa-inter-college-general-knowledge-quiz-2026-apwa-govt-degree-college-for-women-1832649) | APWA Govt Degree College for | India | Hackathon | Onsite | 2026-12-12 |
 | [Tech Eximius 3.0](https://unstop.com/hackathons/tech-eximius-30-tech-circle-1829321) | Tech Circle | India | Hackathon | Onsite | 2027-02-03 |
 | [Junior Full Stack AI Engineer](https://mogo.applytojob.com/apply/yLhCvCiypq/Junior-Full-Stack-AI-Engineer) | Orion Digital | Remote in Canada | Fresher Job | Remote | Open |
 | [RRB NTPC & RRB Station Master Test Series 2026](https://unstop.com/quiz/rrb-ntpc-rrb-station-master-test-series-2026-iste-student-chapter-1830610) | ISTE Student chapter | India | Hackathon | Onsite | 2026-12-11 |
@@ -287,7 +290,6 @@ The 50 most recently added active opportunities across all categories.
 | [Front-End Engineer Intern](https://hq-lifeway.icims.com/jobs/27216/job?mobile=true&needsRedirect=false) | Lifeway | Nashville, TN, Remote in  | Internship | Remote | Open |
 | [Product Engineering Intern](https://apply.workable.com/blueprint-health/j/6C902886A5/apply) | Blueprint AI (Mental Health) | Remote in USA | Internship | Remote | Open |
 | [Kshitij '26 - The Case Study Competition](https://unstop.com/competitions/kshitij-26-the-case-study-competition-xim-university-bhubaneswar-1806010) | XIM University, Bhubaneswar | India | Hackathon | Onsite | 2026-12-12 |
-| [OpenVerse '26](https://unstop.com/hackathons/openverse-26-campus-code-1821473) | Campus Code | India | Hackathon | Onsite | 2027-01-01 |
 
 ---
 
@@ -297,7 +299,7 @@ The 50 most recently added active opportunities across all categories.
 |----------|-------|
 | [Fresher Job](categories/fresher-job/) | 1500 |
 | [Internship](categories/internship/) | 942 |
-| [Hackathon](categories/hackathon/) | 787 |
+| [Hackathon](categories/hackathon/) | 788 |
 | [Open Source Program](categories/open-source-program/) | 2 |
 | [Fellowship](categories/fellowship/) | 2 |
 | [Student Ambassador](categories/student-ambassador/) | 2 |
@@ -347,6 +349,6 @@ The 50 most recently added active opportunities across all categories.
 
 <sub>Open-source &nbsp;·&nbsp; No paid APIs &nbsp;·&nbsp; 100% free &nbsp;·&nbsp; Built for Indian students</sub>
 
-<sub>Last generated: 2026-11-28 17:08 UTC</sub>
+<sub>Last generated: 2026-11-28 22:35 UTC</sub>
 
 </div>

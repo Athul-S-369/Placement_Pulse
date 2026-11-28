@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** California City, CA, Traverse City, MI, Alexandria, VA, Rochester, MI, San Antonio, TX
+- **Categories:** Fresher Job, Internship
+- **Locations:** NYC, Alexandria, VA, Jefferson City, MO, Rochester, MI, Columbus, OH
 
 ## Current Opportunities
 

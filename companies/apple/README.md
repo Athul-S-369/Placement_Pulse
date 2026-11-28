@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Gloucester, UK, Lafayette, KS, Morrisville, NC, Cambridge, MA, Beaverton, OR
+- **Categories:** Fresher Job, Internship
+- **Locations:** Santa Clara, CA, London, UK, Cambridge, UK, Welwyn Garden City, UK, Austin, TX, Waltham, MA, California
 
 ## Current Opportunities
 

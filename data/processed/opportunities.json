@@ -96923,5 +96923,36 @@
     "verification_status": "unverified",
     "is_duplicate": false,
     "duplicate_of": ""
+  },
+  {
+    "id": "954775e9440d46ca",
+    "title": "Apwa Inter College General Knowledge Quiz 2026",
+    "company": "APWA Govt Degree College for Women",
+    "company_slug": "apwa-govt-degree-college-for-women",
+    "category": "hackathon",
+    "domain_tags": [],
+    "tags": [],
+    "location": "India",
+    "work_mode": "onsite",
+    "is_india": true,
+    "apply_link": "https://unstop.com/quiz/apwa-inter-college-general-knowledge-quiz-2026-apwa-govt-degree-college-for-women-1832649",
+    "source_url": "https://unstop.com",
+    "source_name": "Unstop",
+    "date_found": "2026-11-28",
+    "date_posted": "",
+    "deadline": "2026-12-12",
+    "last_checked": "2026-11-28",
+    "batch_eligible": [
+      "2026"
+    ],
+    "experience_required": "0",
+    "skills_required": [],
+    "salary": "",
+    "stipend": "",
+    "description": "",
+    "responsibilities": [],
+    "verification_status": "unverified",
+    "is_duplicate": false,
+    "duplicate_of": ""
   }
 ]
