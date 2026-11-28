@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Manassas, VA, California City, CA, St. Louis, MO, Chicago, IL, Dublin, OH
+- **Categories:** Internship, Fresher Job
+- **Locations:** California City, CA, Traverse City, MI, Alexandria, VA, Rochester, MI, San Antonio, TX
 
 ## Current Opportunities
 

@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Cambridge, MA, Lafayette, KS, San Diego, CA, Beaverton, OR, Waltham, MA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Gloucester, UK, Lafayette, KS, Morrisville, NC, Cambridge, MA, Beaverton, OR
 
 ## Current Opportunities
 

@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Andover, MA, Huntsville, AL, Cedar Rapids, IA, Fort Wayne, IN, Remote in USA, Richardson, TX
+- **Categories:** Internship, Fresher Job
+- **Locations:** Cedar Rapids, IA, McKinney, TX, Barrie, ON, Canada, Indianapolis, IN, Remote in USA
 
 ## Current Opportunities
 

@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Sunnyvale, CA, Bastrop, TX, Redmond, WA, West Athens, CA, Bothell, WA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Bastrop, TX, West Athens, CA, Texas, Bothell, WA, Sunnyvale, CA
 
 ## Current Opportunities
 

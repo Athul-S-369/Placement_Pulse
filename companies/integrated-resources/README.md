@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Cambridge, MA, Exton, PA, Birmingham, AL, North Haven, CT, Santa Clara, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Westborough, MA, Ambler, PA, Birmingham, AL, Boston, MA, Milwaukee, WI
 
 ## Current Opportunities
 

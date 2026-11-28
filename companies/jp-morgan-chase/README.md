@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Newark, DE, Christchurch, UK, NYC, Plano, TX, Columbus, OH, Wilmington, DE, Wilmington, DE
+- **Categories:** Internship, Fresher Job
+- **Locations:** Christchurch, UK, Plano, TX, Columbus, OH, Wilmington, DE, NYC, London, UK, Newark, DE
 
 ## Current Opportunities
 
