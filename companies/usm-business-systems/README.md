@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** NYC, Washington, DC, Alexandria, VA, Chicago, IL, Chantilly, VA
+- **Locations:** Jefferson City, MO, California City, CA, St. Louis, MO, Southfield, MI, Baltimore, MD
 
 ## Current Opportunities
 

@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Cupertino, CA, Gloucester, UK, San Diego, CA, Seattle, WA, California
+- **Locations:** London, UK, Beaverton, OR, SF, Seattle, WA, Morrisville, NC
 
 ## Current Opportunities
 

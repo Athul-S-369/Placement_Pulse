@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Exton, PA, Westborough, MA, Hickory, NC, Boston, MA, Santa Clara, CA
+- **Locations:** Boston, MA, Birmingham, AL, Elmira, NY, Westborough, MA, Ambler, PA
 
 ## Current Opportunities
 

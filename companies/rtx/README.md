@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Remote in USA, Fort Wayne, IN, Andover, MA, Barrie, ON, Canada, McKinney, TX
+- **Locations:** Cedar Rapids, IA, Barrie, ON, Canada, Andover, MA, McKinney, TX, Indianapolis, IN
 
 ## Current Opportunities
 
