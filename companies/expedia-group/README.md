@@ -1,11 +1,11 @@
 # 🏢 Expedia Group
 
-**4 active opportunities** | **4 total tracked** | *Last updated: 2026-11-28*
+**4 active opportunities** | **4 total tracked** | *Last updated: 2026-11-29*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Seattle, WA, Austin, TX, San Jose, CA, Remote / Various, Montreal, QC, Canada, London, UK
+- **Categories:** Internship, Fresher Job
+- **Locations:** Montreal, QC, Canada, Remote / Various, Seattle, WA, Austin, TX, San Jose, CA, London, UK
 
 ## Current Opportunities
 

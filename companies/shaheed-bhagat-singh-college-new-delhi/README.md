@@ -1,6 +1,6 @@
 # 🏢 Shaheed Bhagat Singh College, New Delhi
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-11-28*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-11-29*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Brand Swap](https://unstop.com/competitions/brand-swap-utkarsh-the-business-arena-shaheed-bhagat-singh-college-new-delhi-1819762) | Shaheed Bhagat Singh College, New Delhi | India | 🏢 Onsite | — | 2026-11-28 | Unstop |
 
 ## 📖 Interview Preparation
 

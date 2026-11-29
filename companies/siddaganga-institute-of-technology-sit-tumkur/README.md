@@ -1,6 +1,6 @@
 # 🏢 Siddaganga Institute of Technology (SIT), Tumkur
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-11-28*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-11-29*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Wie Code 2K26](https://unstop.com/hackathons/wie-code-2k26-siddaganga-institute-of-technology-sit-tumkur-1817696) | Siddaganga Institute of Technology (SIT), Tumkur | India | 🏢 Onsite | — | 2026-11-28 | Unstop |
 
 ## 📖 Interview Preparation
 

@@ -1,11 +1,11 @@
 # 🏢 Akima
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-11-28*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-11-29*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Oklahoma City, OK, Huntsville, AL
+- **Categories:** Internship, Fresher Job
+- **Locations:** Huntsville, AL, Oklahoma City, OK
 
 ## Current Opportunities
 

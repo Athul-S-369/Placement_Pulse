@@ -1,11 +1,11 @@
 # 🏢 GE Vernova
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-11-28*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-11-29*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Remote in USA, Schenectady, NY, Greenville, SC, Bengaluru, Karnataka, India, Remote in USA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Greenville, SC, Bengaluru, Karnataka, India, Remote in USA, Remote in USA, Schenectady, NY
 
 ## Current Opportunities
 

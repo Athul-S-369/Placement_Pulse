@@ -1,6 +1,6 @@
 # 🏢 CookieSensei Labs
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-11-28*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-11-29*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Ai-Powered Website Development Workshop](https://unstop.com/workshops-webinars/idea-to-a-live-website-cookiesensei-labs-1824952) | CookieSensei Labs | India | 🏢 Onsite | — | 2026-11-28 | Unstop |
 
 ## 📖 Interview Preparation
 

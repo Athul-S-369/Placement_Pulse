@@ -1,6 +1,6 @@
 # 🏢 Ditto Insurance
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-11-28*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-11-29*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Ditto by Finshots Strategy Sprint: Season 1](https://unstop.com/competitions/ditto-by-finshots-strategy-sprint-season-1-ditto-insurance-1808031) | Ditto Insurance | India | 🏢 Onsite | — | 2026-11-28 | Unstop |
 
 ## 📖 Interview Preparation
 

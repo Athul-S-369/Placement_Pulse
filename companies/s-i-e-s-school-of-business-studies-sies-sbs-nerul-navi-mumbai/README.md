@@ -1,6 +1,6 @@
 # 🏢 S.I.E.S School of Business Studies (SIES SBS), Nerul, Navi Mumbai
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-11-28*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-11-29*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [ADMAD 2026 — Inter-Collegiate Advertising & Creativity Competition](https://unstop.com/competitions/admad-2026-inter-collegiate-advertising-creativity-competition-sies-nerul-college-of-arts-science-and-comme-1811050) | S.I.E.S School of Business Studies (SIES SBS), Nerul, Navi Mumbai | India | 🏢 Onsite | — | 2026-11-28 | Unstop |
 
 ## 📖 Interview Preparation
 

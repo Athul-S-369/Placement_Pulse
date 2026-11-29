@@ -1,11 +1,11 @@
 # 🏢 Jobs for Humanity
 
-**8 active opportunities** | **8 total tracked** | *Last updated: 2026-11-28*
+**8 active opportunities** | **8 total tracked** | *Last updated: 2026-11-29*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Whiteley, UK, Cardiff, UK, Cambridge, UK, Philadelphia, PA, Bakersfield, CA, Kansas City, MO
+- **Categories:** Internship, Fresher Job
+- **Locations:** Whiteley, UK, Cardiff, UK, Bakersfield, CA, Philadelphia, PA, Pasadena, CA, Kansas City, MO
 
 ## Current Opportunities
 
