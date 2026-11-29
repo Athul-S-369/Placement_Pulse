@@ -6,9 +6,9 @@
 
 **India's open-source aggregator for software internships, fresher jobs,<br>hackathons, fellowships, and placement opportunities.**
 
-[![Opportunities](https://img.shields.io/badge/Opportunities-3237-0d1117?style=flat-square&labelColor=0d1117&color=c9a84c)](#active-opportunities)
-[![Active](https://img.shields.io/badge/Active-2582-0d1117?style=flat-square&labelColor=0d1117&color=10b981)](#active-opportunities)
-[![Companies](https://img.shields.io/badge/Companies-2474-0d1117?style=flat-square&labelColor=0d1117&color=3b82f6)](#companies)
+[![Opportunities](https://img.shields.io/badge/Opportunities-3238-0d1117?style=flat-square&labelColor=0d1117&color=c9a84c)](#active-opportunities)
+[![Active](https://img.shields.io/badge/Active-2583-0d1117?style=flat-square&labelColor=0d1117&color=10b981)](#active-opportunities)
+[![Companies](https://img.shields.io/badge/Companies-2475-0d1117?style=flat-square&labelColor=0d1117&color=3b82f6)](#companies)
 [![India Only](https://img.shields.io/badge/India-Only-0d1117?style=flat-square&labelColor=FF9933&color=138808)](#)
 [![Updated](https://img.shields.io/badge/Updated-Nov%2029%202026-0d1117?style=flat-square&labelColor=0d1117&color=64748b)](#)
 
@@ -37,9 +37,9 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 
 ## Latest Run
 
-**November 29, 2026** &nbsp;—&nbsp; **89** Fresher Job &nbsp;·&nbsp; **85** Internship &nbsp;·&nbsp; **7** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
+**November 29, 2026** &nbsp;—&nbsp; **90** Fresher Job &nbsp;·&nbsp; **84** Internship &nbsp;·&nbsp; **3** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
 
-**187 opportunities** added or updated in the latest run (November 29, 2026).
+**183 opportunities** added or updated in the latest run (November 29, 2026).
 
 | Role | Company | Location | Category | Mode | Deadline |
 |------|---------|----------|----------|------|----------|
@@ -123,6 +123,7 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Applications Development Associate](https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/IN---TDC-1-IN110/Applications-Devt-Associate_R25029948) | United Parcel Service (UPS) | Indiana | Fresher Job | Onsite | — |
 | [Forensic Regulatory Data Analyst](https://apply.workable.com/utilisave-llc-1/j/9ED27658CC/apply) | UtiliSave | Remote in USA | Fresher Job | Remote | — |
 | [Embedded Firmware Engineer](https://karman.applytojob.com/apply/ZATv9CJjd9/Embedded-Firmware-Engineer) | Utilidata | Remote in USA | Fresher Job | Remote | — |
+| [Flexport (YC W14) Is Hiring in Indonesia, India, and Thailan...](https://www.flexport.com/company/careers/) | Various | India | Fresher Job | Onsite | — |
 | [Development Engineer - Software Engineering/AI Track](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Indianapolis-IN-USA/Early-Careers-Rotational-Program-Development-Engineer---Software-Engineering-AI-Track_260004983-1) | Viavi Solutions | Indianapolis, IN | Fresher Job | Onsite | — |
 | [Data Annotation Specialist - Object Detection](https://apply.workable.com/volga-partners/j/6371769632/apply) | Volga Partners | Remote in USA | Fresher Job | Remote | — |
 | [Junior Software Developer](https://wellhealthtechnologiescorp.applytojob.com/apply/URnVV0S4yQ/Junior-Software-Developer) | WELLSTAR Technologies | Remote in Canada | Fresher Job | Remote | — |
@@ -134,13 +135,9 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Data Engineer](https://apply.workable.com/neurohire-dot-a-i/j/C81E83EEFA/apply) | neurohire.ai | Remote in Canada | Fresher Job | Remote | — |
 | [C++ Developer](https://job-boards.eu.greenhouse.io/thinkcellsoftware/jobs/4844280101) | think-cell | Remote in UK | Fresher Job | Remote | — |
 | [AI Tutor – Estonian](https://job-boards.greenhouse.io/xai/jobs/5270902007) | xAI | Remote in USA, Remote in  | Fresher Job | Remote | — |
-| [Apwa Inter College General Knowledge Quiz 2026](https://unstop.com/quiz/apwa-inter-college-general-knowledge-quiz-2026-apwa-govt-degree-college-for-women-1832649) | APWA Govt Degree College for | India | Hackathon | Onsite | 2026-12-12 |
-| [Cadenza Pe Bawaal: Sophisticated music meets full on desi en...](https://unstop.com/events/cadenza-pe-bawaal-sophisticated-music-meets-full-on-desi-energy-konflux-2026-musicverse-one-universe-infinite-sou-1828044) | ICFAI Business School (IBS), | India | Hackathon | Onsite | 2026-12-13 |
-| [Campus Ambassador | Chaos '27](https://unstop.com/events/campus-ambassador-chaos-27-chaos-2027-iim-ahmedabad-iim-ahmedabad-1832022) | Indian Institute of Manageme | India | Hackathon | Onsite | 2026-12-01 |
-| [Consultopia: A Consulting Utopia](https://unstop.com/competitions/consultopia-a-consulting-utopia-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1832408) | Indian Institute of Manageme | India | Hackathon | Onsite | 2026-12-17 |
-| [Indian Macro Prediction Challenge](https://unstop.com/competitions/indian-macro-prediction-challenge-indiastox-1832352) | Indiastox | India | Hackathon | Onsite | 2026-12-05 |
-| [Beyond The Frame - Reel Making Competition](https://unstop.com/competitions/beyond-the-frame-reel-making-competition-e-summit26-lnct-group-of-colleges-bhopal-madhya-pradesh-1833607) | LNCT Group of Colleges, Bhop | India | Hackathon | Onsite | 2026-12-25 |
-| [OfEd GATE CS & IT Free Mock Test 2026](https://unstop.com/quiz/ofed-gate-cs-it-free-mock-test-2026-ofpeople-foundation-1833848) | Ofpeople Foundation | India | Hackathon | Onsite | 2026-12-13 |
+| [Air to Action](https://unstop.com/competitions/air-to-action-guru-tegh-bahadur-institute-of-technology-gtbit-new-delhi-1834157) | Guru Tegh Bahadur Institute  | India | Hackathon | Onsite | 2026-12-02 |
+| [Playground Battle: The Maths Shooter Contest](https://unstop.com/competitions/playground-battle-the-maths-shooter-contest-mind-race-1834396) | Mind Race | India | Hackathon | Onsite | 2026-12-06 |
+| [Coffee with SIBM | Edition 21 | Bengaluru | 9th Dec](https://unstop.com/workshops-webinars/coffee-with-sibm-edition-21-bengaluru-coffee-with-sibm-edition-21-sibm-pune-1833926) | Symbiosis Institute of Busin | India | Hackathon | Onsite | 2026-12-09 |
 | [Software Engineer Intern](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217) | Acuity Insurance | Remote in USA, Sheboygan, | Internship | Remote | — |
 | [Careers at Adobe](https://careers.adobe.com/us/en/) | Adobe | India | Internship | Onsite | — |
 | [Hardware Engineer Intern - Product Lifecycle Engineering](https://allegion.wd5.myworkdayjobs.com/careers/job/Indianapolis-IN---Hague-Rd/Summer-Intern---Hardware-Engineering---Indianapolis--Indiana_JR37467-1) | Allegion | Indianapolis, IN | Internship | Onsite | — |
@@ -224,7 +221,6 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Product Data Management Intern](https://whitecap.wd1.myworkdayjobs.com/careers/job/Corporate-Intern---Product-Data-Management_WCJR-036650) | White Cap Supply Holdings | Remote in USA | Internship | Remote | — |
 | [Data Engineer Intern](https://job-boards.greenhouse.io/wurljobs/jobs/4731130006) | Wurl | Remote in USA | Internship | Remote | — |
 | [Research Engineer Intern - AI Systems](https://jobs.ashbyhq.com/yotta/09821a51-fbe6-42a7-a566-0d2b5d40fae3/application?embed=true) | Yotta Labs | Remote in USA, Remote in  | Internship | Remote | — |
-| [Software Development Engineer Intern](https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Seattle-WA-2nd-Ave/Software-Development-Engineer---Intern_P751630) | Zillow | Seattle, WA, Remote in US | Internship | Remote | — |
 | [Software Data Engineer Intern](https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1) | iA | Indianapolis, IN | Internship | Onsite | — |
 | [Google Summer of Code](https://summerofcode.withgoogle.com/) | Google | Remote | Open Source Program | Remote | 2026-04-08 |
 | [Linux Foundation Mentorship Program](https://mentorship.lfx.linuxfoundation.org/) | Linux Foundation | Remote | Open Source Program | Remote | — |
@@ -236,11 +232,12 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 ## Active Opportunities
 
 The 50 most recently added active opportunities across all categories.
-[View all 3237 on the website.](https://athul-s-369.github.io/Placement_Pulse)
+[View all 3238 on the website.](https://athul-s-369.github.io/Placement_Pulse)
 
 | Role | Company | Location | Category | Mode | Deadline |
 |------|---------|----------|----------|------|----------|
 | [OfEd GATE CS & IT Free Mock Test 2026](https://unstop.com/quiz/ofed-gate-cs-it-free-mock-test-2026-ofpeople-foundation-1833848) | Ofpeople Foundation | India | Hackathon | Onsite | 2026-12-13 |
+| [Playground Battle: The Maths Shooter Contest](https://unstop.com/competitions/playground-battle-the-maths-shooter-contest-mind-race-1834396) | Mind Race | India | Hackathon | Onsite | 2026-12-06 |
 | [Associate Software Engineer](https://apply.workable.com/hirehawk/j/E300AE4F78/apply) | HireHawk | Remote in USA | Fresher Job | Remote | Open |
 | [Imagica Build: AI Innovation & Product Building Challenge](https://unstop.com/competitions/imagica-build-ai-innovation-product-building-challenge-httpsbuildimagicacoin-imagica-1830594) | Imagica | India | Hackathon | Onsite | 2026-12-31 |
 | [Service Data and Analytics Intern](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Indianapolis/XMLNAME-2027-Summer-Intern---Service-Data-and-Analytics_202611-129686) | Roche | Indianapolis, IN | Internship | Onsite | Open |
@@ -289,7 +286,6 @@ The 50 most recently added active opportunities across all categories.
 | [Summer Internship - Business Intelligence](https://hq-lifeway.icims.com/jobs/27218/job?mobile=true&needsRedirect=false) | Lifeway | Remote in USA | Internship | Remote | Open |
 | [Front-End Engineer Intern](https://hq-lifeway.icims.com/jobs/27216/job?mobile=true&needsRedirect=false) | Lifeway | Nashville, TN, Remote in  | Internship | Remote | Open |
 | [Product Engineering Intern](https://apply.workable.com/blueprint-health/j/6C902886A5/apply) | Blueprint AI (Mental Health) | Remote in USA | Internship | Remote | Open |
-| [Kshitij '26 - The Case Study Competition](https://unstop.com/competitions/kshitij-26-the-case-study-competition-xim-university-bhubaneswar-1806010) | XIM University, Bhubaneswar | India | Hackathon | Onsite | 2026-12-12 |
 
 ---
 
@@ -299,7 +295,7 @@ The 50 most recently added active opportunities across all categories.
 |----------|-------|
 | [Fresher Job](categories/fresher-job/) | 1500 |
 | [Internship](categories/internship/) | 942 |
-| [Hackathon](categories/hackathon/) | 789 |
+| [Hackathon](categories/hackathon/) | 790 |
 | [Open Source Program](categories/open-source-program/) | 2 |
 | [Fellowship](categories/fellowship/) | 2 |
 | [Student Ambassador](categories/student-ambassador/) | 2 |
@@ -349,6 +345,6 @@ The 50 most recently added active opportunities across all categories.
 
 <sub>Open-source &nbsp;·&nbsp; No paid APIs &nbsp;·&nbsp; 100% free &nbsp;·&nbsp; Built for Indian students</sub>
 
-<sub>Last generated: 2026-11-29 07:53 UTC</sub>
+<sub>Last generated: 2026-11-29 17:07 UTC</sub>
 
 </div>

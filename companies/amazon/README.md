@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Hackathon, Fresher Job
-- **Locations:** Tennessee, Chennai, Tamil Nadu, India, Indiana, Tempe, AZ, London, UK, London, UK, Edinburgh, UK, Cambridge, UK, NYC
+- **Categories:** Fresher Job, Hackathon, Internship
+- **Locations:** Sunnyvale, CA, Tempe, AZ, Bellevue, WA, Seattle, WA, Fredericksburg, VA, Ashburn, VA, Manassas, VA, Reston, VA, Dulles, VA
 
 ## Current Opportunities
 

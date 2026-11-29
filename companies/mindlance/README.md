@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Syracuse, NY, NYC, Frisco, TX, Charlotte, NC
+- **Locations:** Frisco, TX, Syracuse, NY, Charlotte, NC, NYC
 
 ## Current Opportunities
 

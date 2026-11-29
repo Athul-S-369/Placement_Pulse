@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Alexandria, VA, Bloomington, MN, Bluemont, VA, Chicago, IL, Westminster, CO
+- **Categories:** Fresher Job, Internship
+- **Locations:** NYC, Washington, DC, Alexandria, VA, Chicago, IL, Chantilly, VA
 
 ## Current Opportunities
 

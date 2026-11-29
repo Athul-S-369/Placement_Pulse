@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Goleta, CA, Remote in USA, Fort Wayne, IN, Barrie, ON, Canada, McKinney, TX
+- **Categories:** Fresher Job, Internship
+- **Locations:** Remote in USA, Fort Wayne, IN, Andover, MA, Barrie, ON, Canada, McKinney, TX
 
 ## Current Opportunities
 
