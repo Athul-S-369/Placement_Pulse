@@ -6,11 +6,11 @@
 
 **India's open-source aggregator for software internships, fresher jobs,<br>hackathons, fellowships, and placement opportunities.**
 
-[![Opportunities](https://img.shields.io/badge/Opportunities-3240-0d1117?style=flat-square&labelColor=0d1117&color=c9a84c)](#active-opportunities)
-[![Active](https://img.shields.io/badge/Active-2585-0d1117?style=flat-square&labelColor=0d1117&color=10b981)](#active-opportunities)
-[![Companies](https://img.shields.io/badge/Companies-2477-0d1117?style=flat-square&labelColor=0d1117&color=3b82f6)](#companies)
+[![Opportunities](https://img.shields.io/badge/Opportunities-3242-0d1117?style=flat-square&labelColor=0d1117&color=c9a84c)](#active-opportunities)
+[![Active](https://img.shields.io/badge/Active-2580-0d1117?style=flat-square&labelColor=0d1117&color=10b981)](#active-opportunities)
+[![Companies](https://img.shields.io/badge/Companies-2479-0d1117?style=flat-square&labelColor=0d1117&color=3b82f6)](#companies)
 [![India Only](https://img.shields.io/badge/India-Only-0d1117?style=flat-square&labelColor=FF9933&color=138808)](#)
-[![Updated](https://img.shields.io/badge/Updated-Nov%2029%202026-0d1117?style=flat-square&labelColor=0d1117&color=64748b)](#)
+[![Updated](https://img.shields.io/badge/Updated-Nov%2030%202026-0d1117?style=flat-square&labelColor=0d1117&color=64748b)](#)
 
 [Latest Run](#latest-run) &nbsp;·&nbsp;
 [Active Opportunities](#active-opportunities) &nbsp;·&nbsp;
@@ -37,9 +37,9 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 
 ## Latest Run
 
-**November 29, 2026** &nbsp;—&nbsp; **89** Fresher Job &nbsp;·&nbsp; **82** Internship &nbsp;·&nbsp; **9** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
+**November 30, 2026** &nbsp;—&nbsp; **90** Fresher Job &nbsp;·&nbsp; **82** Internship &nbsp;·&nbsp; **7** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
 
-**186 opportunities** added or updated in the latest run (November 29, 2026).
+**185 opportunities** added or updated in the latest run (November 30, 2026).
 
 | Role | Company | Location | Category | Mode | Deadline |
 |------|---------|----------|----------|------|----------|
@@ -123,6 +123,7 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Applications Development Associate](https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/IN---TDC-1-IN110/Applications-Devt-Associate_R25029948) | United Parcel Service (UPS) | Indiana | Fresher Job | Onsite | — |
 | [Forensic Regulatory Data Analyst](https://apply.workable.com/utilisave-llc-1/j/9ED27658CC/apply) | UtiliSave | Remote in USA | Fresher Job | Remote | — |
 | [Embedded Firmware Engineer](https://karman.applytojob.com/apply/ZATv9CJjd9/Embedded-Firmware-Engineer) | Utilidata | Remote in USA | Fresher Job | Remote | — |
+| [Flexport (YC W14) Is Hiring in Indonesia, India, and Thailan...](https://www.flexport.com/company/careers/) | Various | India | Fresher Job | Onsite | — |
 | [Development Engineer - Software Engineering/AI Track](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Indianapolis-IN-USA/Early-Careers-Rotational-Program-Development-Engineer---Software-Engineering-AI-Track_260004983-1) | Viavi Solutions | Indianapolis, IN | Fresher Job | Onsite | — |
 | [Data Annotation Specialist - Object Detection](https://apply.workable.com/volga-partners/j/6371769632/apply) | Volga Partners | Remote in USA | Fresher Job | Remote | — |
 | [Junior Software Developer](https://wellhealthtechnologiescorp.applytojob.com/apply/URnVV0S4yQ/Junior-Software-Developer) | WELLSTAR Technologies | Remote in Canada | Fresher Job | Remote | — |
@@ -134,15 +135,13 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Data Engineer](https://apply.workable.com/neurohire-dot-a-i/j/C81E83EEFA/apply) | neurohire.ai | Remote in Canada | Fresher Job | Remote | — |
 | [C++ Developer](https://job-boards.eu.greenhouse.io/thinkcellsoftware/jobs/4844280101) | think-cell | Remote in UK | Fresher Job | Remote | — |
 | [AI Tutor – Estonian](https://job-boards.greenhouse.io/xai/jobs/5270902007) | xAI | Remote in USA, Remote in  | Fresher Job | Remote | — |
-| [Air to Action](https://unstop.com/competitions/air-to-action-guru-tegh-bahadur-institute-of-technology-gtbit-new-delhi-1834157) | Guru Tegh Bahadur Institute  | India | Hackathon | Onsite | 2026-12-02 |
-| [NOC Zero: Learn. Build. Fix.](https://unstop.com/hackathons/noc-zero-learn-build-fix-iitm-1834785) | IITM | India | Hackathon | Onsite | 2027-01-04 |
-| [ROBOTICS](https://unstop.com/workshops-webinars/robotics-iit-madras-1834123) | Indian Institute of Technolo | India | Hackathon | Onsite | 2027-01-06 |
-| [Playground Battle: The Maths Shooter Contest](https://unstop.com/competitions/playground-battle-the-maths-shooter-contest-mind-race-1834396) | Mind Race | India | Hackathon | Onsite | 2026-12-06 |
-| [AI Won't Replace You. But Someone Using AI Will](https://unstop.com/workshops-webinars/ai-wont-replace-you-but-someone-using-ai-will-noobsync-innovations-1834807) | NoobSync Innovations | India | Hackathon | Onsite | 2026-12-05 |
+| [Kumbh](https://unstop.com/competitions/kumbh-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1832571) | Indian Institute of Manageme | India | Hackathon | Onsite | 2026-12-17 |
+| [Mind Race Winter Championship 2026](https://unstop.com/competitions/mind-race-winter-championship-2026-mind-race-1835347) | Mind Race | India | Hackathon | Onsite | 2026-12-19 |
 | [Q-SPARK 2.0 – 30-Day Online Quantum Computing Bootcamp](https://unstop.com/workshops-webinars/q-spark-20-30-day-online-quantum-computing-bootcamp-project-q-research-services-community-1834881) | PROJECT-Q Research Services  | India | Hackathon | Onsite | 2026-12-13 |
-| [Coffee with SIBM | Edition 21 | Bengaluru | 9th Dec](https://unstop.com/workshops-webinars/coffee-with-sibm-edition-21-bengaluru-coffee-with-sibm-edition-21-sibm-pune-1833926) | Symbiosis Institute of Busin | India | Hackathon | Onsite | 2026-12-09 |
-| [From Coding Practice to Job Offer: Mastering the Software En...](https://unstop.com/workshops-webinars/from-coding-practice-to-job-offer-mastering-the-software-engineering-interview-techbairn-1834576) | TechBairn | India | Hackathon | Onsite | 2026-12-17 |
-| [Are You Interview-Ready? A Practical Guide to Cracking Tech ...](https://unstop.com/workshops-webinars/are-you-interview-ready-a-practical-guide-to-cracking-tech-interviews-techbairn-research-1834575) | TechBairn Research | India | Hackathon | Onsite | 2026-12-17 |
+| [Vishleshan: Call for Articles](https://unstop.com/competitions/vishleshan-call-for-articles-symbiosis-college-of-arts-commerce-scac-pune-1834166) | Symbiosis College of Arts &  | India | Hackathon | Onsite | 2027-01-04 |
+| [Synovate: Business Plan Competiton 2026](https://unstop.com/competitions/synovate-business-plan-competiton-2026-symbiosis-school-of-banking-and-finance-ssbf-maharastra-1832573) | Symbiosis School of Banking  | India | Hackathon | Onsite | 2026-12-18 |
+| [Global Equity Investing Competition Season 5](https://unstop.com/competitions/global-equity-investing-competition-season-5-valuation-master-class-boot-camp-1828018) | Valuation Master Class Boot  | India | Hackathon | Onsite | 2027-01-04 |
+| [Whosthat360 National Talent Hunt for Content Creators](https://unstop.com/competitions/crp-whosthat360-national-talent-hunt-for-content-creators-whosthat360-1830428) | Whosthat360 | India | Hackathon | Onsite | 2026-12-06 |
 | [Software Engineer Intern](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217) | Acuity Insurance | Remote in USA, Sheboygan, | Internship | Remote | — |
 | [Careers at Adobe](https://careers.adobe.com/us/en/) | Adobe | India | Internship | Onsite | — |
 | [Hardware Engineer Intern - Product Lifecycle Engineering](https://allegion.wd5.myworkdayjobs.com/careers/job/Indianapolis-IN---Hague-Rd/Summer-Intern---Hardware-Engineering---Indianapolis--Indiana_JR37467-1) | Allegion | Indianapolis, IN | Internship | Onsite | — |
@@ -235,10 +234,12 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 ## Active Opportunities
 
 The 50 most recently added active opportunities across all categories.
-[View all 3240 on the website.](https://athul-s-369.github.io/Placement_Pulse)
+[View all 3242 on the website.](https://athul-s-369.github.io/Placement_Pulse)
 
 | Role | Company | Location | Category | Mode | Deadline |
 |------|---------|----------|----------|------|----------|
+| [Whosthat360 National Talent Hunt for Content Creators](https://unstop.com/competitions/crp-whosthat360-national-talent-hunt-for-content-creators-whosthat360-1830428) | Whosthat360 | India | Hackathon | Onsite | 2026-12-06 |
+| [Vishleshan: Call for Articles](https://unstop.com/competitions/vishleshan-call-for-articles-symbiosis-college-of-arts-commerce-scac-pune-1834166) | Symbiosis College of Arts &  | India | Hackathon | Onsite | 2027-01-04 |
 | [OfEd GATE CS & IT Free Mock Test 2026](https://unstop.com/quiz/ofed-gate-cs-it-free-mock-test-2026-ofpeople-foundation-1833848) | Ofpeople Foundation | India | Hackathon | Onsite | 2026-12-13 |
 | [Playground Battle: The Maths Shooter Contest](https://unstop.com/competitions/playground-battle-the-maths-shooter-contest-mind-race-1834396) | Mind Race | India | Hackathon | Onsite | 2026-12-06 |
 | [Q-SPARK 2.0 – 30-Day Online Quantum Computing Bootcamp](https://unstop.com/workshops-webinars/q-spark-20-30-day-online-quantum-computing-bootcamp-project-q-research-services-community-1834881) | PROJECT-Q Research Services  | India | Hackathon | Onsite | 2026-12-13 |
@@ -262,7 +263,6 @@ The 50 most recently added active opportunities across all categories.
 | [Craft N Code Andhra Pradesh](https://unstop.com/hackathons/craft-n-code-andhra-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831381) | International Institute of I | India | Hackathon | Onsite | 2027-02-06 |
 | [2nd International Conference on Emerging Challenges and Rese...](https://unstop.com/conferences/2nd-international-conference-on-emerging-challenges-and-research-frontiers-in-digital-transformation-icecrf--1830708) | Vikrant University, Gwalior | India | Hackathon | Onsite | 2027-01-05 |
 | [AI Output Check Quiz: Find What the AI Got Wrong](https://unstop.com/quiz/ai-output-check-quiz-find-what-the-ai-got-wrong-iapqb-1827967) | IAPQB | India | Hackathon | Onsite | 2026-12-31 |
-| [Game On Night: Imagine The Impossible - Google Gemini Challe...](https://unstop.com/workshops-webinars/game-on-night-imagine-the-impossible-google-gemini-challenge-vivekananda-institute-of-professional-st-1830607) | Vivekananda Institute of Pro | India | Hackathon | Onsite | 2026-11-29 |
 | [Data Engineer](https://jobs.lever.co/bluesight/8a3408a8-6909-4b66-92c1-98a5c80ba0a9/apply) | Bluesight | Remote in USA | Fresher Job | Remote | Open |
 | [Junior Software Developer](https://wellhealthtechnologiescorp.applytojob.com/apply/URnVV0S4yQ/Junior-Software-Developer) | WELLSTAR Technologies | Remote in Canada | Fresher Job | Remote | Open |
 | [UNIVION: CHRONOS DE NOVO](https://unstop.com/hackathons/univion-chronos-de-novo-sieeds-1826867) | SIEEDS | India | Hackathon | Onsite | 2027-01-16 |
@@ -284,7 +284,6 @@ The 50 most recently added active opportunities across all categories.
 | [The First Offer – Your Roadmap to an IT Career](https://unstop.com/workshops-webinars/the-first-offer-your-roadmap-to-an-it-career-fazo-academy-1827592) | Fazo Academy | India | Hackathon | Onsite | 2026-12-09 |
 | [Enigma 2.0 – 24-Hour National level Hackathon | Riet Jaipur](https://unstop.com/hackathons/enigma-20-24-hour-inter-college-hackathon-riet-jaipur-rajasthan-institute-of-engineering-and-technology-jaipu-1826269) | Rajasthan institute of engin | India | Hackathon | Onsite | 2026-12-15 |
 | [From Idea to Market: Product Thinking, User Research & Digit...](https://unstop.com/workshops-webinars/from-idea-to-market-product-thinking-user-research-digital-growth-sri-swarna-varahi-digital-innovatio-1827109) | Sri Swarna Varahi Digital In | India | Hackathon | Onsite | 2026-12-09 |
-| [Qwen Developer Meetup](https://unstop.com/workshops-webinars/qwen-developer-meetup-humanoid-builder-1827125) | Humanoid Builder | India | Hackathon | Onsite | 2026-11-29 |
 | [National-Level E-Paper Presentation- Advanced Technologies f...](https://unstop.com/competitions/national-level-e-paper-presentation-advanced-technologies-for-emerging-applications-in-physics-physithon-so-1828421) | Physithon Society, Kalindi C | India | Hackathon | Onsite | 2026-12-15 |
 | [Mobile App Club Powered By ISTE - Neural Drift '26](https://unstop.com/quiz/mobile-app-club-powered-by-iste-neural-drift-26-mkumarasamy-college-of-engineering-mkce-karur-tamil-nadu-1828461) | M.Kumarasamy College of Engi | India | Hackathon | Onsite | 2026-12-26 |
 | [National Finance Olympiad 2027](https://unstop.com/quiz/national-finance-olympiad-2027-shri-ram-college-of-commerce-srcc-1772202) | Shri Ram College of Commerce | India | Hackathon | Onsite | 2027-01-31 |
@@ -298,7 +297,7 @@ The 50 most recently added active opportunities across all categories.
 |----------|-------|
 | [Fresher Job](categories/fresher-job/) | 1500 |
 | [Internship](categories/internship/) | 942 |
-| [Hackathon](categories/hackathon/) | 792 |
+| [Hackathon](categories/hackathon/) | 794 |
 | [Open Source Program](categories/open-source-program/) | 2 |
 | [Fellowship](categories/fellowship/) | 2 |
 | [Student Ambassador](categories/student-ambassador/) | 2 |
@@ -323,13 +322,13 @@ The 50 most recently added active opportunities across all categories.
 
 ## Archive
 
-- [November 29, 2026 — Today](daily/2026/November/2026-11-29.md)
+- [November 30, 2026 — Today](daily/2026/November/2026-11-30.md)
+- [November 29, 2026](daily/2026/November/2026-11-29.md)
 - [November 28, 2026](daily/2026/November/2026-11-28.md)
 - [November 27, 2026](daily/2026/November/2026-11-27.md)
 - [November 26, 2026](daily/2026/November/2026-11-26.md)
 - [November 25, 2026](daily/2026/November/2026-11-25.md)
 - [November 24, 2026](daily/2026/November/2026-11-24.md)
-- [November 23, 2026](daily/2026/November/2026-11-23.md)
 
 [Full archive](daily/)
 
@@ -348,6 +347,6 @@ The 50 most recently added active opportunities across all categories.
 
 <sub>Open-source &nbsp;·&nbsp; No paid APIs &nbsp;·&nbsp; 100% free &nbsp;·&nbsp; Built for Indian students</sub>
 
-<sub>Last generated: 2026-11-29 22:51 UTC</sub>
+<sub>Last generated: 2026-11-30 08:54 UTC</sub>
 
 </div>

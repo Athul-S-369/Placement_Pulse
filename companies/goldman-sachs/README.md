@@ -1,11 +1,11 @@
 # 🏢 Goldman Sachs
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-11-29*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-11-30*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** London, UK, NYC, Dallas, TX
+- **Locations:** London, UK, Dallas, TX, NYC
 
 ## Current Opportunities
 

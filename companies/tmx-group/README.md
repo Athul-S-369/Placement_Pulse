@@ -1,11 +1,11 @@
 # 🏢 TMX Group
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-11-29*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-11-30*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** London, UK, Montreal, QC, Canada, Toronto, ON, Canada, Remote in USA
+- **Locations:** Remote in USA, Montreal, QC, Canada, Toronto, ON, Canada, London, UK
 
 ## Current Opportunities
 

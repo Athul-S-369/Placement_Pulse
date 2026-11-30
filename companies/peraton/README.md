@@ -1,6 +1,6 @@
 # 🏢 Peraton
 
-**4 active opportunities** | **4 total tracked** | *Last updated: 2026-11-29*
+**4 active opportunities** | **4 total tracked** | *Last updated: 2026-11-30*
 
 ## Overview
 

@@ -1,6 +1,6 @@
 # 🏢 Godstockss
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-11-29*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-11-30*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Godstockss Website Upgrade Challenge](https://unstop.com/quiz/godstockss-website-upgrade-challenge-godstockss-1784540) | Godstockss | India | 🏢 Onsite | — | 2026-11-29 | Unstop |
 
 ## 📖 Interview Preparation
 

@@ -1,6 +1,6 @@
 # 🏢 Aspireup
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-11-29*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-11-30*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Weekly Contest - 1](https://unstop.com/quiz/weekly-contest-1-aspireup-1823542) | Aspireup | India | 🏢 Onsite | — | 2026-11-29 | Unstop |
 
 ## 📖 Interview Preparation
 

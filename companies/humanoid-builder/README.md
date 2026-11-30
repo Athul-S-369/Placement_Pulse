@@ -1,6 +1,6 @@
 # 🏢 Humanoid Builder
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-11-29*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-11-30*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Qwen Developer Meetup](https://unstop.com/workshops-webinars/qwen-developer-meetup-humanoid-builder-1827125) | Humanoid Builder | India | 🏢 Onsite | — | 2026-11-29 | Unstop |
 
 ## 📖 Interview Preparation
 

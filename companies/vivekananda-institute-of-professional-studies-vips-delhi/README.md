@@ -1,6 +1,6 @@
 # 🏢 Vivekananda Institute of Professional Studies (VIPS), Delhi
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-11-29*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-11-30*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Game On Night: Imagine The Impossible - Google Gemini Challenge](https://unstop.com/workshops-webinars/game-on-night-imagine-the-impossible-google-gemini-challenge-vivekananda-institute-of-professional-st-1830607) | Vivekananda Institute of Professional Studies (VIPS), Delhi | India | 🏢 Onsite | — | 2026-11-29 | Unstop |
 
 ## 📖 Interview Preparation
 
