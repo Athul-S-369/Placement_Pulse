@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**133 active** | **661 expired** | **794 total**
+**137 active** | **661 expired** | **798 total**
 
 *Last updated: 2026-11-30*
 
@@ -10,6 +10,10 @@
 |------|---------|----------|------|----------------|----------|--------|
 | [Whosthat360 National Talent Hunt for Content Creators](https://unstop.com/competitions/crp-whosthat360-national-talent-hunt-for-content-creators-whosthat360-1830428) | Whosthat360 | India | 🏢 Onsite | — | 2026-12-06 | Unstop |
 | [Vishleshan: Call for Articles](https://unstop.com/competitions/vishleshan-call-for-articles-symbiosis-college-of-arts-commerce-scac-pune-1834166) | Symbiosis College of Arts & Commerce (SCAC), Pune | India | 🏢 Onsite | — | 2027-01-04 | Unstop |
+| [Global Stock Market Challenge](https://unstop.com/competitions/global-stock-market-challenge-global-stock-market-challenge-by-learn-with-leaders-learn-with-leaders-1836280) | Learn With Leaders | India | 🏢 Onsite | — | 2026-12-06 | Unstop |
+| [HansInnoverse 2.0](https://unstop.com/competitions/hansinnoverse-20-ordinateur-1803411) | Ordinateur | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
+| [ThinkTank 2026:Tulane University Case Study Competition](https://unstop.com/competitions/thinktank-2026tulane-university-case-study-competition-gradright-inc-1835891) | GradRight Inc. | India | 🏢 Onsite | — | 2026-12-10 | Unstop |
+| [DataVista](https://unstop.com/competitions/datavista-dattansh-2027-symbiosis-center-for-information-technology-scit-pune-1836040) | Symbiosis Center for Information Technology (SCIT), Pune | India | 🏢 Onsite | — | 2027-01-07 | Unstop |
 | [OfEd GATE CS & IT Free Mock Test 2026](https://unstop.com/quiz/ofed-gate-cs-it-free-mock-test-2026-ofpeople-foundation-1833848) | Ofpeople Foundation | India | 🏢 Onsite | — | 2026-12-13 | Unstop |
 | [Playground Battle: The Maths Shooter Contest](https://unstop.com/competitions/playground-battle-the-maths-shooter-contest-mind-race-1834396) | Mind Race | India | 🏢 Onsite | — | 2026-12-06 | Unstop |
 | [Q-SPARK 2.0 – 30-Day Online Quantum Computing Bootcamp](https://unstop.com/workshops-webinars/q-spark-20-30-day-online-quantum-computing-bootcamp-project-q-research-services-community-1834881) | PROJECT-Q Research Services & Community | India | 🏢 Onsite | — | 2026-12-13 | Unstop |
@@ -104,10 +108,6 @@
 | [Poster Presentation Competition](https://unstop.com/conferences/poster-presentation-competition-soil-school-of-business-design-1808621) | SOIL School Of Business Design | India | 🏢 Onsite | — | 2026-11-30 | Unstop |
 | [Code Rush – 24 Hours Hackathon](https://unstop.com/hackathons/code-rush-24-hours-hackathon-ignitron-2k26-gm-university-davanagere-1791410) | GM University Davanagere | India | 🏢 Onsite | — | 2026-11-30 | Unstop |
 | [All India Banks](https://unstop.com/competitions/all-india-banks-adhikosh27-national-institute-of-bank-management-nibm-pune-1808996) | National Institute of Bank Management (NIBM), Pune | India | 🏢 Onsite | — | 2027-01-29 | Unstop |
-| [The Mandate Redline: Live Global Policy Drafting Lab (Co-Author a Published Policy Brief)](https://unstop.com/competitions/the-mandate-redline-live-global-policy-drafting-lab-co-author-a-published-policy-brief-global-youth-mandate-1806033) | Global Youth Mandate | India | 🏢 Onsite | — | 2027-06-13 | Unstop |
-| [Rabinjathon: Prime 1](https://unstop.com/hackathons/rabinjathon-prime-1-rabinja-squad-1761846) | Rabinja Squad | India | 🏢 Onsite | — | 2027-02-05 | Unstop |
-| [InkVichar-Call for Articles 2026](https://unstop.com/events/inkvichar-call-for-articles-2026-university-school-of-management-and-entrepreneurship-usmedelhi-1799177) | University School of Management and Entrepreneurship (USME),Delhi | India | 🏢 Onsite | — | 2027-01-10 | Unstop |
-| [HackKro CodeByte 2026](https://unstop.com/hackathons/hackkro-codebyte-2026-hackkro-1807297) | HackKro | India | 🏢 Onsite | — | 2026-12-07 | Unstop |
 
 ## Recently Expired
 

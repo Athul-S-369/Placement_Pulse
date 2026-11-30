@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Florida, Seattle, WA, Annapolis Junction, MD, Hanover, MD, Shreveport, LA
+- **Locations:** Annapolis Junction, MD, Seattle, WA, Shreveport, LA, Hanover, MD, Florida
 
 ## Current Opportunities
 

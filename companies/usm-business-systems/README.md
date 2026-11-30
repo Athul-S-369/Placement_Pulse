@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Southfield, MI, Alexandria, VA, NYC, Traverse City, MI, Jefferson City, MO
+- **Categories:** Internship, Fresher Job
+- **Locations:** Southfield, MI, Baltimore, MD, Jefferson City, MO, St. Louis, MO, Chicago, IL
 
 ## Current Opportunities
 

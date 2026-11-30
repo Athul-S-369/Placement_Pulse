@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Alpharetta, GA, Broomfield, CO, Jacksonville, FL, San Jose, CA, St. Louis, MO
+- **Categories:** Internship, Fresher Job
+- **Locations:** Novato, CA, Sunnyvale, CA, Plainview, NY, Alpharetta, GA, St. Louis, MO
 
 ## Current Opportunities
 

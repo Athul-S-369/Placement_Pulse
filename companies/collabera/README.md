@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Salt Lake City, UT, Oakland, CA, Waukegan, IL, Madison, WI, Princeton, NJ
+- **Locations:** Waukegan, IL, Alameda, CA, Salt Lake City, UT, Oakland, CA, Madison, WI
 
 ## Current Opportunities
 

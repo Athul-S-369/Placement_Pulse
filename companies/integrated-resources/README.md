@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Cambridge, MA, Westborough, MA, Elmira, NY, Boston, MA, Hickory, NC
+- **Categories:** Internship, Fresher Job
+- **Locations:** Milwaukee, WI, Birmingham, AL, Westborough, MA, Boston, MA, Elmira, NY
 
 ## Current Opportunities
 
