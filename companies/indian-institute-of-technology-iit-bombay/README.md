@@ -1,6 +1,6 @@
 # 🏢 Indian Institute of Technology (IIT), Bombay
 
-**0 active opportunities** | **1 total tracked** | *Last updated: 2026-11-30*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-01*
 
 ## Overview
 

@@ -1,6 +1,6 @@
 # 🏢 SOIL School Of Business Design
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-11-30*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-01*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Poster Presentation Competition](https://unstop.com/conferences/poster-presentation-competition-soil-school-of-business-design-1808621) | SOIL School Of Business Design | India | 🏢 Onsite | — | 2026-11-30 | Unstop |
 
 ## 📖 Interview Preparation
 

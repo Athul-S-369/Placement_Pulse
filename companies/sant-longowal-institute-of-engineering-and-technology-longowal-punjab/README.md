@@ -1,6 +1,6 @@
 # 🏢 Sant Longowal Institute of Engineering and Technology, Longowal, Punjab
 
-**0 active opportunities** | **1 total tracked** | *Last updated: 2026-11-30*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-01*
 
 ## Overview
 

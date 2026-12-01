@@ -1,11 +1,11 @@
 # 🏢 Innodata
 
-**12 active opportunities** | **12 total tracked** | *Last updated: 2026-11-30*
+**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-01*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Minnesota, Utah, Mississippi, Remote in USA, Wyoming
+- **Locations:** Louisiana, Remote in USA, West Virginia, Wisconsin, Wyoming
 
 ## Current Opportunities
 

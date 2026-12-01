@@ -1,13 +1,14 @@
 # 🎓 Internship
 
-**943 active** | **0 expired** | **943 total**
+**944 active** | **0 expired** | **944 total**
 
-*Last updated: 2026-11-30*
+*Last updated: 2026-12-01*
 
 ## Active Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Health Data Analyst Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690996) | Commence | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Web Applications Co-op](https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333) | Rochester Regional Health | Rochester, NY, Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Service Data and Analytics Intern](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Indianapolis/XMLNAME-2027-Summer-Intern---Service-Data-and-Analytics_202611-129686) | Roche | Indianapolis, IN | 🏢 Onsite | — | — | SimplifyJobs / PittCSC |
 | [PhD Research Intern - AI for Climate and Weather Simulation](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/UK-Remote/PhD-Research-Intern--AI-for-Climate-and-Weather-Simulation---2027_JR2030004) | NVIDIA | Remote in UK, Reading, UK | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
@@ -107,4 +108,3 @@
 | [Software Engineer Co-op - Agents](https://jobs.ashbyhq.com/solink/8493613d-ea47-4182-ac0b-f5f24d11f49e/application?embed=true) | Solink | Ottawa, ON, Canada, Remote in Canada | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Quant Research Intern](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/London-Office/Quant-Research-Intern--Summer-2026---London-_JR100353-1) | Jain Global | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |
 | [Data Science Intern - Summer 2027 - Program](https://job-boards.greenhouse.io/datacor/jobs/5242412007) | Datacor | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
-| [Software Development/Engineer Intern](https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_332894-1) | CACI | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |

@@ -1,11 +1,11 @@
 # 🏢 Apple
 
-**17 active opportunities** | **17 total tracked** | *Last updated: 2026-11-30*
+**17 active opportunities** | **17 total tracked** | *Last updated: 2026-12-01*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Austin, TX, Cupertino, CA, Gloucester, UK, SF, Santa Clara, CA
+- **Categories:** Fresher Job, Internship
+- **Locations:** California, United States, San Diego, CA, Cupertino, CA, London, UK
 
 ## Current Opportunities
 

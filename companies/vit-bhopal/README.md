@@ -1,6 +1,6 @@
 # 🏢 VIT BHOPAL
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-11-30*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-01*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [VIT Bhopal University to Host Health Hackathon 3.0 in January 2027](https://unstop.com/hackathons/vit-bhopal-university-to-host-health-hackathon-30-in-january-2027-vit-bhopal-1781454) | VIT BHOPAL | India | 🏢 Onsite | — | 2026-11-30 | Unstop |
 
 ## 📖 Interview Preparation
 

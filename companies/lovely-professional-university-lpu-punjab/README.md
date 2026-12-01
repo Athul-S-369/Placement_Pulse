@@ -1,6 +1,6 @@
 # 🏢 Lovely Professional University (LPU), Punjab
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-11-30*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-01*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Code Dia 2026](https://unstop.com/hackathons/code-dia-2026-lovely-professional-university-lpu-punjab-1798702) | Lovely Professional University (LPU), Punjab | India | 🏢 Onsite | — | 2026-11-30 | Unstop |
 
 ## 📖 Interview Preparation
 

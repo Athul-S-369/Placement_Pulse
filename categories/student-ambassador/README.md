@@ -2,7 +2,7 @@
 
 **2 active** | **0 expired** | **2 total**
 
-*Last updated: 2026-11-30*
+*Last updated: 2026-12-01*
 
 ## Active Opportunities
 
