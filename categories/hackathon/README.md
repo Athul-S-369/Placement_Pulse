@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**132 active** | **670 expired** | **802 total**
+**135 active** | **670 expired** | **805 total**
 
 *Last updated: 2026-12-01*
 
@@ -12,6 +12,9 @@
 | [Build Setu 2026: National Prototype & Ai Hackathon](https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448) | Gyan Setu | India | 🏢 Onsite | — | 2027-01-08 | Unstop |
 | [Project VICE 2026 | 31-Days Open-World Tech Experience](https://unstop.com/events/project-vice-2026-31-days-open-world-tech-experience-project-vice-2026-codenprofit-technologies-1833217) | codenprofit Technologies | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [Sea Raiders Showdown - Inter College Basketball Competition](https://unstop.com/events/sea-raiders-showdown-inter-college-basketball-competition-magnus-20-narsee-monjee-institute-of-management-studies-1836246) | Narsee Monjee Institute of Management Studies (NMIMS), Hyderabad | India | 🏢 Onsite | — | 2027-01-25 | Unstop |
+| [Perihelion - Winter Projects on Astronomy](https://unstop.com/competitions/perihelion-winter-projects-on-astronomy-astronomy-and-particle-physics-club-iitpatna-1837926) | Astronomy and Particle Physics Club IITPatna | India | 🏢 Onsite | — | 2026-12-05 | Unstop |
+| [GTM Challenge: Build & Execute the Go-To-Market Strategy for mVuew](https://unstop.com/competitions/gtm-challenge-build-execute-the-go-to-market-strategy-for-mvuew-mvuew-1837232) | mVuew | India | 🏢 Onsite | — | 2026-12-15 | Unstop |
+| [Perspective 1.0 | A Higher-Order Thinking Competition by Writers' Haven](https://unstop.com/conferences/perspective-10-a-higher-order-thinking-competition-by-writers-haven-writers-haven-1834805) | Writers Haven | India | 🏢 Onsite | — | 2026-12-15 | Unstop |
 | [Whosthat360 National Talent Hunt for Content Creators](https://unstop.com/competitions/crp-whosthat360-national-talent-hunt-for-content-creators-whosthat360-1830428) | Whosthat360 | India | 🏢 Onsite | — | 2026-12-06 | Unstop |
 | [Vishleshan: Call for Articles](https://unstop.com/competitions/vishleshan-call-for-articles-symbiosis-college-of-arts-commerce-scac-pune-1834166) | Symbiosis College of Arts & Commerce (SCAC), Pune | India | 🏢 Onsite | — | 2027-01-04 | Unstop |
 | [Global Stock Market Challenge](https://unstop.com/competitions/global-stock-market-challenge-global-stock-market-challenge-by-learn-with-leaders-learn-with-leaders-1836280) | Learn With Leaders | India | 🏢 Onsite | — | 2026-12-06 | Unstop |
@@ -105,9 +108,6 @@
 | [RAIT-CTF 2.0](https://unstop.com/quiz/rait-ctf-20-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1769033) | D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
 | [Vincenza 13.0 - The International Business Plan Competition](https://unstop.com/competitions/vincenza-130-the-international-business-plan-competition-delphique-2026-mdi-1804689) | Management Development Institute (MDI), Gurgaon | India | 🏢 Onsite | — | 2026-12-05 | Unstop |
 | [HireveinAI Ideathon 2026](https://unstop.com/competitions/hireveinai-ideathon-2026-hireveinai-ideathon-2026-hireveinai-innovations-private-limited-1810597) | HireveinAI Innovations Private Limited | India | 🏢 Onsite | — | 2027-01-15 | Unstop |
-| [CODERED'26](https://unstop.com/hackathons/codered26-bms-insitute-of-technology-and-management-1810268) | BMS Insitute of Technology and Management | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
-| [Vats Mobility – National Business & Innovation Challenge 2026](https://unstop.com/competitions/vats-mobility-national-business-innovation-challenge-2026-vats-mobility-1810863) | Vats Mobility | India | 🏢 Onsite | — | 2026-12-05 | Unstop |
-| [L'Oréal Brandstorm 2027](https://unstop.com/competitions/crp-loreal-brandstorm-2027-loreal-1806930) | L’Oréal | India | 🏢 Onsite | — | 2027-03-02 | Unstop |
 
 ## Recently Expired
 

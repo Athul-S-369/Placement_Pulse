@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Thousand Oaks, CA, NYC, Hartford, CT, Novato, CA, Plainview, NY
+- **Categories:** Internship, Fresher Job
+- **Locations:** Thousand Oaks, CA, Plainview, NY, Hartford, CT, Broomfield, CO, San Jose, CA
 
 ## Current Opportunities
 

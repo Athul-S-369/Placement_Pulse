@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Remote in USA, Remote in USA, Shiloh, IL, Odenton, MD, Reston, VA, Chesapeake, VA, Columbia, MD
+- **Locations:** Chesapeake, VA, Remote in USA, Shiloh, IL, Odenton, MD, Reston, VA, Huntsville, AL, Columbia, MD
 
 ## Current Opportunities
 

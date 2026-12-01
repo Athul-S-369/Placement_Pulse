@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** NYC, Augusta, ME, Bluemont, VA, Southfield, MI, St. Louis, MO
+- **Categories:** Internship, Fresher Job
+- **Locations:** Traverse City, MI, California City, CA, Alexandria, VA, San Antonio, TX, Westminster, CO
 
 ## Current Opportunities
 

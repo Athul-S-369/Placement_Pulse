@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Greenlawn, NY, Fort Worth, TX, Nashua, NH, Hudson, NH, Manchester, NH, Merrimack, NH, Totowa, NJ, Cedar Rapids, IA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Greenlawn, NY, Cedar Rapids, IA, Fort Worth, TX, Girvan, UK, Totowa, NJ
 
 ## Current Opportunities
 

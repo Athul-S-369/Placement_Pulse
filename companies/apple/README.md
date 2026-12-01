@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** California, United States, San Diego, CA, Cupertino, CA, London, UK
+- **Categories:** Internship, Fresher Job
+- **Locations:** London, UK, San Jose, CA, San Diego, CA, Waltham, MA, Morrisville, NC
 
 ## Current Opportunities
 
