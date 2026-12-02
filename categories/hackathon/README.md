@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**135 active** | **674 expired** | **809 total**
+**139 active** | **674 expired** | **813 total**
 
 *Last updated: 2026-12-02*
 
@@ -12,6 +12,10 @@
 | [Product Management Quiz](https://unstop.com/quiz/product-management-quiz-tough-tongue-ai-1839323) | Tough Tongue AI | India | 🏢 Onsite | — | 2026-12-13 | Unstop |
 | [Build and Deploy RAG with AWS](https://unstop.com/workshops-webinars/build-and-deploy-rag-with-aws-aws-student-builder-group-at-ggsestc-1838375) | AWS Student Builder Group at GGSESTC | India | 🏢 Onsite | — | 2026-12-05 | Unstop |
 | [Ecoyaan Reel Revolution](https://unstop.com/events/ecoyaan-reel-revolution-ecoyaan-1832565) | Ecoyaan | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
+| [HackTheFuture Hackathon](https://unstop.com/hackathons/hackthefuture-hackathon-buildx-1839918) | BuildX | India | 🏢 Onsite | — | 2027-01-04 | Unstop |
+| [ProductVerse 2026](https://unstop.com/competitions/productverse-2026-bis-student-chapter-kiit-1839897) | BIS Student Chapter KIIT | India | 🏢 Onsite | — | 2026-12-14 | Unstop |
+| [Reflections Competitions: December-2026](https://unstop.com/competitions/reflections-competitions-december-2026-peoples-reflection-1839999) | People's Reflection | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
+| [Master SQL for Data Analytics: Basic to Advanced](https://unstop.com/workshops-webinars/master-sql-for-data-analytics-basic-to-advanced-gradient-learnings-1839493) | Gradient Learnings | India | 🏢 Onsite | — | 2026-12-13 | Unstop |
 | [IMPERIUM](https://unstop.com/competitions/imperium-institute-of-management-nirma-university-1835032) | Institute of Management Nirma University | India | 🏢 Onsite | — | 2026-12-10 | Unstop |
 | [Build Setu 2026: National Prototype & Ai Hackathon](https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448) | Gyan Setu | India | 🏢 Onsite | — | 2027-01-08 | Unstop |
 | [Project VICE 2026 | 31-Days Open-World Tech Experience](https://unstop.com/events/project-vice-2026-31-days-open-world-tech-experience-project-vice-2026-codenprofit-technologies-1833217) | codenprofit Technologies | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
@@ -104,10 +108,6 @@
 | [Call For Entries | Beyond Margins Annual Journal 2026-27](https://unstop.com/competitions/call-for-entries-beyond-margins-annual-journal-2026-27-sophia-college-for-women-mumbai-1815925) | Sophia College for Women, Mumbai | India | 🏢 Onsite | — | 2026-12-04 | Unstop |
 | [Infinity'26](https://unstop.com/competitions/infinity26-codevirus-security-1813374) | Codevirus Security | India | 🏢 Onsite | — | 2026-12-18 | Unstop |
 | [Dental Hackers 2026](https://unstop.com/competitions/dental-hackers-2026-academically-global-healthcare-academy-1813102) | Academically Global Healthcare Academy | India | 🏢 Onsite | — | 2026-12-16 | Unstop |
-| [Agri-Tech Hackathon 2027: 24 Hours to Hack the Harvest](https://unstop.com/hackathons/agri-tech-hackathon-2027-24-hours-to-hack-the-harvest-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1792152) | K. J. Somaiya College of Engineering (KJSCE), Vidyavihar | India | 🏢 Onsite | — | 2027-01-23 | Unstop |
-| [Spectrum 1.0 – 24 Hour National Level Hackathon](https://unstop.com/hackathons/spectrum-10-24-hour-national-level-hackathon-guru-nanak-dev-engineering-college-bidar-1812368) | Guru Nanak Dev Engineering College Bidar | India | 🏢 Onsite | — | 2026-12-06 | Unstop |
-| [RAIT-CTF 2.0](https://unstop.com/quiz/rait-ctf-20-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1769033) | D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
-| [Vincenza 13.0 - The International Business Plan Competition](https://unstop.com/competitions/vincenza-130-the-international-business-plan-competition-delphique-2026-mdi-1804689) | Management Development Institute (MDI), Gurgaon | India | 🏢 Onsite | — | 2026-12-05 | Unstop |
 
 ## Recently Expired
 

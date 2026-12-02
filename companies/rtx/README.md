@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Fort Wayne, IN, Andover, MA, Remote in USA, Richardson, TX, Longueuil, QC, Canada, McKinney, TX
+- **Locations:** Andover, MA, Huntsville, AL, Remote in USA, Remote in USA, Richardson, TX, Indianapolis, IN
 
 ## Current Opportunities
 

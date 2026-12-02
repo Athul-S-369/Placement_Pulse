@@ -1,16 +1,17 @@
 # 🏢 SpaceX
 
-**9 active opportunities** | **9 total tracked** | *Last updated: 2026-12-02*
+**10 active opportunities** | **10 total tracked** | *Last updated: 2026-12-02*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Palo Alto, CA, West Athens, CA, Sunnyvale, CA, Brownsville, TX, Texas
+- **Locations:** Palo Alto, CA, Brownsville, TX, Redmond, WA, West Athens, CA, Remote in USA, Remote in UK, Remote in Australia, Remote in Canada
 
 ## Current Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [AI Tutor - Oromo](https://boards.greenhouse.io/spacex/jobs/8946176002) | SpaceX | Remote in USA, Remote in UK, Remote in Australia, Remote in Canada | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Software Engineering Intern/Co-op](https://boards.greenhouse.io/spacex/jobs/8403219002) | SpaceX | Bastrop, TX, Irvine, CA, Cape Canaveral, FL, Brownsville, TX, Redmond, WA, McGregor, TX, West Athens, CA, Sunnyvale, CA | 🏢 Onsite | — | — | SimplifyJobs / PittCSC |
 | [New Graduate Engineer - Software - Starlink](https://boards.greenhouse.io/spacex/jobs/8376990002) | SpaceX | Redmond, WA | 🏢 Onsite | — | — | SimplifyJobs New Grad |
 | [Software Engineer - High Performance Computing](https://boards.greenhouse.io/spacex/jobs/8365469002) | SpaceX | West Athens, CA | 🏢 Onsite | — | — | SimplifyJobs New Grad |

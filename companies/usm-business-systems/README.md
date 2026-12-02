@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Jefferson City, MO, Alexandria, VA, Baltimore, MD, Rochester, MI, Bluemont, VA
+- **Locations:** Alexandria, VA, Baltimore, MD, NYC, Manassas, VA, Dublin, OH
 
 ## Current Opportunities
 

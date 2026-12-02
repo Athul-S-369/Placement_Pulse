@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-02T06:04:07.199729Z",
+  "generated_at": "2026-12-02T14:04:44.778653Z",
   "date": "2026-12-02",
-  "total": 3266,
-  "active": 2591,
-  "new_today": 196,
-  "companies": 2499,
+  "total": 3271,
+  "active": 2596,
+  "new_today": 191,
+  "companies": 2503,
   "categories": {
-    "fresher-job": 1506,
+    "fresher-job": 1507,
     "internship": 945,
-    "hackathon": 809,
+    "hackathon": 813,
     "open-source-program": 2,
     "fellowship": 2,
     "student-ambassador": 2
@@ -59,16 +59,16 @@
       "count": 10
     },
     {
+      "name": "SpaceX",
+      "count": 10
+    },
+    {
       "name": "NVIDIA",
       "count": 10
     },
     {
       "name": "Tesla",
       "count": 10
-    },
-    {
-      "name": "SpaceX",
-      "count": 9
     },
     {
       "name": "Leidos",
@@ -96,8 +96,8 @@
     }
   ],
   "domain_tags": {
-    "ai-ml": 427,
-    "data-science": 225,
+    "ai-ml": 428,
+    "data-science": 226,
     "software-engineering": 497,
     "backend": 25,
     "embedded": 50,
@@ -109,7 +109,7 @@
     "cloud": 32
   },
   "work_modes": {
-    "remote": 667,
-    "onsite": 2599
+    "remote": 668,
+    "onsite": 2603
   }
 }

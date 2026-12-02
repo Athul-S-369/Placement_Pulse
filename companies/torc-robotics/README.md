@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Remote in Canada, Ann Arbor, MI, Remote in USA
+- **Locations:** Ann Arbor, MI, Remote in USA, Remote in Canada
 
 ## Current Opportunities
 
