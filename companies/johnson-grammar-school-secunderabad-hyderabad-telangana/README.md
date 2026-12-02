@@ -1,6 +1,6 @@
 # 🏢 Johnson Grammar School, Secunderabad, Hyderabad, Telangana
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-01*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-02*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Article Station](https://unstop.com/competitions/article-station-johnson-grammar-school-secunderabad-hyderabad-telangana-1813171) | Johnson Grammar School, Secunderabad, Hyderabad, Telangana | India | 🏢 Onsite | — | 2026-12-01 | Unstop |
 
 ## 📖 Interview Preparation
 

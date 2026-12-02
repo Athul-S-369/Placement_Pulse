@@ -1,11 +1,11 @@
 # 🏢 Integrated Resources
 
-**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-01*
+**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-02*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Cherry Hills Village, CO, North Haven, CT, Milwaukee, WI, Elmira, NY, Ambler, PA
+- **Locations:** North Haven, CT, Ambler, PA, Westborough, MA, Santa Clara, CA, Milwaukee, WI
 
 ## Current Opportunities
 

@@ -1,11 +1,11 @@
 # 🏢 Meta
 
-**7 active opportunities** | **7 total tracked** | *Last updated: 2026-12-01*
+**7 active opportunities** | **7 total tracked** | *Last updated: 2026-12-02*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** New York, NY, London, UK, Seattle, WA, Redmond, WA, Redmond, WA, Menlo Park, CA, NYC, Bellevue, WA
+- **Locations:** New York, NY, London, UK, Menlo Park, CA, NYC, Bellevue, WA, Redmond, WA, Sausalito, CA, Redmond, WA, Pittsburgh, PA
 
 ## Current Opportunities
 

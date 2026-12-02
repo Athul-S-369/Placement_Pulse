@@ -1,11 +1,11 @@
 # 🏢 USM Business Systems
 
-**21 active opportunities** | **21 total tracked** | *Last updated: 2026-12-01*
+**21 active opportunities** | **21 total tracked** | *Last updated: 2026-12-02*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Traverse City, MI, California City, CA, Alexandria, VA, San Antonio, TX, Westminster, CO
+- **Locations:** Jefferson City, MO, Alexandria, VA, Baltimore, MD, Rochester, MI, Bluemont, VA
 
 ## Current Opportunities
 

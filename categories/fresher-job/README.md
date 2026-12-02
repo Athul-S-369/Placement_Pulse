@@ -1,13 +1,14 @@
 # 💼 Fresher Job
 
-**1505 active** | **0 expired** | **1505 total**
+**1506 active** | **0 expired** | **1506 total**
 
-*Last updated: 2026-12-01*
+*Last updated: 2026-12-02*
 
 ## Active Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Pricing & Risk Analyst](https://jobs.ashbyhq.com/kin/99967c4f-e3cc-42b3-90d0-0f4499140c22/application?embed=true) | Kin Insurance | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Full Stack Developer](https://varsitybrands.wd503.myworkdayjobs.com/externalcareersite/job/Full-Stack-Developer_JR114516) | Varsity Brands | Farmers Branch, TX, Indianapolis, IN | 🏢 Onsite | — | — | SimplifyJobs New Grad |
 | [Deep Learning Software Engineer New Grad - Inference and Model Optimization](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) | NVIDIA | Remote in USA, United States | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Test Engineer - Hardware](https://jobs-vincir.icims.com/jobs/11801/job?mobile=true&needsRedirect=false) | By Light Professional IT Services | Orlando, FL, Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
@@ -107,4 +108,3 @@
 | [Analyst – Early Career - Full Stack](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | Affirm | SF, Remote in USA, NYC | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Software Engineer Entry to Mid-Level](https://apply.workable.com/funnel-leasing/j/1B817A4D38/apply) | Funnel Leasing | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Graduate Hardware Engineer](https://jobs.lever.co/octoenergy/e8a3afb6-dad5-4820-a601-f1a549b1f827/apply) | Octopus Energy | Remote in UK, Slough, UK | 🌐 Remote | — | — | SimplifyJobs New Grad |
-| [Engineer 1](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Indianapolis-IN/Engineer-I_R26_000476) | Sallie Mae | Indianapolis, IN | 🏢 Onsite | — | — | SimplifyJobs New Grad |

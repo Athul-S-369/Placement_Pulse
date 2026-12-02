@@ -1,6 +1,6 @@
 # 🏢 Shiksha Mandal (SM), Wardha, Maharashtra
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-01*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-02*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [National Elocution Competition](https://unstop.com/competitions/national-elocution-competition-shiksha-mandal-sm-wardha-maharashtra-1815869) | Shiksha Mandal (SM), Wardha, Maharashtra | India | 🏢 Onsite | — | 2026-12-01 | Unstop |
 
 ## 📖 Interview Preparation
 

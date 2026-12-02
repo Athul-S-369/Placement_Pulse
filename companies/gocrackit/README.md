@@ -1,6 +1,6 @@
 # 🏢 GoCrackIt
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-01*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-02*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [AI Case Study](https://unstop.com/workshops-webinars/ai-case-study-gocrackit-1828468) | GoCrackIt | India | 🏢 Onsite | — | 2026-12-01 | Unstop |
 
 ## 📖 Interview Preparation
 
