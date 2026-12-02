@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**139 active** | **674 expired** | **813 total**
+**145 active** | **674 expired** | **819 total**
 
 *Last updated: 2026-12-02*
 
@@ -16,6 +16,12 @@
 | [ProductVerse 2026](https://unstop.com/competitions/productverse-2026-bis-student-chapter-kiit-1839897) | BIS Student Chapter KIIT | India | 🏢 Onsite | — | 2026-12-14 | Unstop |
 | [Reflections Competitions: December-2026](https://unstop.com/competitions/reflections-competitions-december-2026-peoples-reflection-1839999) | People's Reflection | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [Master SQL for Data Analytics: Basic to Advanced](https://unstop.com/workshops-webinars/master-sql-for-data-analytics-basic-to-advanced-gradient-learnings-1839493) | Gradient Learnings | India | 🏢 Onsite | — | 2026-12-13 | Unstop |
+| [HackNexus’27](https://unstop.com/hackathons/hacknexus27-kpr-institution-of-engineering-and-technology-1825823) | KPR Institution of Engineering and Technology | India | 🏢 Onsite | — | 2027-01-27 | Unstop |
+| [Mock OA (CS Fundamentals + Aptitude) || 2029 || TNP](https://unstop.com/quiz/mock-oa-cs-fundamentals-aptitude-2029-tnp-nit-raipur-1840767) | NIT RAIPUR | India | 🏢 Onsite | — | 2026-12-03 | Unstop |
+| [AI-Powered Digital Marketing Challenge 2026](https://unstop.com/competitions/ai-powered-digital-marketing-challenge-2026-zizzet-1840617) | Zizzet | India | 🏢 Onsite | — | 2027-01-06 | Unstop |
+| [Winter of Code](https://unstop.com/competitions/winter-of-code-winter-of-code-1840321) | winter of code | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
+| [General Knowledge Quiz Competition 2026](https://unstop.com/quiz/general-knowledge-quiz-competition-2026-haldia-institute-of-technology-haldia-west-bengal-1840478) | Haldia Institute of Technology, Haldia, West Bengal | India | 🏢 Onsite | — | 2026-12-17 | Unstop |
+| [Design Hacks - Beyond The Blueprint Competition](https://unstop.com/competitions/design-hacks-beyond-the-blueprint-competition-ceg-tech-forum-1836828) | CEG Tech Forum | India | 🏢 Onsite | — | 2027-01-30 | Unstop |
 | [IMPERIUM](https://unstop.com/competitions/imperium-institute-of-management-nirma-university-1835032) | Institute of Management Nirma University | India | 🏢 Onsite | — | 2026-12-10 | Unstop |
 | [Build Setu 2026: National Prototype & Ai Hackathon](https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448) | Gyan Setu | India | 🏢 Onsite | — | 2027-01-08 | Unstop |
 | [Project VICE 2026 | 31-Days Open-World Tech Experience](https://unstop.com/events/project-vice-2026-31-days-open-world-tech-experience-project-vice-2026-codenprofit-technologies-1833217) | codenprofit Technologies | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
@@ -102,12 +108,6 @@
 | [LogicWiz Open: Free Team Quiz, 10 Minutes a Day (plays till 3 December)](https://unstop.com/quiz/logicwiz-open-free-team-quiz-10-minutes-a-day-plays-till-3-december-logicwiz-1817692) | LogicWiz | India | 🏢 Onsite | — | 2026-12-03 | Unstop |
 | [Yathartha: The Branding Contest](https://unstop.com/competitions/yathartha-the-branding-contest-indovention-where-innovation-is-limitless-2026-maharashtra-education-society-1816888) | Maharashtra Education Society's Garware College of Commerce (MESGCC), Pune, Maharashtra | India | 🏢 Onsite | — | 2026-12-15 | Unstop |
 | [Data Visualization using Python - Debugging Test | Unit 1 Set B](https://unstop.com/hackathons/data-visualization-using-python-debugging-test-unit-1-set-b-abes-engineering-college-1816592) | ABES Engineering College | India | 🏢 Onsite | — | 2026-12-02 | Unstop |
-| [KAINOS](https://unstop.com/competitions/crp-kainos-kiit-school-of-innovation-entrepreneurial-leadership-1813100) | KIIT School of Innovation & Entrepreneurial Leadership | India | 🏢 Onsite | — | 2027-03-02 | Unstop |
-| [NeuraViz AI Challenge 2026 – Submit an AI Idea, No Coding Needed](https://unstop.com/competitions/neuraviz-ai-challenge-2026-submit-an-ai-idea-no-coding-needed-neuraviz-technologies-pvt-ltd-1810876) | NeuraViz Technologies Pvt. Ltd. | India | 🏢 Onsite | — | 2026-12-10 | Unstop |
-| [Second Serving – A Business Revival Case Competition](https://unstop.com/competitions/second-serving-a-business-revival-case-competition-indian-institute-of-management-iim-guwahati-1814542) | Indian Institute of Management (IIM), Guwahati | India | 🏢 Onsite | — | 2026-12-15 | Unstop |
-| [Call For Entries | Beyond Margins Annual Journal 2026-27](https://unstop.com/competitions/call-for-entries-beyond-margins-annual-journal-2026-27-sophia-college-for-women-mumbai-1815925) | Sophia College for Women, Mumbai | India | 🏢 Onsite | — | 2026-12-04 | Unstop |
-| [Infinity'26](https://unstop.com/competitions/infinity26-codevirus-security-1813374) | Codevirus Security | India | 🏢 Onsite | — | 2026-12-18 | Unstop |
-| [Dental Hackers 2026](https://unstop.com/competitions/dental-hackers-2026-academically-global-healthcare-academy-1813102) | Academically Global Healthcare Academy | India | 🏢 Onsite | — | 2026-12-16 | Unstop |
 
 ## Recently Expired
 

@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Hartford, CT, Broomfield, CO, San Jose, CA, Dallas, TX, Plainview, NY
+- **Categories:** Fresher Job, Internship
+- **Locations:** Dallas, TX, San Jose, CA, Hartford, CT, Broomfield, CO, St. Louis, MO
 
 ## Current Opportunities
 

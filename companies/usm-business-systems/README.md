@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Alexandria, VA, Baltimore, MD, NYC, Manassas, VA, Dublin, OH
+- **Categories:** Fresher Job, Internship
+- **Locations:** Traverse City, MI, El Segundo, CA, Rochester, MI, San Antonio, TX, Bloomington, MN
 
 ## Current Opportunities
 
