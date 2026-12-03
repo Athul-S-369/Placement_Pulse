@@ -1,16 +1,17 @@
 # 🏢 Perplexity AI
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-03*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-03*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** London, UK, Washington, DC, SF
+- **Categories:** Fresher Job, Internship
+- **Locations:** Washington, DC, SF, London, UK, Remote / Various
 
 ## Current Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Intern - Search Machine Learning Engineer](https://jobs.ashbyhq.com/Perplexity/71168628-1998-47d3-87a9-be7bc56a430d/application) | Perplexity AI | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |
 | [Intern Program](https://jobs.ashbyhq.com/Perplexity/79a07e2d-6150-4929-80fe-bbe13a641763/application) | Perplexity AI | London, UK | 🏢 Onsite | — | — | SimplifyJobs / PittCSC |
 | [Member of Technical Staff - AI Policy and Strategic Initiatives](https://jobs.ashbyhq.com/Perplexity/0a18a699-741e-4288-baa1-e4184b130676/application) | Perplexity AI | Washington, DC, SF | 🏢 Onsite | — | — | SimplifyJobs New Grad |
 

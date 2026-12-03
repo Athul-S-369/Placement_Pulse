@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Bothell, WA, Palo Alto, CA, Texas, Remote in USA, Remote in UK, Remote in Australia, Remote in Canada, Brownsville, TX
+- **Categories:** Fresher Job, Internship
+- **Locations:** Sunnyvale, CA, Bastrop, TX, Brownsville, TX, Palo Alto, CA, Remote in USA, Remote in UK, Remote in Australia, Remote in Canada
 
 ## Current Opportunities
 

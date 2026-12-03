@@ -1,6 +1,6 @@
 # 💼 Fresher Job
 
-**1507 active** | **0 expired** | **1507 total**
+**1509 active** | **0 expired** | **1509 total**
 
 *Last updated: 2026-12-03*
 
@@ -8,6 +8,8 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Associate Data Engineer 1](https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187) | BCBST | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
+| [Data Annotator](https://medtronic.wd1.myworkdayjobs.com/redeploymentmedtroniccareers/job/London-London-United-Kingdom/Data-Annotator_R81394) | Medtronic | Remote in UK | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Pricing & Risk Analyst](https://jobs.ashbyhq.com/kin/99967c4f-e3cc-42b3-90d0-0f4499140c22/application?embed=true) | Kin Insurance | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [AI Tutor - Oromo](https://boards.greenhouse.io/spacex/jobs/8946176002) | SpaceX | Remote in USA, Remote in UK, Remote in Australia, Remote in Canada | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Full Stack Developer](https://varsitybrands.wd503.myworkdayjobs.com/externalcareersite/job/Full-Stack-Developer_JR114516) | Varsity Brands | Farmers Branch, TX, Indianapolis, IN | 🏢 Onsite | — | — | SimplifyJobs New Grad |
@@ -106,5 +108,3 @@
 | [Junior Developer - Finance Systems](https://job-boards.greenhouse.io/harborglobal/jobs/5238900007) | Harbor | Remote in UK, Remote in Canada | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Business Intelligence Developer Associate](https://primetherapeutics.wd1.myworkdayjobs.com/PrimeTherapeuticsCareers/job/Home/Business-Intelligence-Developer-Associate---Remote_R-17456) | Prime Therapeutics | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Technical Product Manager](https://apply.workable.com/fmx/j/D5C8EEABC3/apply) | Facilities Management Express | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
-| [Analyst – Early Career - Full Stack](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | Affirm | SF, Remote in USA, NYC | 🌐 Remote | — | — | SimplifyJobs New Grad |
-| [Software Engineer Entry to Mid-Level](https://apply.workable.com/funnel-leasing/j/1B817A4D38/apply) | Funnel Leasing | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |

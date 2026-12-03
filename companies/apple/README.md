@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Gloucester, UK, Austin, TX, Beaverton, OR, SF, California
+- **Categories:** Fresher Job, Internship
+- **Locations:** Cupertino, CA, Beaverton, OR, London, UK, SF, Austin, TX
 
 ## Current Opportunities
 

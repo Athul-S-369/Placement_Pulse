@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Westborough, MA, Birmingham, AL, Elmira, NY, Ambler, PA, Exton, PA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Westborough, MA, Exton, PA, Boston, MA, Elmira, NY, North Haven, CT
 
 ## Current Opportunities
 

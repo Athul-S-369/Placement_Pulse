@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Bloomington, MN, Traverse City, MI, Washington, DC, Dublin, OH, Manassas, VA
+- **Categories:** Fresher Job, Internship
+- **Locations:** St. Louis, MO, Alexandria, VA, Rochester, MI, Columbus, OH, Bluemont, VA
 
 ## Current Opportunities
 
