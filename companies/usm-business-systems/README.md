@@ -1,11 +1,11 @@
 # 🏢 USM Business Systems
 
-**21 active opportunities** | **21 total tracked** | *Last updated: 2026-12-02*
+**21 active opportunities** | **21 total tracked** | *Last updated: 2026-12-03*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Traverse City, MI, El Segundo, CA, Rochester, MI, San Antonio, TX, Bloomington, MN
+- **Categories:** Internship, Fresher Job
+- **Locations:** Bloomington, MN, Traverse City, MI, Washington, DC, Dublin, OH, Manassas, VA
 
 ## Current Opportunities
 

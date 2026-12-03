@@ -1,11 +1,11 @@
 # 🏢 Oracle
 
-**10 active opportunities** | **10 total tracked** | *Last updated: 2026-12-02*
+**10 active opportunities** | **10 total tracked** | *Last updated: 2026-12-03*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Nashville, TN, Austin, TX, United States, Kansas City, MO, Kansas City, KS, Seattle, WA, Santa Clara, CA, United States, Kitchener, ON, Canada
+- **Categories:** Internship, Fresher Job
+- **Locations:** Nashville, TN, Austin, TX, United States, Nashville, TN, Ashburn, VA, Allen, TX, United States
 
 ## Current Opportunities
 

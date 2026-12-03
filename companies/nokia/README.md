@@ -1,11 +1,11 @@
 # 🏢 Nokia
 
-**13 active opportunities** | **13 total tracked** | *Last updated: 2026-12-02*
+**13 active opportunities** | **13 total tracked** | *Last updated: 2026-12-03*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** NYC, Sunnyvale, CA, Vancouver, BC, Canada, California, San Jose, CA, Sunnyvale, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Jackson Township, NJ, California, Long Island City, Queens, NY, Ottawa, ON, Canada, San Jose, CA
 
 ## Current Opportunities
 

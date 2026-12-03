@@ -1,11 +1,11 @@
 # 🏢 Apple
 
-**17 active opportunities** | **17 total tracked** | *Last updated: 2026-12-02*
+**17 active opportunities** | **17 total tracked** | *Last updated: 2026-12-03*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Gloucester, UK, California, Waltham, MA, San Jose, CA, SF
+- **Categories:** Internship, Fresher Job
+- **Locations:** Gloucester, UK, Austin, TX, Beaverton, OR, SF, California
 
 ## Current Opportunities
 

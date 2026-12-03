@@ -1,6 +1,6 @@
 # 🏢 G-Vayu Robotics Private Limited
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-02*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-03*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [AirLeap Satelite Ground Station Building Program](https://unstop.com/workshops-webinars/airleap-satelite-ground-station-building-program-satelite-ground-station-building-g-vayu-robotics-pri-1817674) | G-Vayu Robotics Private Limited | India | 🏢 Onsite | — | 2026-12-02 | Unstop |
 
 ## 📖 Interview Preparation
 
