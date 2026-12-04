@@ -1,10 +1,10 @@
 # 🏢 Viridien
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-03*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-04*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
+- **Categories:** Internship, Fresher Job
 - **Locations:** Calgary, AB, Canada, Crawley, UK
 
 ## Current Opportunities

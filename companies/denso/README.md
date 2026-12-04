@@ -1,11 +1,11 @@
 # 🏢 Denso
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-03*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-04*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Southfield, MI, Maryville, TN
+- **Locations:** Maryville, TN, Southfield, MI
 
 ## Current Opportunities
 

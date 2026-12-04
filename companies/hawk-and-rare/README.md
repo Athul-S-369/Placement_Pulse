@@ -1,6 +1,6 @@
 # 🏢 Hawk and Rare
 
-**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-03*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-04*
 
 ## Overview
 

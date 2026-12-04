@@ -1,11 +1,11 @@
 # 🏢 LexisNexis Risk Solutions
 
-**4 active opportunities** | **4 total tracked** | *Last updated: 2026-12-03*
+**4 active opportunities** | **4 total tracked** | *Last updated: 2026-12-04*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** London, UK, Southampton, UK, Cardiff, UK, Remote in USA
+- **Categories:** Internship, Fresher Job
+- **Locations:** London, UK, Cardiff, UK, Remote in USA, Southampton, UK
 
 ## Current Opportunities
 

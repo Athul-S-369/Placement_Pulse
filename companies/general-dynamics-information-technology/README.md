@@ -1,11 +1,11 @@
 # 🏢 General Dynamics Information Technology
 
-**5 active opportunities** | **5 total tracked** | *Last updated: 2026-12-03*
+**5 active opportunities** | **5 total tracked** | *Last updated: 2026-12-04*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Shreveport, LA, Hanover, MD, Annapolis Junction, MD, Seattle, WA, Florida
+- **Locations:** Hanover, MD, Seattle, WA, Annapolis Junction, MD, Florida, Shreveport, LA
 
 ## Current Opportunities
 

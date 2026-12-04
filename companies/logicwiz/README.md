@@ -1,6 +1,6 @@
 # 🏢 LogicWiz
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-03*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-04*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [LogicWiz Open: Free Team Quiz, 10 Minutes a Day (plays till 3 December)](https://unstop.com/quiz/logicwiz-open-free-team-quiz-10-minutes-a-day-plays-till-3-december-logicwiz-1817692) | LogicWiz | India | 🏢 Onsite | — | 2026-12-03 | Unstop |
 
 ## 📖 Interview Preparation
 

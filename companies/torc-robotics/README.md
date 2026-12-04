@@ -1,11 +1,11 @@
 # 🏢 Torc Robotics
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-03*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-04*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Remote in Canada, Ann Arbor, MI, Remote in USA
+- **Locations:** Remote in USA, Ann Arbor, MI, Remote in Canada
 
 ## Current Opportunities
 

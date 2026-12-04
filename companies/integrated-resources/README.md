@@ -1,11 +1,11 @@
 # 🏢 Integrated Resources
 
-**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-03*
+**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-04*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Westborough, MA, Exton, PA, Boston, MA, Elmira, NY, North Haven, CT
+- **Categories:** Internship, Fresher Job
+- **Locations:** Santa Clara, CA, Boston, MA, Birmingham, AL, Elmira, NY, Cambridge, MA
 
 ## Current Opportunities
 

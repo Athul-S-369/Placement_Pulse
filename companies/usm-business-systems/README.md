@@ -1,11 +1,11 @@
 # 🏢 USM Business Systems
 
-**21 active opportunities** | **21 total tracked** | *Last updated: 2026-12-03*
+**21 active opportunities** | **21 total tracked** | *Last updated: 2026-12-04*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** St. Louis, MO, Alexandria, VA, Rochester, MI, Columbus, OH, Bluemont, VA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Traverse City, MI, Chantilly, VA, Washington, DC, Augusta, ME, Southfield, MI
 
 ## Current Opportunities
 

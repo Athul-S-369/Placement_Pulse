@@ -1,11 +1,11 @@
 # 🏢 Amazon
 
-**15 active opportunities** | **16 total tracked** | *Last updated: 2026-12-03*
+**15 active opportunities** | **16 total tracked** | *Last updated: 2026-12-04*
 
 ## Overview
 
-- **Categories:** Hackathon, Fresher Job, Internship
-- **Locations:** Winnipeg, MB, Canada, Toronto, ON, Canada, Victoria, BC, Canada, Calgary, AB, Canada, Ottawa, ON, Canada, Vancouver, BC, Canada, Sunnyvale, CA, NYC, Culver City, CA, Santa Clara, CA, Boston, MA, Seattle, WA, Denver, CO, SF, Arlington, VA, Sunnyvale, CA, Brooklyn, NY, Williston Park, NY, London, UK, London, UK, Edinburgh, UK, Cambridge, UK
+- **Categories:** Internship, Hackathon, Fresher Job
+- **Locations:** Tempe, AZ, Seattle, WA, Seattle, WA, Wakefield, MA, Westborough, MA, Tennessee, Chennai, Tamil Nadu, India, Indiana, NYC
 
 ## Current Opportunities
 

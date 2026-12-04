@@ -1,11 +1,11 @@
 # 🏢 ManTech
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-03*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-04*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Remote in USA, Stafford, VA, Remote in USA
+- **Locations:** Remote in USA, Remote in USA, Stafford, VA
 
 ## Current Opportunities
 

@@ -1,11 +1,11 @@
 # 🏢 HumanSignal
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-03*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-04*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** United Kingdom, Remote in USA
+- **Locations:** Remote in USA, United Kingdom
 
 ## Current Opportunities
 

@@ -1,11 +1,11 @@
 # 🏢 GM financial
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-03*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-04*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Fort Worth, TX, Arlington, TX, Irving, TX, Detroit, MI, Fort Worth, TX
+- **Locations:** Detroit, MI, Fort Worth, TX, Fort Worth, TX, Arlington, TX, Irving, TX
 
 ## Current Opportunities
 

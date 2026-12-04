@@ -1,11 +1,11 @@
 # 🏢 RTX
 
-**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-03*
+**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-04*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Huntsville, AL, Arlington, VA, Goleta, CA, Longueuil, QC, Canada, Remote in USA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Goleta, CA, Remote in USA, Richardson, TX, Longueuil, QC, Canada, Remote in USA, Huntsville, AL
 
 ## Current Opportunities
 
