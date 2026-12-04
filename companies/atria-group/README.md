@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Novato, CA, Alpharetta, GA, Thousand Oaks, CA, Plainview, NY, Hartford, CT
+- **Locations:** Chicago, IL, Novato, CA, St. Louis, MO, Jacksonville, FL, Alpharetta, GA
 
 ## Current Opportunities
 

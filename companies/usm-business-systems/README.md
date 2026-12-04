@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Manassas, VA, Traverse City, MI, Washington, DC, El Segundo, CA, Bluemont, VA
+- **Locations:** Bloomington, MN, Rochester, MI, Augusta, ME, Manassas, VA, Traverse City, MI
 
 ## Current Opportunities
 

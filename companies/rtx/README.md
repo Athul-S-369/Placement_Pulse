@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Andover, MA, Huntsville, AL, Arlington, VA, Fort Wayne, IN, McKinney, TX
+- **Locations:** Huntsville, AL, Barrie, ON, Canada, Remote in USA, Richardson, TX, Andover, MA, Arlington, VA
 
 ## Current Opportunities
 
