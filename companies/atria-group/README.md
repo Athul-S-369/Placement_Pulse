@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** San Jose, CA, Jacksonville, FL, NYC, Hartford, CT, Sunnyvale, CA
+- **Locations:** Novato, CA, Alpharetta, GA, Thousand Oaks, CA, Plainview, NY, Hartford, CT
 
 ## Current Opportunities
 

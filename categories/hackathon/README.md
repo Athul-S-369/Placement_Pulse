@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**145 active** | **678 expired** | **823 total**
+**146 active** | **678 expired** | **824 total**
 
 *Last updated: 2026-12-04*
 
@@ -9,6 +9,7 @@
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
 | [Surrogate Entrepreneur National Quiz 2026](https://unstop.com/quiz/surrogate-entrepreneur-national-quiz-2026-national-entrepreneurship-series-2026-think-compete-lead-surrogate-entrep-1842560) | Surrogate Entrepreneur | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
+| [TechFiesta'27](https://unstop.com/hackathons/techfiesta27-pune-institute-of-computer-technology-pict-pune-1842625) | Pune Institute Of Computer Technology (PICT) Pune | India | 🏢 Onsite | — | 2027-02-21 | Unstop |
 | [One Question Away from 1](https://unstop.com/quiz/one-question-away-from-1-pixoquest-1841447) | Pixoquest | India | 🏢 Onsite | — | 2026-12-17 | Unstop |
 | [EchoVerse 2026](https://unstop.com/hackathons/echoverse-2026-echo-engineers-1841591) | ECHO ENGINEERS | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
 | [Online Stock Trading Competition - Mudhrayudha](https://unstop.com/competitions/online-stock-trading-competition-mudhrayudha-vaikunth-mehta-national-institute-of-cooperative-management-va-1842038) | Vaikunth Mehta National Institute of Cooperative Management (VAMNICOM), Pune, Maharashtra | India | 🏢 Onsite | — | 2026-12-18 | Unstop |
@@ -107,7 +108,6 @@
 | [Startup Idea Pitching](https://unstop.com/competitions/startup-idea-pitching-parul-university-pu-vadodara-1817447) | Parul University (PU), Vadodara | India | 🏢 Onsite | — | 2026-12-20 | Unstop |
 | [PromptWars x Quad Bengaluru](https://unstop.com/hackathons/promptwars-x-quad-bengaluru-quad-ai-school-of-technology-management-1817389) | Quad AI School of Technology & Management | India | 🏢 Onsite | — | 2026-12-04 | Unstop |
 | [Project Elevate: Young Business Strategists](https://unstop.com/competitions/project-elevate-young-business-strategists-project-elevate-1817828) | Project Elevate | India | 🏢 Onsite | — | 2026-12-05 | Unstop |
-| [Yathartha: The Branding Contest](https://unstop.com/competitions/yathartha-the-branding-contest-indovention-where-innovation-is-limitless-2026-maharashtra-education-society-1816888) | Maharashtra Education Society's Garware College of Commerce (MESGCC), Pune, Maharashtra | India | 🏢 Onsite | — | 2026-12-15 | Unstop |
 
 ## Recently Expired
 

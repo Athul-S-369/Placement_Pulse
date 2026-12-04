@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Santa Clara, CA, Seattle, WA, San Jose, CA, Morrisville, NC, Cambridge, MA
+- **Locations:** Santa Clara, CA, Seattle, WA, London, UK, Cambridge, UK, Welwyn Garden City, UK, United States, Austin, TX
 
 ## Current Opportunities
 

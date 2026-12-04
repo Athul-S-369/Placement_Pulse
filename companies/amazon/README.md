@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Hackathon, Fresher Job
-- **Locations:** Tempe, AZ, Seattle, WA, Seattle, WA, Wakefield, MA, Westborough, MA, Tennessee, Chennai, Tamil Nadu, India, Indiana, NYC
+- **Locations:** India, Bellevue, WA, Seattle, WA, Wakefield, MA, Westborough, MA, Seattle, WA, Palo Alto, CA, Boston, MA, Seattle, WA, Santa Clara, CA, Arlington, VA, NYC, Bellevue, WA, San Diego, CA
 
 ## Current Opportunities
 

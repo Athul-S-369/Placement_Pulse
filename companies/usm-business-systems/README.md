@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Traverse City, MI, Chantilly, VA, Washington, DC, Augusta, ME, Southfield, MI
+- **Locations:** Manassas, VA, Traverse City, MI, Washington, DC, El Segundo, CA, Bluemont, VA
 
 ## Current Opportunities
 
