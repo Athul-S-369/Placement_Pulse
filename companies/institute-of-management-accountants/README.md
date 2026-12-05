@@ -1,6 +1,6 @@
 # 🏢 Institute of Management Accountants
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-04*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-05*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [ConsultX - Consulting Case Study Competition](https://unstop.com/competitions/consultx-kaizen-institute-of-management-accountants-1820026) | Institute of Management Accountants | India | 🏢 Onsite | — | 2026-12-04 | Unstop |
 
 ## 📖 Interview Preparation
 

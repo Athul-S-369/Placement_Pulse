@@ -1,11 +1,11 @@
 # 🏢 Apple
 
-**17 active opportunities** | **17 total tracked** | *Last updated: 2026-12-04*
+**17 active opportunities** | **17 total tracked** | *Last updated: 2026-12-05*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** San Diego, CA, United States, Cambridge, MA, Cupertino, CA, Waltham, MA
+- **Locations:** San Jose, CA, SF, Morrisville, NC, Waltham, MA, Seattle, WA
 
 ## Current Opportunities
 

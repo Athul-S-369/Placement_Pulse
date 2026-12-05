@@ -1,11 +1,11 @@
 # 🏢 Microsoft
 
-**16 active opportunities** | **16 total tracked** | *Last updated: 2026-12-04*
+**16 active opportunities** | **16 total tracked** | *Last updated: 2026-12-05*
 
 ## Overview
 
-- **Categories:** Student Ambassador, Internship, Fresher Job
-- **Locations:** Mountain View, CA, Berkeley, CA, Burlington, MA, Redmond, WA, Mountain View, CA, India (Campus), Remote in USA
+- **Categories:** Internship, Student Ambassador, Fresher Job
+- **Locations:** Mountain View, CA, Redmond, WA, NYC, Redmond, WA, Mountain View, CA, NYC, Redmond, WA
 
 ## Current Opportunities
 

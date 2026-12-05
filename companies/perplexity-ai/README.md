@@ -1,11 +1,11 @@
 # 🏢 Perplexity AI
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-04*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-05*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** London, UK, Washington, DC, SF, Remote / Various
+- **Locations:** Remote / Various, Washington, DC, SF, London, UK
 
 ## Current Opportunities
 

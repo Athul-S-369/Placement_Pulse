@@ -1,11 +1,11 @@
 # 🏢 USM Business Systems
 
-**21 active opportunities** | **21 total tracked** | *Last updated: 2026-12-04*
+**21 active opportunities** | **21 total tracked** | *Last updated: 2026-12-05*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Bloomington, MN, Rochester, MI, Augusta, ME, Manassas, VA, Traverse City, MI
+- **Locations:** Washington, DC, Alexandria, VA, Bloomington, MN, Southfield, MI, El Segundo, CA
 
 ## Current Opportunities
 

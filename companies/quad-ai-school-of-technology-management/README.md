@@ -1,6 +1,6 @@
 # 🏢 Quad AI School of Technology & Management
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-04*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-05*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [PromptWars x Quad Bengaluru](https://unstop.com/hackathons/promptwars-x-quad-bengaluru-quad-ai-school-of-technology-management-1817389) | Quad AI School of Technology & Management | India | 🏢 Onsite | — | 2026-12-04 | Unstop |
 
 ## 📖 Interview Preparation
 

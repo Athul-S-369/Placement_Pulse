@@ -1,6 +1,6 @@
 # 🏢 Sophia College for Women, Mumbai
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-04*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-05*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Call For Entries | Beyond Margins Annual Journal 2026-27](https://unstop.com/competitions/call-for-entries-beyond-margins-annual-journal-2026-27-sophia-college-for-women-mumbai-1815925) | Sophia College for Women, Mumbai | India | 🏢 Onsite | — | 2026-12-04 | Unstop |
 
 ## 📖 Interview Preparation
 
