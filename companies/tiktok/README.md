@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** San Jose, CA, NYC, Seattle, WA, Remote / Various, London, UK
+- **Locations:** London, UK, NYC, San Jose, CA, Seattle, WA, Remote / Various
 
 ## Current Opportunities
 

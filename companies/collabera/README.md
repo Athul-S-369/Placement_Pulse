@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Salt Lake City, UT, Princeton, NJ, Waukegan, IL, Alameda, CA, Oakland, CA
+- **Locations:** Radcliff, KY, Alameda, CA, Calgary, AB, Canada, Oakland, CA, Salt Lake City, UT
 
 ## Current Opportunities
 

@@ -4,7 +4,7 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
+- **Categories:** Fresher Job, Internship
 - **Locations:** San Jose, CA, Remote / Various, Spring, TX
 
 ## Current Opportunities

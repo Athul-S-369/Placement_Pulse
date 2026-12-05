@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** San Jose, CA, SF, Morrisville, NC, Waltham, MA, Seattle, WA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Gloucester, UK, Morrisville, NC, San Diego, CA, California, London, UK
 
 ## Current Opportunities
 

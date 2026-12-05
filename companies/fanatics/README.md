@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** NYC, LA, Coppell, TX, NYC, United Kingdom, Remote / Various, Denver, CO
+- **Categories:** Fresher Job, Internship
+- **Locations:** Denver, CO, NYC, United Kingdom, Remote / Various, NYC, LA, Coppell, TX
 
 ## Current Opportunities
 

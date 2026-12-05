@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Ottawa, ON, Canada, Melbourne, FL, Cincinnati, OH, Philadelphia, PA, El Dorado, AR
+- **Locations:** Ottawa, ON, Canada, Philadelphia, PA, Melbourne, FL, El Dorado, AR, Cincinnati, OH
 
 ## Current Opportunities
 

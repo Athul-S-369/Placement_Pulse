@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Illinois, Texas, North Carolina, Remote in Canada, Remote in USA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Illinois, Remote in Canada, Texas, North Carolina, Remote in USA
 
 ## Current Opportunities
 

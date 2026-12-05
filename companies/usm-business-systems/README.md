@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Washington, DC, Alexandria, VA, Bloomington, MN, Southfield, MI, El Segundo, CA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Alexandria, VA, Southfield, MI, California City, CA, Dublin, OH, NYC
 
 ## Current Opportunities
 

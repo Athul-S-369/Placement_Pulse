@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** West Athens, CA, Redmond, WA, Bastrop, TX, Bothell, WA, Palo Alto, CA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Bastrop, TX, Sunnyvale, CA, Redmond, WA, Remote in USA, Remote in UK, Remote in Australia, Remote in Canada, Palo Alto, CA
 
 ## Current Opportunities
 

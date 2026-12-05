@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Goleta, CA, Longueuil, QC, Canada, Andover, MA, Cedar Rapids, IA, Huntsville, AL
+- **Categories:** Fresher Job, Internship
+- **Locations:** Fort Wayne, IN, Longueuil, QC, Canada, Goleta, CA, Remote in USA, Richardson, TX, Barrie, ON, Canada
 
 ## Current Opportunities
 
