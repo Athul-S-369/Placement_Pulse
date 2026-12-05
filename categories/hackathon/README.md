@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**149 active** | **682 expired** | **831 total**
+**150 active** | **682 expired** | **832 total**
 
 *Last updated: 2026-12-05*
 
@@ -12,6 +12,7 @@
 | [Foodpreneur](https://unstop.com/quiz/foodpreneur-birla-institute-of-management-technology-bimtech-greater-noida-1844963) | Birla Institute of Management Technology (BIMTECH), Greater Noida | India | 🏢 Onsite | — | 2026-12-07 | Unstop |
 | [Realms 2.0 – National XR Hackathon](https://unstop.com/hackathons/realms-20-national-xr-hackathon-kj-somaiya-college-of-science-commerce-mumbai-maharashtra-1844916) | KJ Somaiya College Of Science & Commerce, Mumbai, Maharashtra | India | 🏢 Onsite | — | 2026-12-21 | Unstop |
 | [AI Daily Quiz Challenge 2026](https://unstop.com/quiz/ai-daily-quiz-challenge-2026-quiznex-1844789) | QuizNex | India | 🏢 Onsite | — | 2026-12-10 | Unstop |
+| [Beyond Limits 2027](https://unstop.com/hackathons/beyond-limits-2027-beunwrapd-1844080) | Beunwrapd | India | 🏢 Onsite | — | 2027-02-01 | Unstop |
 | [Surrogate Entrepreneur National Quiz 2026](https://unstop.com/quiz/surrogate-entrepreneur-national-quiz-2026-national-entrepreneurship-series-2026-think-compete-lead-surrogate-entrep-1842560) | Surrogate Entrepreneur | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
 | [TechFiesta'27](https://unstop.com/hackathons/techfiesta27-pune-institute-of-computer-technology-pict-pune-1842625) | Pune Institute Of Computer Technology (PICT) Pune | India | 🏢 Onsite | — | 2027-02-21 | Unstop |
 | [Start Exploring in Policy Challenge (SEIP-C) | Mumbai Chapter](https://unstop.com/competitions/start-exploring-in-policy-challenge-seip-c-mumbai-chapter-india-house-1843851) | India house | India | 🏢 Onsite | — | 2026-12-08 | Unstop |
@@ -107,7 +108,6 @@
 | [Prompt War & Syntax Squad](https://unstop.com/hackathons/prompt-war-syntax-squad-padmabhooshan-vasantdada-patil-institute-of-technology-pvpit-pune-1818490) | Padmabhooshan Vasantdada Patil Institute of Technology (PVPIT), Pune | India | 🏢 Onsite | — | 2026-12-09 | Unstop |
 | [Dating WordPress: It’s Complicated, Until You Learn](https://unstop.com/workshops-webinars/dating-wordpress-its-complicated-until-you-learn-skillshaa-1818334) | Skillshaa | India | 🏢 Onsite | — | 2026-12-05 | Unstop |
 | [Awaaz-e-Muqabla 2026](https://unstop.com/events/awaaz-e-muqabla-2026-shout-networking-pvt-ltd-1818215) | Shout Networking Pvt. Ltd. | India | 🏢 Onsite | — | 2026-12-10 | Unstop |
-| [Ellipsis - Analytics Case Competition](https://unstop.com/competitions/ellipsis-analytics-case-competition-indian-statistical-institute-isi-kolkata-1818372) | Indian Statistical Institute (ISI), Kolkata | India | 🏢 Onsite | — | 2026-12-06 | Unstop |
 
 ## Recently Expired
 

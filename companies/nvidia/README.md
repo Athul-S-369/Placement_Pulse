@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Toronto, ON, Canada, Remote in Canada, Remote in Germany, Remote in UK, Remote in Spain, Remote in France, Remote in UK, Reading, UK, Remote in USA, United States, Canada, Remote in Canada
+- **Categories:** Internship, Fresher Job
+- **Locations:** Remote in USA, United States, Toronto, ON, Canada, Remote in Canada, Remote in UK, Reading, UK, Bristol, UK, Belfast, UK, Remote in UK, Reading, UK, Santa Clara, CA
 
 ## Current Opportunities
 

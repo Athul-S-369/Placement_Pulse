@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Broomfield, CO, Dallas, TX, Sunnyvale, CA, St. Louis, MO, Novato, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** NYC, Thousand Oaks, CA, Broomfield, CO, Chicago, IL, St. Louis, MO
 
 ## Current Opportunities
 

@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Ottawa, ON, Canada, Long Island City, Queens, NY, Sunnyvale, CA, NYC, Sunnyvale, CA, California
+- **Categories:** Internship, Fresher Job
+- **Locations:** Canada, California, United States, Naperville, IL, Jackson Township, NJ
 
 ## Current Opportunities
 

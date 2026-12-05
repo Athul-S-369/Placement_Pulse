@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Alexandria, VA, Southfield, MI, California City, CA, Dublin, OH, NYC
+- **Categories:** Internship, Fresher Job
+- **Locations:** Alexandria, VA, St. Louis, MO, California City, CA, Chantilly, VA, Southfield, MI
 
 ## Current Opportunities
 

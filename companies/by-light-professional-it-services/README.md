@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Hanover, MD, Orlando, FL, Remote in USA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Orlando, FL, Remote in USA, Hanover, MD
 
 ## Current Opportunities
 

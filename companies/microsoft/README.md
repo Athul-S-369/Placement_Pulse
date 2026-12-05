@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship, Student Ambassador
-- **Locations:** Redmond, WA, Mountain View, CA, Cambridge, MA, Kitsap County, WA, Redmond, WA, Redmond, WA, Cambridge, MA, Redmond, WA, Remote in USA, United States
+- **Categories:** Student Ambassador, Internship, Fresher Job
+- **Locations:** Remote in USA, United States, Cambridge, MA, NYC, Redmond, WA, Kitsap County, WA, Redmond, WA, Annapolis Junction, MD, Reston, VA
 
 ## Current Opportunities
 
