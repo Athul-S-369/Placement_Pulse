@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Warner Robins, GA, Wright-Patterson AFB, OH, Northridge, LA, Aurora, CO, Morrisville, NC, Annapolis Junction, MD, San Antonio, TX, Melbourne, FL
+- **Locations:** Remote in USA, Warner Robins, GA, Northridge, LA, Escondido, CA, Palmdale, CA, Melbourne, FL
 
 ## Current Opportunities
 

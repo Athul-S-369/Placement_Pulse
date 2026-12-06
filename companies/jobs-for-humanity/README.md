@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Kansas City, MO, Atlanta, GA, Cambridge, UK, Whiteley, UK, Cardiff, UK, Manchester, UK
+- **Locations:** Atlanta, GA, Cambridge, UK, Manchester, UK, Philadelphia, PA, Kansas City, MO
 
 ## Current Opportunities
 

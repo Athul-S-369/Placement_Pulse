@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Chicago, IL, Thousand Oaks, CA, San Jose, CA, St. Louis, MO, Dallas, TX
+- **Locations:** Novato, CA, Jacksonville, FL, Dallas, TX, St. Louis, MO, NYC
 
 ## Current Opportunities
 

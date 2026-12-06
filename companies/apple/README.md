@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Santa Clara, CA, Beaverton, OR, San Jose, CA, San Diego, CA, Waltham, MA
+- **Locations:** United States, San Diego, CA, Beaverton, OR, Cupertino, CA, London, UK
 
 ## Current Opportunities
 

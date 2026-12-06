@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Chicago, IL, Southfield, MI, Chantilly, VA, Traverse City, MI, Manassas, VA
+- **Locations:** Jefferson City, MO, Traverse City, MI, Baltimore, MD, Westminster, CO, Manassas, VA
 
 ## Current Opportunities
 
