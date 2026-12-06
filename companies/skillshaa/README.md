@@ -1,6 +1,6 @@
 # 🏢 Skillshaa
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-05*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-06*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Dating WordPress: It’s Complicated, Until You Learn](https://unstop.com/workshops-webinars/dating-wordpress-its-complicated-until-you-learn-skillshaa-1818334) | Skillshaa | India | 🏢 Onsite | — | 2026-12-05 | Unstop |
 
 ## 📖 Interview Preparation
 

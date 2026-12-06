@@ -1,11 +1,11 @@
 # 🏢 Raydar
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-05*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-06*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** London, UK, SF, Austin, TX, Remote in USA, Remote in Canada, SF, Remote in USA
+- **Locations:** SF, Remote in USA, London, UK, SF, Austin, TX, Remote in USA, Remote in Canada
 
 ## Current Opportunities
 

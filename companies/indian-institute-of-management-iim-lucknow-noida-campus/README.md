@@ -1,6 +1,6 @@
 # 🏢 Indian Institute Of Management (IIM) Lucknow - Noida Campus
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-05*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-06*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Campus Ambassador Program](https://unstop.com/competitions/campus-ambassador-program-sanrakshan-2026-business-sustainability-conclave-indian-institute-of-management-i-1819005) | Indian Institute Of Management (IIM) Lucknow - Noida Campus | India | 🏢 Onsite | — | 2026-12-05 | Unstop |
 
 ## 📖 Interview Preparation
 

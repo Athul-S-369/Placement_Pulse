@@ -1,11 +1,11 @@
 # 🏢 Jobs for Humanity
 
-**8 active opportunities** | **8 total tracked** | *Last updated: 2026-12-05*
+**8 active opportunities** | **8 total tracked** | *Last updated: 2026-12-06*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Manchester, UK, Pasadena, CA, Kansas City, MO, Bakersfield, CA, Cambridge, UK
+- **Categories:** Fresher Job, Internship
+- **Locations:** Pasadena, CA, Atlanta, GA, Manchester, UK, Kansas City, MO, Cambridge, UK
 
 ## Current Opportunities
 

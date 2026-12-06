@@ -1,6 +1,6 @@
 # 🏢 Chetana's Ramprasad Khandelwal Institute of Management And Research (CRKIMR), Mumbai
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-05*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-06*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [ESSENCE - From Idea to Impact](https://unstop.com/competitions/essence-from-idea-to-impact-essence-from-ideas-to-impact-chetanas-ramprasad-khandelwal-institute-of-managem-1826325) | Chetana's Ramprasad Khandelwal Institute of Management And Research (CRKIMR), Mumbai | India | 🏢 Onsite | — | 2026-12-05 | Unstop |
 
 ## 📖 Interview Preparation
 

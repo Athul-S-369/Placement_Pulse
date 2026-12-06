@@ -1,6 +1,6 @@
 # 🏢 Vats Mobility
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-05*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-06*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Vats Mobility – National Business & Innovation Challenge 2026](https://unstop.com/competitions/vats-mobility-national-business-innovation-challenge-2026-vats-mobility-1810863) | Vats Mobility | India | 🏢 Onsite | — | 2026-12-05 | Unstop |
 
 ## 📖 Interview Preparation
 

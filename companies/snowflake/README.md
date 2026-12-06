@@ -1,11 +1,11 @@
 # 🏢 Snowflake
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-05*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-06*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Menlo Park, CA, Bellevue, WA, Bellevue, WA
+- **Locations:** Bellevue, WA, Menlo Park, CA, Bellevue, WA
 
 ## Current Opportunities
 

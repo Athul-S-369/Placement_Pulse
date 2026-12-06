@@ -1,6 +1,6 @@
 # 🏢 Management Development Institute (MDI), Gurgaon
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-05*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-06*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Vincenza 13.0 - The International Business Plan Competition](https://unstop.com/competitions/vincenza-130-the-international-business-plan-competition-delphique-2026-mdi-1804689) | Management Development Institute (MDI), Gurgaon | India | 🏢 Onsite | — | 2026-12-05 | Unstop |
 
 ## 📖 Interview Preparation
 

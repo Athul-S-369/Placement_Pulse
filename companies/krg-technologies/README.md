@@ -1,11 +1,11 @@
 # 🏢 KRG Technologies
 
-**6 active opportunities** | **6 total tracked** | *Last updated: 2026-12-05*
+**6 active opportunities** | **6 total tracked** | *Last updated: 2026-12-06*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Redmond, WA, Hillsboro, OR, Phoenix, AZ, Folsom, CA, Bellevue, WA
+- **Locations:** Folsom, CA, Tampa, FL, Redmond, WA, Hillsboro, OR, Phoenix, AZ
 
 ## Current Opportunities
 

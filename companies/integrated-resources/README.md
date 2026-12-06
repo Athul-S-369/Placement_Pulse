@@ -1,11 +1,11 @@
 # 🏢 Integrated Resources
 
-**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-05*
+**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-06*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Boston, MA, Milwaukee, WI, Birmingham, AL, Santa Clara, CA, Cambridge, MA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Birmingham, AL, Hickory, NC, Milwaukee, WI, Boston, MA, Cambridge, MA
 
 ## Current Opportunities
 

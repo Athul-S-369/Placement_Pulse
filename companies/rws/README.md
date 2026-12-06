@@ -1,11 +1,11 @@
 # 🏢 RWS
 
-**5 active opportunities** | **5 total tracked** | *Last updated: 2026-12-05*
+**5 active opportunities** | **5 total tracked** | *Last updated: 2026-12-06*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Illinois, Remote in Canada, Remote in USA, North Carolina, Texas
+- **Categories:** Fresher Job, Internship
+- **Locations:** Remote in USA, Texas, North Carolina, Remote in Canada, Illinois
 
 ## Current Opportunities
 

@@ -1,11 +1,11 @@
 # 🏢 Howden
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-05*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-06*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** London, UK, Remote in UK
+- **Locations:** Remote in UK, London, UK
 
 ## Current Opportunities
 
