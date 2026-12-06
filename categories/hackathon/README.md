@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**146 active** | **694 expired** | **840 total**
+**149 active** | **694 expired** | **843 total**
 
 *Last updated: 2026-12-06*
 
@@ -16,6 +16,9 @@
 | [CloudQuest - PVGCET (Quiz)](https://unstop.com/quiz/cloudquest-pvgcet-quiz-pune-vidyarthi-grihas-college-of-engineering-and-technology-pvgcet-nashik-1844723) | Pune Vidyarthi Griha's College of Engineering and Technology (PVGCET), Nashik | India | 🏢 Onsite | — | 2027-01-05 | Unstop |
 | [CloudQuest - Priyadarshini Bhagwati College of Engineering (Quiz)](https://unstop.com/quiz/cloudquest-priyadarshini-bhagwati-college-of-engineering-quiz-priyadarshini-bhagwati-college-of-engineering-pbce-na-1845333) | Priyadarshini Bhagwati College Of Engineering (PBCE), Nagpur | India | 🏢 Onsite | — | 2027-01-03 | Unstop |
 | [CloudQuest - Saraswati College of Engineering (Quiz)](https://unstop.com/quiz/cloudquest-saraswati-college-of-engineering-saraswati-college-of-engineering-kharghar-1845330) | Saraswati College of Engineering, Kharghar | India | 🏢 Onsite | — | 2027-01-03 | Unstop |
+| [.NET Conf 2026 – LiftUp Syndicate](https://unstop.com/workshops-webinars/net-conf-2026-liftup-syndicate-ignou-1846519) | IGNOU | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
+| [WEBATHON 3.0](https://unstop.com/hackathons/webathon-30-mh-saboo-siddik-college-of-engineering-1842576) | M.H. Saboo Siddik College Of Engineering | India | 🏢 Onsite | — | 2027-01-21 | Unstop |
+| [VERSEHACK 1.0 -Open Innovation Hackathon](https://unstop.com/hackathons/versehack-10-open-innovation-hackathon-buildverse-community-1845342) | BuildVerse Community | India | 🏢 Onsite | — | 2027-01-06 | Unstop |
 | [Young Cognitive Researchers Challenge](https://unstop.com/competitions/young-cognitive-researchers-challenge-indian-cognitive-festival-2026-youth-cognitive-mission-1844133) | Youth Cognitive Mission | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [Foodpreneur](https://unstop.com/quiz/foodpreneur-birla-institute-of-management-technology-bimtech-greater-noida-1844963) | Birla Institute of Management Technology (BIMTECH), Greater Noida | India | 🏢 Onsite | — | 2026-12-07 | Unstop |
 | [Realms 2.0 – National XR Hackathon](https://unstop.com/hackathons/realms-20-national-xr-hackathon-kj-somaiya-college-of-science-commerce-mumbai-maharashtra-1844916) | KJ Somaiya College Of Science & Commerce, Mumbai, Maharashtra | India | 🏢 Onsite | — | 2026-12-21 | Unstop |
@@ -105,9 +108,6 @@
 | [Buildfest 2026](https://unstop.com/hackathons/buildfest-2026-learnix-labs-1814814) | Learnix Labs | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
 | [Merry Shipmas Bengaluru: Christmas AI Hackathon](https://unstop.com/hackathons/merry-shipmas-bengaluru-christmas-ai-hackathon-nerdconf-1820028) | NERDCONF | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
 | [WinterArc: 30 Days of Money](https://unstop.com/competitions/winterarc-30-days-of-money-fined-1819963) | Fined | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
-| [Maria Philip Future Leaders Debate Competition 2026 - 2027](https://unstop.com/events/maria-philip-future-leaders-debate-competition-2026-2027-xavier-institute-of-management-entrepreneurship-chennai-1817803) | Xavier Institute of Management & Entrepreneurship, Chennai | India | 🏢 Onsite | — | 2027-02-22 | Unstop |
-| [Prompt War & Syntax Squad](https://unstop.com/hackathons/prompt-war-syntax-squad-padmabhooshan-vasantdada-patil-institute-of-technology-pvpit-pune-1818490) | Padmabhooshan Vasantdada Patil Institute of Technology (PVPIT), Pune | India | 🏢 Onsite | — | 2026-12-09 | Unstop |
-| [Awaaz-e-Muqabla 2026](https://unstop.com/events/awaaz-e-muqabla-2026-shout-networking-pvt-ltd-1818215) | Shout Networking Pvt. Ltd. | India | 🏢 Onsite | — | 2026-12-10 | Unstop |
 
 ## Recently Expired
 

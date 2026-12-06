@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Washington, DC, Westminster, CO, Jefferson City, MO, Bloomington, MN, Bluemont, VA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Chicago, IL, Southfield, MI, Chantilly, VA, Traverse City, MI, Manassas, VA
 
 ## Current Opportunities
 

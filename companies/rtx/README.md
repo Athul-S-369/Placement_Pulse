@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Longueuil, QC, Canada, Remote in USA, Barrie, ON, Canada, Cedar Rapids, IA, Goleta, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Cedar Rapids, IA, Remote in USA, Andover, MA, Remote in USA, Richardson, TX, McKinney, TX
 
 ## Current Opportunities
 
