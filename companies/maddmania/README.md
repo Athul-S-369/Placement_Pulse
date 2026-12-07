@@ -1,6 +1,6 @@
 # 🏢 Maddmania
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-06*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-07*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [The Impossible Quiz Challenge 2026](https://unstop.com/quiz/the-impossible-quiz-challenge-2026-maddmania-1822028) | Maddmania | India | 🏢 Onsite | — | 2026-12-06 | Unstop |
 
 ## 📖 Interview Preparation
 

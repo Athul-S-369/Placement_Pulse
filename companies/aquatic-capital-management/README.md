@@ -1,11 +1,11 @@
 # 🏢 Aquatic Capital Management
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-06*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-07*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** London, UK, Chicago, IL, Chicago, IL, NYC
+- **Categories:** Fresher Job, Internship
+- **Locations:** Chicago, IL, NYC, London, UK, Chicago, IL
 
 ## Current Opportunities
 

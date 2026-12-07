@@ -1,10 +1,10 @@
 # 🏢 Wash U
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-06*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-07*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
+- **Categories:** Fresher Job, Internship
 - **Locations:** Remote in USA, St. Louis, MO
 
 ## Current Opportunities

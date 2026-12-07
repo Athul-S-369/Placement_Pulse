@@ -1,11 +1,11 @@
 # 🏢 AMERICAN SYSTEMS
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-06*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-07*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Quantico, VA, Colorado Springs, CO, Lakewood, CO
+- **Locations:** Lakewood, CO, Quantico, VA, Colorado Springs, CO
 
 ## Current Opportunities
 

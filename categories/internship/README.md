@@ -1,13 +1,14 @@
 # 🎓 Internship
 
-**955 active** | **0 expired** | **955 total**
+**956 active** | **0 expired** | **956 total**
 
-*Last updated: 2026-12-06*
+*Last updated: 2026-12-07*
 
 ## Active Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [DFT Intern](https://jobs.ashbyhq.com/Etched/5f1f5739-3b58-467c-b351-ff183c94d96d/application) | Etched | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |
 | [AI & Technology Support Intern](https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007) | DLH | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Machine Intelligence Intern](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212) | Draper | Cambridge, MA, Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Student Intern](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1) | University Corporation for Atmospheric Research | Remote in USA, Boulder, CO | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
@@ -107,4 +108,3 @@
 | [Model Risk Intern](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Long-Term-Model-Risk-Intern_R623) | Federal Home Loan Bank of Indianapolis | Indianapolis, IN | 🏢 Onsite | — | — | SimplifyJobs / PittCSC |
 | [Research Fellow](https://job-boards.greenhouse.io/snorkelai/jobs/6175199004) | Snorkel AI | SF, Remote in USA, NYC | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Software Engineer Intern](https://jobs.ashbyhq.com/exa/a9e01521-66f1-481b-89da-ec01d4620f16/application) | Exa Labs | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |
-| [Software Engineer Intern](https://job-boards.greenhouse.io/khanacademy/jobs/8250259) | Khan Academy | Remote in USA, Remote in Canada | 🌐 Remote | — | — | SimplifyJobs / PittCSC |

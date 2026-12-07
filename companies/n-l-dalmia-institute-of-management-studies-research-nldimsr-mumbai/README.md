@@ -1,6 +1,6 @@
 # 🏢 N. L. Dalmia Institute of Management Studies & Research (NLDIMSR), Mumbai
 
-**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-06*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-07*
 
 ## Overview
 

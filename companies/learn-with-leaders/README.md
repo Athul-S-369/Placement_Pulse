@@ -1,6 +1,6 @@
 # 🏢 Learn With Leaders
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-06*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-07*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Global Stock Market Challenge](https://unstop.com/competitions/global-stock-market-challenge-global-stock-market-challenge-by-learn-with-leaders-learn-with-leaders-1836280) | Learn With Leaders | India | 🏢 Onsite | — | 2026-12-06 | Unstop |
 
 ## 📖 Interview Preparation
 

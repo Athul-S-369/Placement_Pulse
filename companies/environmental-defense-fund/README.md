@@ -1,11 +1,11 @@
 # 🏢 Environmental Defense Fund
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-06*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-07*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Remote in USA, St. Petersburg, FL, Boston, MA, Washington, DC, SF, Austin, TX, Remote in USA, Raleigh, NC, NYC, Boulder, CO, New Orleans, LA, Remote in USA
+- **Categories:** Fresher Job, Internship
+- **Locations:** New Orleans, LA, Remote in USA, Remote in USA, St. Petersburg, FL, Boston, MA, Washington, DC, SF, Austin, TX, Remote in USA, Raleigh, NC, NYC, Boulder, CO
 
 ## Current Opportunities
 

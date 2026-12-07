@@ -1,6 +1,6 @@
 # 🏢 Hackyard Technologies Pvt limited
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-06*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-07*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Adaption Dataset Challenge](https://unstop.com/hackathons/adaption-dataset-challenge-hackyard-technologies-pvt-limited-1799281) | Hackyard Technologies Pvt limited | India | 🏢 Onsite | — | 2026-12-06 | Unstop |
 
 ## 📖 Interview Preparation
 

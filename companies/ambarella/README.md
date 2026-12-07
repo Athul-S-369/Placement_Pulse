@@ -1,11 +1,11 @@
 # 🏢 Ambarella
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-06*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-07*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** United States, Remote / Various
+- **Locations:** Remote / Various, United States
 
 ## Current Opportunities
 

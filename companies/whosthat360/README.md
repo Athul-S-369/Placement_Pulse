@@ -1,6 +1,6 @@
 # 🏢 Whosthat360
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-06*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-07*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Whosthat360 National Talent Hunt for Content Creators](https://unstop.com/competitions/crp-whosthat360-national-talent-hunt-for-content-creators-whosthat360-1830428) | Whosthat360 | India | 🏢 Onsite | — | 2026-12-06 | Unstop |
 
 ## 📖 Interview Preparation
 

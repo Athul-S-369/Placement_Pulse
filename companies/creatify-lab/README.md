@@ -1,11 +1,11 @@
 # 🏢 Creatify Lab
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-06*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-07*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Mountain View, CA, Remote / Various
+- **Locations:** Remote / Various, Mountain View, CA
 
 ## Current Opportunities
 

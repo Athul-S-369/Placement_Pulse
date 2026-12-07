@@ -1,11 +1,11 @@
 # 🏢 Latitude
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-06*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-07*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Danbury, CT, Baltimore, MD
+- **Locations:** Baltimore, MD, Danbury, CT
 
 ## Current Opportunities
 

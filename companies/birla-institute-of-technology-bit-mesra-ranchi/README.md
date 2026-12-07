@@ -1,6 +1,6 @@
 # 🏢 Birla Institute of Technology (BIT), Mesra, Ranchi
 
-**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-06*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-07*
 
 ## Overview
 

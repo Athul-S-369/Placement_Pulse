@@ -1,11 +1,11 @@
 # 🏢 TikTok
 
-**5 active opportunities** | **5 total tracked** | *Last updated: 2026-12-06*
+**5 active opportunities** | **5 total tracked** | *Last updated: 2026-12-07*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** London, UK, Seattle, WA, Remote / Various, NYC, San Jose, CA
+- **Locations:** San Jose, CA, London, UK, NYC, Seattle, WA, Remote / Various
 
 ## Current Opportunities
 
