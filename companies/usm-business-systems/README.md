@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Chantilly, VA, Traverse City, MI, Augusta, ME, Southfield, MI, San Antonio, TX
+- **Categories:** Internship, Fresher Job
+- **Locations:** Chicago, IL, Dublin, OH, Traverse City, MI, Alexandria, VA, El Segundo, CA
 
 ## Current Opportunities
 

@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Calgary, AB, Canada, Princeton, NJ, Waukegan, IL, Alameda, CA, Oakland, CA
+- **Locations:** Princeton, NJ, Radcliff, KY, Alameda, CA, Salt Lake City, UT, Calgary, AB, Canada
 
 ## Current Opportunities
 

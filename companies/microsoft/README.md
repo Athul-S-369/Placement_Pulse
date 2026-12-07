@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship, Student Ambassador
-- **Locations:** Cambridge, MA, Kitsap County, WA, Redmond, WA, Berkeley, CA, Burlington, MA, Cambridge, MA, Mountain View, CA, Remote in USA, Vancouver, BC, Canada
+- **Categories:** Student Ambassador, Internship, Fresher Job
+- **Locations:** India (Campus), Redmond, WA, NYC, Mountain View, CA, NYC, Cambridge, MA, NYC
 
 ## Current Opportunities
 

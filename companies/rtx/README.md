@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Remote in USA, Richardson, TX, Remote in USA, Huntsville, AL, Fort Wayne, IN, Barrie, ON, Canada
+- **Categories:** Internship, Fresher Job
+- **Locations:** Remote in USA, Richardson, TX, Arlington, VA, McKinney, TX, Barrie, ON, Canada, Huntsville, AL
 
 ## Current Opportunities
 

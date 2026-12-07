@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Ottawa, ON, Canada, San Jose, CA, United States, Vancouver, BC, Canada, NYC, Sunnyvale, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Sunnyvale, CA, United States, NYC, Sunnyvale, CA, San Jose, CA, Allentown, PA
 
 ## Current Opportunities
 
