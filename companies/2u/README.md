@@ -1,11 +1,11 @@
 # 🏢 2U
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-07*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-08*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Arlington, VA, Alexandria, VA
+- **Locations:** Alexandria, VA, Arlington, VA
 
 ## Current Opportunities
 

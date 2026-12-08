@@ -1,11 +1,11 @@
 # 🏢 Elevance Health
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-07*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-08*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Indianapolis, IN, Richmond, VA, Chicago, IL, Atlanta, GA, Indianapolis, IN
+- **Locations:** Indianapolis, IN, Indianapolis, IN, Richmond, VA, Chicago, IL, Atlanta, GA
 
 ## Current Opportunities
 

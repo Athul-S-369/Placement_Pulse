@@ -1,6 +1,6 @@
 # 🏢 Centre for Scientific Outreach
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-07*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-08*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Be Part of History! 3,000 Gliders World Record Attempt at NAO 2026](https://unstop.com/events/be-part-of-history-3000-gliders-world-record-attempt-at-nao-2026-centre-for-scientific-outreach-1829144) | Centre for Scientific Outreach | India | 🏢 Onsite | — | 2026-12-07 | Unstop |
 
 ## 📖 Interview Preparation
 

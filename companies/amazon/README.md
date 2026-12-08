@@ -1,11 +1,11 @@
 # 🏢 Amazon
 
-**15 active opportunities** | **16 total tracked** | *Last updated: 2026-12-07*
+**15 active opportunities** | **16 total tracked** | *Last updated: 2026-12-08*
 
 ## Overview
 
-- **Categories:** Hackathon, Internship, Fresher Job
-- **Locations:** Sunnyvale, CA, Seattle, WA, Wakefield, MA, Westborough, MA, Tempe, AZ, Indianapolis, IN, Hyderabad, Telangana, India, Seattle, WA, SF
+- **Categories:** Fresher Job, Internship, Hackathon
+- **Locations:** NYC, Seattle, WA, SF, Fredericksburg, VA, Ashburn, VA, Manassas, VA, Reston, VA, Dulles, VA, Bellevue, WA, India
 
 ## Current Opportunities
 

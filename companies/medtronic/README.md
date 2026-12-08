@@ -1,11 +1,11 @@
 # 🏢 Medtronic
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-07*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-08*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Blaine, MN, Remote in UK
+- **Locations:** Remote in UK, Blaine, MN
 
 ## Current Opportunities
 

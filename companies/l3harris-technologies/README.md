@@ -1,11 +1,11 @@
 # 🏢 L3Harris Technologies
 
-**7 active opportunities** | **7 total tracked** | *Last updated: 2026-12-07*
+**7 active opportunities** | **7 total tracked** | *Last updated: 2026-12-08*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Cincinnati, OH, Melbourne, FL, Rochester, NY, El Dorado, AR, Waco, TX
+- **Locations:** Rochester, NY, Ottawa, ON, Canada, Philadelphia, PA, Cincinnati, OH, El Dorado, AR
 
 ## Current Opportunities
 

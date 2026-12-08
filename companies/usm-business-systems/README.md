@@ -1,11 +1,11 @@
 # 🏢 USM Business Systems
 
-**21 active opportunities** | **21 total tracked** | *Last updated: 2026-12-07*
+**21 active opportunities** | **21 total tracked** | *Last updated: 2026-12-08*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Chicago, IL, Dublin, OH, Traverse City, MI, Alexandria, VA, El Segundo, CA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Chicago, IL, Dublin, OH, Traverse City, MI, Alexandria, VA, Columbus, OH
 
 ## Current Opportunities
 

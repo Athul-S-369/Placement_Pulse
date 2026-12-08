@@ -1,11 +1,11 @@
 # 🏢 xAI
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-07*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-08*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Remote in USA, Remote in UK, Remote in Australia, Remote in Canada, Remote in USA, Palo Alto, CA
+- **Locations:** Palo Alto, CA, Remote in USA, Remote in USA, Remote in UK, Remote in Australia, Remote in Canada
 
 ## Current Opportunities
 

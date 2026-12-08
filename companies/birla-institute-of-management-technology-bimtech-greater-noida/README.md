@@ -1,6 +1,6 @@
 # 🏢 Birla Institute of Management Technology (BIMTECH), Greater Noida
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-07*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-08*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Foodpreneur](https://unstop.com/quiz/foodpreneur-birla-institute-of-management-technology-bimtech-greater-noida-1844963) | Birla Institute of Management Technology (BIMTECH), Greater Noida | India | 🏢 Onsite | — | 2026-12-07 | Unstop |
 
 ## 📖 Interview Preparation
 

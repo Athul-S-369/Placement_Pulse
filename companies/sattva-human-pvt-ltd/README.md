@@ -1,6 +1,6 @@
 # 🏢 Sattva human Pvt. Ltd.
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-07*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-08*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Google Gemini For Bharat](https://unstop.com/competitions/google-gemini-for-bharat-sattva-human-pvt-ltd-1824222) | Sattva human Pvt. Ltd. | India | 🏢 Onsite | — | 2026-12-07 | Unstop |
 
 ## 📖 Interview Preparation
 

@@ -1,6 +1,6 @@
 # 🏢 Knowledge Institute of Technology (KIoT), Tamil Nadu
 
-**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-07*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-08*
 
 ## Overview
 

@@ -1,11 +1,11 @@
 # 🏢 Guidehouse
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-07*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-08*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Houston, TX, Remote in USA, San Antonio, TX, Atlanta, GA, Remote in USA, Atlanta, GA, Remote in USA
+- **Locations:** Remote in USA, Remote in USA, Atlanta, GA, Houston, TX, Remote in USA, San Antonio, TX, Atlanta, GA
 
 ## Current Opportunities
 

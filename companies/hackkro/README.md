@@ -1,6 +1,6 @@
 # 🏢 HackKro
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-07*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-08*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [HackKro CodeByte 2026](https://unstop.com/hackathons/hackkro-codebyte-2026-hackkro-1807297) | HackKro | India | 🏢 Onsite | — | 2026-12-07 | Unstop |
 
 ## 📖 Interview Preparation
 

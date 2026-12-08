@@ -1,11 +1,11 @@
 # 🏢 Real Chemistry
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-07*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-08*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** United States, Remote in USA
+- **Locations:** Remote in USA, United States
 
 ## Current Opportunities
 
