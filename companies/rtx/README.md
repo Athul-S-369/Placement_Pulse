@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Cedar Rapids, IA, McKinney, TX, Andover, MA, Longueuil, QC, Canada, Barrie, ON, Canada
+- **Categories:** Internship, Fresher Job
+- **Locations:** Andover, MA, Indianapolis, IN, Cedar Rapids, IA, Longueuil, QC, Canada, Remote in USA, Richardson, TX
 
 ## Current Opportunities
 

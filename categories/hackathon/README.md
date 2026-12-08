@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**142 active** | **709 expired** | **851 total**
+**144 active** | **709 expired** | **853 total**
 
 *Last updated: 2026-12-08*
 
@@ -13,6 +13,8 @@
 | [Comminent presents Hacker Town](https://unstop.com/hackathons/comminent-presents-hacker-town-bmsce-ieee-student-branch-1844747) | BMSCE IEEE Student Branch | India | 🏢 Onsite | — | 2026-12-13 | Unstop |
 | [Skillinf App Design Challenge 2026 – Design the Future of Skillinf](https://unstop.com/hackathons/skillinf-app-design-challenge-2026-design-the-future-of-skillinf-skillinf-1849209) | Skillinf | India | 🏢 Onsite | — | 2026-12-20 | Unstop |
 | [Ideathon 2026 Competition](https://unstop.com/competitions/ideathon-2026-competition-national-institute-of-securities-markets-nism-1828032) | National Institute of Securities Markets (NISM) | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
+| [Quant Quiz](https://unstop.com/quiz/quant-quiz-indian-institute-of-technology-iit-jodhpur-1850390) | Indian Institute of Technology (IIT), Jodhpur | India | 🏢 Onsite | — | 2027-02-21 | Unstop |
+| [Hackathon/Codechallenges](https://unstop.com/hackathons/hackathoncodechallenges-axis-institute-of-technology-and-management-1850693) | Axis Institute of Technology and Management | India | 🏢 Onsite | — | 2026-12-23 | Unstop |
 | [CODEX Buildathon 2026](https://unstop.com/hackathons/codex-buildathon-2026-xerox-1839978) | XEROX | India | 🏢 Onsite | — | 2027-12-01 | Unstop |
 | [MIND-MATRIX](https://unstop.com/events/mind-matrix-gravity-2k26-jaipuria-institute-of-management-noida-1847868) | Jaipuria Institute of Management (JIM), Noida | India | 🏢 Onsite | — | 2026-12-21 | Unstop |
 | [NeXuS 3.0](https://unstop.com/competitions/nexus-30-kj-somaiya-institute-of-management-studies-and-research-1831382) | KJ Somaiya Institute of Management Studies and Research | India | 🏢 Onsite | — | 2026-12-19 | Unstop |
@@ -106,8 +108,6 @@
 | [Digital Marketing & Advertisement Challenge](https://unstop.com/competitions/digital-marketing-advertisement-challenge-kaivalya-2027-indian-institute-of-management-iim-kozhikode-kochi--1818601) | Indian Institute of Management (IIM), Kozhikode - Kochi Campus | India | 🏢 Onsite | — | 2027-02-28 | Unstop |
 | [Rajasthan Police Hackathon 2026](https://unstop.com/hackathons/rajasthan-police-hackathon-2026-rajasthan-police-rajasathana-palsa-1818639) | Rajasthan Police (राजस्थान पुलिस) | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
 | [Buildfest 2026](https://unstop.com/hackathons/buildfest-2026-learnix-labs-1814814) | Learnix Labs | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
-| [Merry Shipmas Bengaluru: Christmas AI Hackathon](https://unstop.com/hackathons/merry-shipmas-bengaluru-christmas-ai-hackathon-nerdconf-1820028) | NERDCONF | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
-| [WinterArc: 30 Days of Money](https://unstop.com/competitions/winterarc-30-days-of-money-fined-1819963) | Fined | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
 
 ## Recently Expired
 

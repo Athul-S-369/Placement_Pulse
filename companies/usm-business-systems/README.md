@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Chantilly, VA, Alexandria, VA, Washington, DC, Chicago, IL, Bluemont, VA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Rochester, MI, San Antonio, TX, Chicago, IL, NYC, Southfield, MI
 
 ## Current Opportunities
 

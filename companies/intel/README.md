@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Hillsboro, OR, Remote in Canada, Hillsboro, OR, Phoenix, AZ, Santa Clara, CA, Phoenix, AZ
+- **Categories:** Internship, Fresher Job
+- **Locations:** Remote in USA, Hillsboro, OR, Phoenix, AZ, Remote in Canada, Austin, TX, Santa Clara, CA, Hillsboro, OR, Folsom, CA
 
 ## Current Opportunities
 

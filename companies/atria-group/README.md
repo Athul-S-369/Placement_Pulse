@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Dallas, TX, San Jose, CA, Plainview, NY, NYC, Novato, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Thousand Oaks, CA, Jacksonville, FL, Chicago, IL, Dallas, TX, Hartford, CT
 
 ## Current Opportunities
 

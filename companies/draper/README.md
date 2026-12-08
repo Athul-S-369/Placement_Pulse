@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Cambridge, MA, Cambridge, MA, Remote in USA
+- **Locations:** Cambridge, MA, Remote in USA, Cambridge, MA
 
 ## Current Opportunities
 
