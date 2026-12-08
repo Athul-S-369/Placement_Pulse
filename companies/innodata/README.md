@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** New Mexico, Mississippi, Remote in USA, Ohio, South Carolina
+- **Locations:** West Virginia, Ohio, New Mexico, Wisconsin, Utah
 
 ## Current Opportunities
 

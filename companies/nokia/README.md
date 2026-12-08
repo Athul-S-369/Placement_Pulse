@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** California, United States, San Jose, CA, Naperville, IL, Ottawa, ON, Canada
+- **Locations:** San Jose, CA, California, Naperville, IL, Dallas, TX, Allentown, PA, Canada
 
 ## Current Opportunities
 

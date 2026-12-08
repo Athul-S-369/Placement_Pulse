@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** NYC, Chicago, IL, St. Louis, MO, San Jose, CA, Alpharetta, GA
+- **Locations:** Dallas, TX, San Jose, CA, Plainview, NY, NYC, Novato, CA
 
 ## Current Opportunities
 

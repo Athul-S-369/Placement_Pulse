@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Chicago, IL, Dublin, OH, Traverse City, MI, Alexandria, VA, Columbus, OH
+- **Locations:** Chantilly, VA, Alexandria, VA, Washington, DC, Chicago, IL, Bluemont, VA
 
 ## Current Opportunities
 
