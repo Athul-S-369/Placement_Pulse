@@ -1,8 +1,8 @@
 # 🏆 Hackathon
 
-**144 active** | **709 expired** | **853 total**
+**139 active** | **714 expired** | **853 total**
 
-*Last updated: 2026-12-08*
+*Last updated: 2026-12-09*
 
 ## Active Opportunities
 
@@ -35,9 +35,6 @@
 | [Beyond Limits 2027](https://unstop.com/hackathons/beyond-limits-2027-beunwrapd-1844080) | Beunwrapd | India | 🏢 Onsite | — | 2027-02-01 | Unstop |
 | [Surrogate Entrepreneur National Quiz 2026](https://unstop.com/quiz/surrogate-entrepreneur-national-quiz-2026-national-entrepreneurship-series-2026-think-compete-lead-surrogate-entrep-1842560) | Surrogate Entrepreneur | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
 | [TechFiesta'27](https://unstop.com/hackathons/techfiesta27-pune-institute-of-computer-technology-pict-pune-1842625) | Pune Institute Of Computer Technology (PICT) Pune | India | 🏢 Onsite | — | 2027-02-21 | Unstop |
-| [Start Exploring in Policy Challenge (SEIP-C) | Mumbai Chapter](https://unstop.com/competitions/start-exploring-in-policy-challenge-seip-c-mumbai-chapter-india-house-1843851) | India house | India | 🏢 Onsite | — | 2026-12-08 | Unstop |
-| [National-Level Startup Pitching & Investment Competition](https://unstop.com/competitions/national-level-startup-pitching-investment-competition-esummit27-malaviya-national-institute-of-technology--1842558) | Malaviya National Institute of Technology (MNIT), Jaipur | India | 🏢 Onsite | — | 2026-12-08 | Unstop |
-| [Group Dance — Rhythms of the World: A Global Dance Euphoria](https://unstop.com/events/group-dance-rhythms-of-the-world-a-global-dance-euphoria-ims-ghaziabad-1842441) | IMS Ghaziabad | India | 🏢 Onsite | — | 2026-12-08 | Unstop |
 | [One Question Away from 1](https://unstop.com/quiz/one-question-away-from-1-pixoquest-1841447) | Pixoquest | India | 🏢 Onsite | — | 2026-12-17 | Unstop |
 | [EchoVerse 2026](https://unstop.com/hackathons/echoverse-2026-echo-engineers-1841591) | ECHO ENGINEERS | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
 | [Online Stock Trading Competition - Mudhrayudha](https://unstop.com/competitions/online-stock-trading-competition-mudhrayudha-vaikunth-mehta-national-institute-of-cooperative-management-va-1842038) | Vaikunth Mehta National Institute of Cooperative Management (VAMNICOM), Pune, Maharashtra | India | 🏢 Onsite | — | 2026-12-18 | Unstop |
@@ -80,7 +77,6 @@
 | [UNIVION: CHRONOS DE NOVO](https://unstop.com/hackathons/univion-chronos-de-novo-sieeds-1826867) | SIEEDS | India | 🏢 Onsite | — | 2027-01-16 | Unstop |
 | [NextGen Tech Quiz 2026](https://unstop.com/quiz/nextgen-tech-quiz-2026-inspire-leap-pvt-ltd-1827890) | Inspire Leap Pvt Ltd | India | 🏢 Onsite | — | 2026-12-10 | Unstop |
 | [Finaholics Concord Case Competition](https://unstop.com/competitions/finaholics-concord-case-competition-institute-of-management-technology-imt-nagpur-1828503) | Institute of Management Technology (IMT), Nagpur | India | 🏢 Onsite | — | 2026-12-11 | Unstop |
-| [Consultimate 11.0](https://unstop.com/competitions/consultimate-110-international-management-institute-imi-new-delhi-1829315) | International Management Institute (IMI), New Delhi | India | 🏢 Onsite | — | 2026-12-08 | Unstop |
 | [PromptWars x NEXORA](https://unstop.com/hackathons/promptwars-x-nexora-promptwars-x-nexora-nexora-navyug-1817824) | NEXORA Navyug | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
 | [PDH Open Tech & Innovation Challenge 2026](https://unstop.com/competitions/pdh-tech-ecosystem-chapter-builder-challenge-2026-prayagraj-devhub-1829032) | Prayagraj DevHub | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [Find Your North 2026: The Career Compass Challenge](https://unstop.com/quiz/find-your-north-2026-the-career-compass-challenge-the-north-axis-1824861) | The North Axis | India | 🏢 Onsite | — | 2026-12-13 | Unstop |
@@ -94,7 +90,6 @@
 | [National Finance Olympiad 2027](https://unstop.com/quiz/national-finance-olympiad-2027-shri-ram-college-of-commerce-srcc-1772202) | Shri Ram College of Commerce (SRCC) | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
 | [Kshitij '26 - The Case Study Competition](https://unstop.com/competitions/kshitij-26-the-case-study-competition-xim-university-bhubaneswar-1806010) | XIM University, Bhubaneswar | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
 | [OpenVerse '26](https://unstop.com/hackathons/openverse-26-campus-code-1821473) | Campus Code | India | 🏢 Onsite | — | 2027-01-01 | Unstop |
-| [BlackPanda Labs CTF 2026 | Free International Cybersecurity Competition](https://unstop.com/hackathons/blackpanda-labs-ctf-2026-free-international-cybersecurity-competition-blackpandalabs-1825506) | blackpandalabs | India | 🏢 Onsite | — | 2026-12-08 | Unstop |
 | [Zenith'2k26](https://unstop.com/hackathons/zenith2k26-mlr-institute-of-technology-mlrit-hyderabad-1826211) | MLR Institute Of Technology (MLRIT), Hyderabad | India | 🏢 Onsite | — | 2026-12-13 | Unstop |
 | [Reckown Challenge by Reckitt](https://unstop.com/competitions/crp-reckown-challenge-by-reckitt-reckitt-1818137) | Reckitt | India | 🏢 Onsite | — | 2026-12-16 | Unstop |
 | [Beyond the Frame - Reel Making Competition](https://unstop.com/events/beyond-the-frame-reel-making-competition-e-summit26-lnct-group-of-colleges-bhopal-madhya-pradesh-1823833) | LNCT Group of Colleges, Bhopal, Madhya Pradesh | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
@@ -108,11 +103,21 @@
 | [Digital Marketing & Advertisement Challenge](https://unstop.com/competitions/digital-marketing-advertisement-challenge-kaivalya-2027-indian-institute-of-management-iim-kozhikode-kochi--1818601) | Indian Institute of Management (IIM), Kozhikode - Kochi Campus | India | 🏢 Onsite | — | 2027-02-28 | Unstop |
 | [Rajasthan Police Hackathon 2026](https://unstop.com/hackathons/rajasthan-police-hackathon-2026-rajasthan-police-rajasathana-palsa-1818639) | Rajasthan Police (राजस्थान पुलिस) | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
 | [Buildfest 2026](https://unstop.com/hackathons/buildfest-2026-learnix-labs-1814814) | Learnix Labs | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
+| [Merry Shipmas Bengaluru: Christmas AI Hackathon](https://unstop.com/hackathons/merry-shipmas-bengaluru-christmas-ai-hackathon-nerdconf-1820028) | NERDCONF | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
+| [WinterArc: 30 Days of Money](https://unstop.com/competitions/winterarc-30-days-of-money-fined-1819963) | Fined | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
+| [Maria Philip Future Leaders Debate Competition 2026 - 2027](https://unstop.com/events/maria-philip-future-leaders-debate-competition-2026-2027-xavier-institute-of-management-entrepreneurship-chennai-1817803) | Xavier Institute of Management & Entrepreneurship, Chennai | India | 🏢 Onsite | — | 2027-02-22 | Unstop |
+| [Prompt War & Syntax Squad](https://unstop.com/hackathons/prompt-war-syntax-squad-padmabhooshan-vasantdada-patil-institute-of-technology-pvpit-pune-1818490) | Padmabhooshan Vasantdada Patil Institute of Technology (PVPIT), Pune | India | 🏢 Onsite | — | 2026-12-09 | Unstop |
+| [Awaaz-e-Muqabla 2026](https://unstop.com/events/awaaz-e-muqabla-2026-shout-networking-pvt-ltd-1818215) | Shout Networking Pvt. Ltd. | India | 🏢 Onsite | — | 2026-12-10 | Unstop |
 
 ## Recently Expired
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [BlackPanda Labs CTF 2026 | Free International Cybersecurity Competition](https://unstop.com/hackathons/blackpanda-labs-ctf-2026-free-international-cybersecurity-competition-blackpandalabs-1825506) | blackpandalabs | India | 🏢 Onsite | — | 2026-12-08 | Unstop |
+| [Consultimate 11.0](https://unstop.com/competitions/consultimate-110-international-management-institute-imi-new-delhi-1829315) | International Management Institute (IMI), New Delhi | India | 🏢 Onsite | — | 2026-12-08 | Unstop |
+| [Start Exploring in Policy Challenge (SEIP-C) | Mumbai Chapter](https://unstop.com/competitions/start-exploring-in-policy-challenge-seip-c-mumbai-chapter-india-house-1843851) | India house | India | 🏢 Onsite | — | 2026-12-08 | Unstop |
+| [National-Level Startup Pitching & Investment Competition](https://unstop.com/competitions/national-level-startup-pitching-investment-competition-esummit27-malaviya-national-institute-of-technology--1842558) | Malaviya National Institute of Technology (MNIT), Jaipur | India | 🏢 Onsite | — | 2026-12-08 | Unstop |
+| [Group Dance — Rhythms of the World: A Global Dance Euphoria](https://unstop.com/events/group-dance-rhythms-of-the-world-a-global-dance-euphoria-ims-ghaziabad-1842441) | IMS Ghaziabad | India | 🏢 Onsite | — | 2026-12-08 | Unstop |
 | [HackKro CodeByte 2026](https://unstop.com/hackathons/hackkro-codebyte-2026-hackkro-1807297) | HackKro | India | 🏢 Onsite | — | 2026-12-07 | Unstop |
 | [Klueless: Treasure Hunt](https://unstop.com/events/klueless-treasure-hunt-iris-2027-indian-institute-of-management-iim-indore-mumbai-campus-1823678) | Indian Institute of Management (IIM), Indore - Mumbai Campus | India | 🏢 Onsite | — | 2026-12-07 | Unstop |
 | [Google Gemini For Bharat](https://unstop.com/competitions/google-gemini-for-bharat-sattva-human-pvt-ltd-1824222) | Sattva human Pvt. Ltd. | India | 🏢 Onsite | — | 2026-12-07 | Unstop |
@@ -128,8 +133,3 @@
 | [Playground Battle: The Maths Shooter Contest](https://unstop.com/competitions/playground-battle-the-maths-shooter-contest-mind-race-1834396) | Mind Race | India | 🏢 Onsite | — | 2026-12-06 | Unstop |
 | [Whosthat360 National Talent Hunt for Content Creators](https://unstop.com/competitions/crp-whosthat360-national-talent-hunt-for-content-creators-whosthat360-1830428) | Whosthat360 | India | 🏢 Onsite | — | 2026-12-06 | Unstop |
 | [Global Stock Market Challenge](https://unstop.com/competitions/global-stock-market-challenge-global-stock-market-challenge-by-learn-with-leaders-learn-with-leaders-1836280) | Learn With Leaders | India | 🏢 Onsite | — | 2026-12-06 | Unstop |
-| [League Of Nations 12.0](https://unstop.com/competitions/league-of-nations-120-impelz-120-institute-of-management-technology-imt-hyderabad-1792031) | Institute of Management Technology (IMT), Hyderabad | India | 🏢 Onsite | — | 2026-12-05 | Unstop |
-| [Vats Mobility – National Business & Innovation Challenge 2026](https://unstop.com/competitions/vats-mobility-national-business-innovation-challenge-2026-vats-mobility-1810863) | Vats Mobility | India | 🏢 Onsite | — | 2026-12-05 | Unstop |
-| [Vincenza 13.0 - The International Business Plan Competition](https://unstop.com/competitions/vincenza-130-the-international-business-plan-competition-delphique-2026-mdi-1804689) | Management Development Institute (MDI), Gurgaon | India | 🏢 Onsite | — | 2026-12-05 | Unstop |
-| [Project Elevate: Young Business Strategists](https://unstop.com/competitions/project-elevate-young-business-strategists-project-elevate-1817828) | Project Elevate | India | 🏢 Onsite | — | 2026-12-05 | Unstop |
-| [Dating WordPress: It’s Complicated, Until You Learn](https://unstop.com/workshops-webinars/dating-wordpress-its-complicated-until-you-learn-skillshaa-1818334) | Skillshaa | India | 🏢 Onsite | — | 2026-12-05 | Unstop |

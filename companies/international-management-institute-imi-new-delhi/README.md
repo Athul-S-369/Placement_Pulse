@@ -1,6 +1,6 @@
 # 🏢 International Management Institute (IMI), New Delhi
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-08*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-09*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Consultimate 11.0](https://unstop.com/competitions/consultimate-110-international-management-institute-imi-new-delhi-1829315) | International Management Institute (IMI), New Delhi | India | 🏢 Onsite | — | 2026-12-08 | Unstop |
 
 ## 📖 Interview Preparation
 

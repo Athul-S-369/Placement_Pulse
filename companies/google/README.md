@@ -1,11 +1,11 @@
 # 🏢 Google
 
-**5 active opportunities** | **6 total tracked** | *Last updated: 2026-12-08*
+**5 active opportunities** | **6 total tracked** | *Last updated: 2026-12-09*
 
 ## Overview
 
-- **Categories:** Open Source Program, Fresher Job
-- **Locations:** Irvine, CA, Remote, Sunnyvale, CA, Seattle, WA, Mountain View, CA
+- **Categories:** Fresher Job, Open Source Program
+- **Locations:** Irvine, CA, Seattle, WA, London, UK, Remote, Mountain View, CA
 
 ## Current Opportunities
 

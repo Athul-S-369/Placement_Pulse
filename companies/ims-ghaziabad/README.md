@@ -1,6 +1,6 @@
 # 🏢 IMS Ghaziabad
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-08*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-09*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Group Dance — Rhythms of the World: A Global Dance Euphoria](https://unstop.com/events/group-dance-rhythms-of-the-world-a-global-dance-euphoria-ims-ghaziabad-1842441) | IMS Ghaziabad | India | 🏢 Onsite | — | 2026-12-08 | Unstop |
 
 ## 📖 Interview Preparation
 

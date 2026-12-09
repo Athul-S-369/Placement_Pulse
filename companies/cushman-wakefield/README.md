@@ -1,11 +1,11 @@
 # 🏢 Cushman & Wakefield
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-08*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-09*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Indianapolis, IN, Houston, TX, Nashville, TN, Austin, TX, Chicago, IL, St. Louis, MO, Phoenix, AZ, Denver, CO, Atlanta, GA, Remote in UK
+- **Locations:** Remote in UK, Indianapolis, IN, Houston, TX, Nashville, TN, Austin, TX, Chicago, IL, St. Louis, MO, Phoenix, AZ, Denver, CO, Atlanta, GA
 
 ## Current Opportunities
 

@@ -1,11 +1,11 @@
 # 🏢 RTX
 
-**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-08*
+**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-09*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Andover, MA, Indianapolis, IN, Cedar Rapids, IA, Longueuil, QC, Canada, Remote in USA, Richardson, TX
+- **Categories:** Fresher Job, Internship
+- **Locations:** Goleta, CA, Longueuil, QC, Canada, Indianapolis, IN, Remote in USA, Richardson, TX, McKinney, TX
 
 ## Current Opportunities
 

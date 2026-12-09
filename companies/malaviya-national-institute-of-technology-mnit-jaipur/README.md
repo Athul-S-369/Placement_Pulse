@@ -1,6 +1,6 @@
 # 🏢 Malaviya National Institute of Technology (MNIT), Jaipur
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-08*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-09*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [National-Level Startup Pitching & Investment Competition](https://unstop.com/competitions/national-level-startup-pitching-investment-competition-esummit27-malaviya-national-institute-of-technology--1842558) | Malaviya National Institute of Technology (MNIT), Jaipur | India | 🏢 Onsite | — | 2026-12-08 | Unstop |
 
 ## 📖 Interview Preparation
 
