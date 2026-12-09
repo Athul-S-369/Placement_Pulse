@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Rochester, NY, Remote in Canada, Ottawa, ON, Canada, Remote in Canada, Québec City, QC, Canada
+- **Categories:** Internship, Fresher Job
+- **Locations:** Rochester, NY, Remote in Canada, Québec City, QC, Canada, Ottawa, ON, Canada, Remote in Canada
 
 ## Current Opportunities
 

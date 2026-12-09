@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Manchester, UK, Whiteley, UK, Cardiff, UK, Bakersfield, CA, Kansas City, MO, Pasadena, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Kansas City, MO, Philadelphia, PA, Manchester, UK, Whiteley, UK, Cardiff, UK, Cambridge, UK
 
 ## Current Opportunities
 

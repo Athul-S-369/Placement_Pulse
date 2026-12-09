@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Westminster, CO, Traverse City, MI, Alexandria, VA, Chantilly, VA, Augusta, ME
+- **Categories:** Internship, Fresher Job
+- **Locations:** Westminster, CO, Manassas, VA, Columbus, OH, Alexandria, VA, Jefferson City, MO
 
 ## Current Opportunities
 

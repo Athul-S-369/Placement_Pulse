@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-09T11:54:50.340153Z",
+  "generated_at": "2026-12-09T23:40:10.610440Z",
   "date": "2026-12-09",
-  "total": 3341,
-  "active": 2626,
-  "new_today": 199,
-  "companies": 2562,
+  "total": 3345,
+  "active": 2630,
+  "new_today": 198,
+  "companies": 2565,
   "categories": {
     "fresher-job": 1518,
-    "internship": 960,
-    "hackathon": 857,
+    "internship": 961,
+    "hackathon": 860,
     "open-source-program": 2,
     "fellowship": 2,
     "student-ambassador": 2
@@ -96,7 +96,7 @@
     }
   ],
   "domain_tags": {
-    "ai-ml": 435,
+    "ai-ml": 436,
     "data-science": 230,
     "software-engineering": 501,
     "backend": 25,
@@ -109,7 +109,7 @@
     "cloud": 33
   },
   "work_modes": {
-    "remote": 692,
-    "onsite": 2649
+    "remote": 693,
+    "onsite": 2652
   }
 }

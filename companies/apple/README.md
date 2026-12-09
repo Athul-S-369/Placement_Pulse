@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Morrisville, NC, Waltham, MA, Seattle, WA, United States, Gloucester, UK
+- **Categories:** Internship, Fresher Job
+- **Locations:** Cupertino, CA, Cambridge, MA, California, Gloucester, UK, London, UK
 
 ## Current Opportunities
 

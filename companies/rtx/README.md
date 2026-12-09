@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Longueuil, QC, Canada, Barrie, ON, Canada, McKinney, TX, Cedar Rapids, IA, Huntsville, AL
+- **Categories:** Internship, Fresher Job
+- **Locations:** Indianapolis, IN, McKinney, TX, Longueuil, QC, Canada, Barrie, ON, Canada, Arlington, VA
 
 ## Current Opportunities
 

@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Ambler, PA, Elmira, NY, Milwaukee, WI, North Haven, CT, Cambridge, MA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Cambridge, MA, Birmingham, AL, Elmira, NY, Cherry Hills Village, CO, Hickory, NC
 
 ## Current Opportunities
 

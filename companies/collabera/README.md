@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Salt Lake City, UT, Waukegan, IL, Alameda, CA, Eagan, MN, Calgary, AB, Canada
+- **Locations:** Oakland, CA, Salt Lake City, UT, Alameda, CA, Eagan, MN, Calgary, AB, Canada
 
 ## Current Opportunities
 
