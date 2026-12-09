@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Ottawa, ON, Canada, Allentown, PA, Jackson Township, NJ, Naperville, IL, Canada
+- **Locations:** Naperville, IL, Dallas, TX, San Jose, CA, Jackson Township, NJ, Ottawa, ON, Canada, United States
 
 ## Current Opportunities
 

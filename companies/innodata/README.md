@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** South Carolina, West Virginia, New Mexico, Mississippi, Louisiana
+- **Locations:** Wyoming, Minnesota, South Carolina, Mississippi, Louisiana
 
 ## Current Opportunities
 

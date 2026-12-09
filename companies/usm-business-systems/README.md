@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Bloomington, MN, San Antonio, TX, Bluemont, VA, Westminster, CO, Baltimore, MD
+- **Locations:** Westminster, CO, Traverse City, MI, Alexandria, VA, Chantilly, VA, Augusta, ME
 
 ## Current Opportunities
 

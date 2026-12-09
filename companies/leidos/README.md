@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Reston, VA, Columbia, MD, Chesapeake, VA, Indianapolis, IN, Aurora, CO, Annapolis Junction, MD, Alexandria, VA, San Diego, CA
+- **Locations:** Columbia, MD, Chesapeake, VA, Huntsville, AL, Reston, VA, Annapolis Junction, MD
 
 ## Current Opportunities
 

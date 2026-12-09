@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Aurora, CO, Morrisville, NC, Remote in USA, Linthicum Heights, MD, Aurora, CO, Morrisville, NC, Annapolis Junction, MD, San Antonio, TX, Remote in USA, Wright-Patterson AFB, OH, Warner Robins, GA
+- **Locations:** Wright-Patterson AFB, OH, Northridge, LA, Melbourne, FL, Escondido, CA, Palmdale, CA, Warner Robins, GA
 
 ## Current Opportunities
 

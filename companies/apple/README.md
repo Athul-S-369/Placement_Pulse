@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** San Diego, CA, Seattle, WA, London, UK, Austin, TX, Gloucester, UK
+- **Locations:** Morrisville, NC, Waltham, MA, Seattle, WA, United States, Gloucester, UK
 
 ## Current Opportunities
 

@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Elmira, NY, Birmingham, AL, Westborough, MA, Cherry Hills Village, CO, Santa Clara, CA
+- **Locations:** Ambler, PA, Elmira, NY, Milwaukee, WI, North Haven, CT, Cambridge, MA
 
 ## Current Opportunities
 
