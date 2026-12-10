@@ -1,11 +1,11 @@
 # 🏢 ByteDance
 
-**4 active opportunities** | **4 total tracked** | *Last updated: 2026-12-09*
+**4 active opportunities** | **4 total tracked** | *Last updated: 2026-12-10*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** San Jose, CA, Seattle, WA, San Diego, CA, Remote / Various
+- **Locations:** San Diego, CA, Seattle, WA, San Jose, CA, Remote / Various
 
 ## Current Opportunities
 

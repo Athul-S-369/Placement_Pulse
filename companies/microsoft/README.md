@@ -1,11 +1,11 @@
 # 🏢 Microsoft
 
-**16 active opportunities** | **16 total tracked** | *Last updated: 2026-12-09*
+**16 active opportunities** | **16 total tracked** | *Last updated: 2026-12-10*
 
 ## Overview
 
-- **Categories:** Student Ambassador, Internship, Fresher Job
-- **Locations:** Redmond, WA, NYC, Cambridge, MA, Redmond, WA, Annapolis Junction, MD, Reston, VA, Berkeley, CA, Burlington, MA, India (Campus)
+- **Categories:** Fresher Job, Student Ambassador, Internship
+- **Locations:** Redmond, WA, NYC, Berkeley, CA, Burlington, MA, Cambridge, MA, NYC, NYC, Annapolis Junction, MD, Reston, VA
 
 ## Current Opportunities
 

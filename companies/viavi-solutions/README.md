@@ -1,11 +1,11 @@
 # 🏢 Viavi Solutions
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-09*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-10*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Remote in USA, Indianapolis, IN
+- **Categories:** Fresher Job, Internship
+- **Locations:** Indianapolis, IN, Remote in USA
 
 ## Current Opportunities
 

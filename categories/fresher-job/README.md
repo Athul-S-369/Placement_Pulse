@@ -1,13 +1,14 @@
 # 💼 Fresher Job
 
-**1518 active** | **0 expired** | **1518 total**
+**1519 active** | **0 expired** | **1519 total**
 
-*Last updated: 2026-12-09*
+*Last updated: 2026-12-10*
 
 ## Active Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Analytics Engineer 1](https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/Analytics-Engineer-I_JR101768) | Tandem Diabetes Care | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Data Scientist 3 Entry Level - Pricing & Product Analytics](https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Data-Scientist-III--Entry-Level----Pricing---Product-Analytics_R0122982) | USAA | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Software Engineer 1](https://job-boards.greenhouse.io/pathward/jobs/6275418004) | Pathward | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Context Data Analyst 1](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Context-Data-Analyst-I---Wisdom-AI_1679085-1) | Centene | Pennsylvania, Iowa, California, Texas, Florida, South Carolina, Georgia, Arizona, Tennessee, Colorado, NYC, Massachusetts, North Carolina, Missouri, Ohio, Indiana, Michigan, Illinois | 🏢 Onsite | — | — | SimplifyJobs New Grad |
@@ -107,4 +108,3 @@
 | [Associate Software Engineer](https://evolent.wd1.myworkdayjobs.com/External/job/Work-at-Home/Associate-Software-Engineer_JR-916896) | Evolent | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Software Engineer](https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Remote---Canada/Software-Engineer--December-2026-Grads-_JR15324) | DraftKings | Remote in Canada | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Senior Software Engineer](https://flexerasoftware.wd1.myworkdayjobs.com/FlexeraSoftware/job/Home-United-States/Senior-AI-Augmented-Software-Engineer_17762) | Flexera | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
-| [Healthcare Reporting Analyst 1](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Healthcare-Reporting-Analyst-I_351300) | Cleveland Clinic | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |

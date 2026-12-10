@@ -1,13 +1,14 @@
 # 🎓 Internship
 
-**961 active** | **0 expired** | **961 total**
+**962 active** | **0 expired** | **962 total**
 
-*Last updated: 2026-12-09*
+*Last updated: 2026-12-10*
 
 ## Active Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Data Science Intern](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application?embed=true) | Bayesian Health | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Energy Supply Student Internship: Data Analytics and Data Science Intern](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) | EPRI | Remote in USA, Charlotte, NC | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Speech Intern 4](https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Speech-Intern-4_JR107037) | Centific | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |
 | [Application Engineer Intern](https://uop.avature.net/careers/JobDetail/26100) | University of Phoenix | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
@@ -107,4 +108,3 @@
 | [Business Intelligence Analyst Intern - Innovation & Data Science](https://www.businessolver.com/careers/openings/?gh_jid=8281727) | Businessolver | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Software Engineer – Machine Learning Intern/Co-op](http://jobs.ashbyhq.com/bree/5e79b2fd-164c-4e72-91ef-1b8fd1c5518a/application) | Bree | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |
 | [Mechatronics Intern](https://jobs.ashbyhq.com/physicalintelligence/0bcf909e-b38b-4276-91a1-e55c4c56a33a/application) | Physical Intelligence | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |
-| [Software Engineer Intern](https://jobs.ashbyhq.com/mercor/de3025e5-10ca-4d55-b688-eff0e647ac8d/application) | Mercor | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |

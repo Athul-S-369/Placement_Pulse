@@ -1,11 +1,11 @@
 # 🏢 Voltus
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-09*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-10*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Remote in USA, Remote in Canada, Remote / Various
+- **Categories:** Fresher Job, Internship
+- **Locations:** Remote / Various, Remote in USA, Remote in Canada
 
 ## Current Opportunities
 

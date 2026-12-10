@@ -1,11 +1,11 @@
 # 🏢 PAR Tech
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-09*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-10*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Utica, NY, Urbana, IL
+- **Locations:** Urbana, IL, Utica, NY
 
 ## Current Opportunities
 

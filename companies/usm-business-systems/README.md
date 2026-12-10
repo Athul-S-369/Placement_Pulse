@@ -1,11 +1,11 @@
 # 🏢 USM Business Systems
 
-**21 active opportunities** | **21 total tracked** | *Last updated: 2026-12-09*
+**21 active opportunities** | **21 total tracked** | *Last updated: 2026-12-10*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Westminster, CO, Manassas, VA, Columbus, OH, Alexandria, VA, Jefferson City, MO
+- **Categories:** Fresher Job, Internship
+- **Locations:** Chicago, IL, Bluemont, VA, California City, CA, Augusta, ME, Manassas, VA
 
 ## Current Opportunities
 

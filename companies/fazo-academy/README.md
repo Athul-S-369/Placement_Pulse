@@ -1,6 +1,6 @@
 # 🏢 Fazo Academy
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-09*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-10*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [The First Offer – Your Roadmap to an IT Career](https://unstop.com/workshops-webinars/the-first-offer-your-roadmap-to-an-it-career-fazo-academy-1827592) | Fazo Academy | India | 🏢 Onsite | — | 2026-12-09 | Unstop |
 
 ## 📖 Interview Preparation
 

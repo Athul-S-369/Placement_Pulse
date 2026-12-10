@@ -1,11 +1,11 @@
 # 🏢 Integrated Resources
 
-**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-09*
+**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-10*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Cambridge, MA, Birmingham, AL, Elmira, NY, Cherry Hills Village, CO, Hickory, NC
+- **Categories:** Fresher Job, Internship
+- **Locations:** Boston, MA, Hickory, NC, Cherry Hills Village, CO, Exton, PA, Cambridge, MA
 
 ## Current Opportunities
 

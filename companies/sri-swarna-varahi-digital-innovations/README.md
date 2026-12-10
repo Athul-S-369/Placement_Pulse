@@ -1,6 +1,6 @@
 # 🏢 Sri Swarna Varahi Digital Innovations
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-09*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-10*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [From Idea to Market: Product Thinking, User Research & Digital Growth](https://unstop.com/workshops-webinars/from-idea-to-market-product-thinking-user-research-digital-growth-sri-swarna-varahi-digital-innovatio-1827109) | Sri Swarna Varahi Digital Innovations | India | 🏢 Onsite | — | 2026-12-09 | Unstop |
 
 ## 📖 Interview Preparation
 
