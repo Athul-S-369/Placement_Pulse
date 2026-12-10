@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Chicago, IL, Bluemont, VA, California City, CA, Augusta, ME, Manassas, VA
+- **Locations:** Baltimore, MD, Chantilly, VA, Bluemont, VA, El Segundo, CA, Alexandria, VA
 
 ## Current Opportunities
 

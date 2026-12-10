@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Kansas City, MO, Kansas City, KS, Allen, TX, Ashburn, VA, Nashville, TN, Austin, TX, United States, United States
+- **Locations:** Allen, TX, United States, Pleasanton, CA, San Carlos, CA, Santa Clara, CA, Nashville, TN, Austin, TX, United States, Ashburn, VA
 
 ## Current Opportunities
 

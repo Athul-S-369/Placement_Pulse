@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** McKinney, TX, Cedar Rapids, IA, Goleta, CA, Indianapolis, IN, Remote in USA
+- **Locations:** Indianapolis, IN, Remote in USA, Richardson, TX, Barrie, ON, Canada, Goleta, CA, Huntsville, AL
 
 ## Current Opportunities
 

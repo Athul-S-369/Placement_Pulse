@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Texas, Brownsville, TX, Redmond, WA, Bothell, WA, Bastrop, TX
+- **Locations:** Texas, Bastrop, TX, Bothell, WA, Redmond, WA, Remote in USA, Remote in UK, Remote in Australia, Remote in Canada
 
 ## Current Opportunities
 

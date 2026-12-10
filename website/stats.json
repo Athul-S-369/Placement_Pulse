@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-10T06:24:56.455672Z",
+  "generated_at": "2026-12-10T14:47:38.964814Z",
   "date": "2026-12-10",
-  "total": 3351,
-  "active": 2632,
-  "new_today": 198,
-  "companies": 2571,
+  "total": 3354,
+  "active": 2635,
+  "new_today": 192,
+  "companies": 2573,
   "categories": {
     "fresher-job": 1519,
     "internship": 962,
-    "hackathon": 864,
+    "hackathon": 867,
     "open-source-program": 2,
     "fellowship": 2,
     "student-ambassador": 2
@@ -71,16 +71,16 @@
       "count": 10
     },
     {
+      "name": "Salesforce",
+      "count": 9
+    },
+    {
       "name": "Leidos",
       "count": 9
     },
     {
       "name": "Collabera",
       "count": 9
-    },
-    {
-      "name": "Salesforce",
-      "count": 8
     },
     {
       "name": "Northrop Grumman",
@@ -110,6 +110,6 @@
   },
   "work_modes": {
     "remote": 695,
-    "onsite": 2656
+    "onsite": 2659
   }
 }

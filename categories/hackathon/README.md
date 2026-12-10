@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**146 active** | **718 expired** | **864 total**
+**149 active** | **718 expired** | **867 total**
 
 *Last updated: 2026-12-10*
 
@@ -12,6 +12,9 @@
 | [SIDE QUEST IRL | Google Gemini Challenge](https://unstop.com/competitions/side-quest-irl-google-gemini-challenge-government-college-of-engineering-erode-1853128) | Government College of Engineering, Erode | India | 🏢 Onsite | — | 2026-12-16 | Unstop |
 | [AARAMBH -The HR Hackathon](https://unstop.com/hackathons/aarambh-the-hr-hackathon-mishuk-labs-1853268) | Mishuk Labs | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
 | [My 2027 Plan: Make it Happen Night](https://unstop.com/workshops-webinars/my-2027-plan-make-it-happen-night-my-2027-plan-make-it-happen-night-the-new-collegetnc-chennai-1853027) | The New College(TNC), Chennai | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
+| [AIforce League by Salesforce](https://unstop.com/workshops-webinars/crp-aiforce-league-by-salesforce-salesforce-1846866) | Salesforce | India | 🏢 Onsite | — | 2027-01-29 | Unstop |
+| [IDC-THINK-WAVE 2026](https://unstop.com/hackathons/idc-think-wave-2026-zeal-college-of-engineering-and-research-pune-1852026) | Zeal College of Engineering and Research, Pune. | India | 🏢 Onsite | — | 2026-12-19 | Unstop |
+| [Side Quest IRL – Google Gemini × Mood Indigo, IIT Bombay](https://unstop.com/quiz/side-quest-irl-google-gemini-mood-indigo-iit-bombay-greater-noida-institute-of-technology-gniot-1852524) | Greater Noida Institute of Technology (GNIOT) | India | 🏢 Onsite | — | 2026-12-15 | Unstop |
 | [Bug2Gold](https://unstop.com/hackathons/bug2gold-pragati-university-1851982) | Pragati university | India | 🏢 Onsite | — | 2026-12-10 | Unstop |
 | [CloudQuest - GH Raisoni College of Engineering](https://unstop.com/quiz/cloudquest-gh-raisoni-college-of-engineering-gh-raisoni-college-of-engineering-nagpur-1852071) | GH Raisoni College of Engineering Nagpur | India | 🏢 Onsite | — | 2027-01-03 | Unstop |
 | [ICEBERG HACKFEST'26](https://unstop.com/competitions/iceberg-hackfest26-iceberg-hackfest-sri-eshwar-college-of-engineering-sece-1851212) | Sri Eshwar College of Engineering (SECE) | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
@@ -105,9 +108,6 @@
 | [India AI Open 2026: Free AI Talent Contest for Students and Engineers](https://unstop.com/hackathons/india-ai-open-2026-free-ai-talent-contest-for-students-and-engineers-acciojob-1820502) | AccioJob | India | 🏢 Onsite | — | 2026-12-11 | Unstop |
 | [Mesa' Future Founders Challenge](https://unstop.com/competitions/mesa-future-founders-challenge-mesa-school-of-business-bangalore-1818973) | Mesa School of Business, Bangalore | India | 🏢 Onsite | — | 2027-01-29 | Unstop |
 | [Women for Worth](https://unstop.com/competitions/crp-women-for-worth-loreal-paris-x-entreprenaari-x-aspire-for-her-1806792) | LOreal Paris x EntrepreNaari x Aspire For Her | India | 🏢 Onsite | — | 2027-05-03 | Unstop |
-| [Rinnit Health Explainer Challenge 2026: Explain a Health Topic in Your Own Words](https://unstop.com/competitions/rinnit-health-explainer-challenge-2026-explain-a-health-topic-in-your-own-words-rinnit-1822625) | Rinnit | India | 🏢 Onsite | — | 2026-12-16 | Unstop |
-| [Hack 2027](https://unstop.com/hackathons/hack-2027-saveetha-university-1823379) | Saveetha University | India | 🏢 Onsite | — | 2027-01-20 | Unstop |
-| [BIOFORGE 2026 – Interdisciplinary Healthcare Innovation Hackathon](https://unstop.com/hackathons/bioforge-2026-interdisciplinary-healthcare-innovation-hackathon-dayananda-sagar-college-of-engineering-dsce-b-1819682) | Dayananda Sagar College of Engineering (DSCE), Bengaluru | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
 
 ## Recently Expired
 

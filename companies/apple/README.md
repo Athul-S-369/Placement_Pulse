@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Gloucester, UK, SF, Lafayette, KS, United States, Beaverton, OR
+- **Locations:** California, Seattle, WA, Waltham, MA, United States, SF
 
 ## Current Opportunities
 

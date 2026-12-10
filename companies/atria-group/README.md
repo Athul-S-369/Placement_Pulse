@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Broomfield, CO, NYC, Chicago, IL, San Jose, CA, Dallas, TX
+- **Locations:** Alpharetta, GA, St. Louis, MO, Chicago, IL, Jacksonville, FL, Plainview, NY
 
 ## Current Opportunities
 

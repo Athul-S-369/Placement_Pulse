@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Boston, MA, Hickory, NC, Cherry Hills Village, CO, Exton, PA, Cambridge, MA
+- **Locations:** Ambler, PA, Hickory, NC, Exton, PA, Milwaukee, WI, Cherry Hills Village, CO
 
 ## Current Opportunities
 
