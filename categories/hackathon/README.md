@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**142 active** | **729 expired** | **871 total**
+**143 active** | **729 expired** | **872 total**
 
 *Last updated: 2026-12-11*
 
@@ -12,6 +12,7 @@
 | [MY 2027: MAKE IT HAPPEN NIGHT](https://unstop.com/competitions/my-2027-make-it-happen-night-malla-reddy-engineering-college-for-women-1854778) | Malla Reddy Engineering College for Women | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
 | [Elite Coders Winter of Code 2026 | Campus Ambassador Program](https://unstop.com/quiz/elite-coders-winter-of-code-2026-campus-ambassador-program-gautam-buddha-university-gbu-greater-noida-1853956) | Gautam Buddha University (GBU), Greater Noida | India | 🏢 Onsite | — | 2026-12-20 | Unstop |
 | [DevSprint 2027 - National Online Hackathon](https://unstop.com/hackathons/devsprint-2027-national-online-hackathon-ibm-user-group-jalandhar-1854634) | IBM User Group Jalandhar | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
+| [FLAME MUN’27](https://unstop.com/competitions/flame-mun27-flame-kurukshetra-2027-flame-university-pune-1841045) | FLAME University, Pune | India | 🏢 Onsite | — | 2027-01-11 | Unstop |
 | [Side Quest IRL With Google Gemini](https://unstop.com/competitions/side-quest-irl-with-google-gemini-galgotias-university-gu-greater-noida-1852785) | Galgotias University (GU), Greater Noida | India | 🏢 Onsite | — | 2026-12-15 | Unstop |
 | [SIDE QUEST IRL | Google Gemini Challenge](https://unstop.com/competitions/side-quest-irl-google-gemini-challenge-government-college-of-engineering-erode-1853128) | Government College of Engineering, Erode | India | 🏢 Onsite | — | 2026-12-16 | Unstop |
 | [AARAMBH -The HR Hackathon](https://unstop.com/hackathons/aarambh-the-hr-hackathon-mishuk-labs-1853268) | Mishuk Labs | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
@@ -107,7 +108,6 @@
 | [Women for Worth](https://unstop.com/competitions/crp-women-for-worth-loreal-paris-x-entreprenaari-x-aspire-for-her-1806792) | LOreal Paris x EntrepreNaari x Aspire For Her | India | 🏢 Onsite | — | 2027-05-03 | Unstop |
 | [Rinnit Health Explainer Challenge 2026: Explain a Health Topic in Your Own Words](https://unstop.com/competitions/rinnit-health-explainer-challenge-2026-explain-a-health-topic-in-your-own-words-rinnit-1822625) | Rinnit | India | 🏢 Onsite | — | 2026-12-16 | Unstop |
 | [Hack 2027](https://unstop.com/hackathons/hack-2027-saveetha-university-1823379) | Saveetha University | India | 🏢 Onsite | — | 2027-01-20 | Unstop |
-| [BIOFORGE 2026 – Interdisciplinary Healthcare Innovation Hackathon](https://unstop.com/hackathons/bioforge-2026-interdisciplinary-healthcare-innovation-hackathon-dayananda-sagar-college-of-engineering-dsce-b-1819682) | Dayananda Sagar College of Engineering (DSCE), Bengaluru | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
 
 ## Recently Expired
 

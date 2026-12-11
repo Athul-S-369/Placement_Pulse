@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Gloucester, UK, London, UK, Cambridge, UK, Welwyn Garden City, UK, San Jose, CA, San Diego, CA, Beaverton, OR
+- **Locations:** Lafayette, KS, Seattle, WA, Santa Clara, CA, Cambridge, MA, California
 
 ## Current Opportunities
 

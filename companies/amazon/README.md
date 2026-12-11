@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job, Hackathon
-- **Locations:** Seattle, WA, SF, Fredericksburg, VA, Ashburn, VA, Manassas, VA, Reston, VA, Dulles, VA, Sunnyvale, CA, London, UK, Edinburgh, UK, Cambridge, UK, Seattle, WA
+- **Categories:** Hackathon, Internship, Fresher Job
+- **Locations:** Fredericksburg, VA, Ashburn, VA, Manassas, VA, Reston, VA, Dulles, VA, Tennessee, Chennai, Tamil Nadu, India, Indiana, Bellevue, WA, Seattle, WA, Seattle, WA, Wakefield, MA, Westborough, MA
 
 ## Current Opportunities
 

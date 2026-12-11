@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Hickory, NC, Ambler, PA, Santa Clara, CA, Cherry Hills Village, CO, Elmira, NY
+- **Locations:** Exton, PA, Milwaukee, WI, North Haven, CT, Cherry Hills Village, CO, Santa Clara, CA
 
 ## Current Opportunities
 

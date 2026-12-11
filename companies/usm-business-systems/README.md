@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Washington, DC, Rochester, MI, Baltimore, MD, Manassas, VA, Augusta, ME
+- **Locations:** Columbus, OH, Chicago, IL, El Segundo, CA, Baltimore, MD, San Antonio, TX
 
 ## Current Opportunities
 
