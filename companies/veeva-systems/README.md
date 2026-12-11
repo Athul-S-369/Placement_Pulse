@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Raleigh, NC, Kansas City, MO, Pleasanton, CA, London, UK, Toronto, ON, Canada
+- **Locations:** Toronto, ON, Canada, Raleigh, NC, London, UK, Kansas City, MO, Pleasanton, CA
 
 ## Current Opportunities
 

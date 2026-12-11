@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** West Athens, CA, Palo Alto, CA, Bothell, WA, Brownsville, TX, Sunnyvale, CA
+- **Locations:** Bastrop, TX, Irvine, CA, Cape Canaveral, FL, Brownsville, TX, Redmond, WA, McGregor, TX, West Athens, CA, Sunnyvale, CA, Sunnyvale, CA, Redmond, WA, Palo Alto, CA, Brownsville, TX
 
 ## Current Opportunities
 

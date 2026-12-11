@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Columbus, OH, Chicago, IL, El Segundo, CA, Baltimore, MD, San Antonio, TX
+- **Locations:** Traverse City, MI, Southfield, MI, Chantilly, VA, Bluemont, VA, Augusta, ME
 
 ## Current Opportunities
 

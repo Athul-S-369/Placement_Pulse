@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Exton, PA, Milwaukee, WI, North Haven, CT, Cherry Hills Village, CO, Santa Clara, CA
+- **Locations:** Cambridge, MA, Westborough, MA, Exton, PA, Milwaukee, WI, Cherry Hills Village, CO
 
 ## Current Opportunities
 

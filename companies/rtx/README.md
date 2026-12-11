@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** McKinney, TX, Arlington, VA, Indianapolis, IN, Huntsville, AL, Goleta, CA
+- **Locations:** Andover, MA, Remote in USA, Richardson, TX, Arlington, VA, Longueuil, QC, Canada, Indianapolis, IN
 
 ## Current Opportunities
 
