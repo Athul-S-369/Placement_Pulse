@@ -1,6 +1,6 @@
 # 🏢 MKSSS's Cummins College of Engineering for Women (CCOEW), Pune
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-10*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-11*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Code Club Online Assessment- For First Year Students](https://unstop.com/hackathons/code-club-online-assessment-for-first-year-students-mkssss-cummins-college-of-engineering-for-women-ccoew-pun-1852459) | MKSSS's Cummins College of Engineering for Women (CCOEW), Pune | India | 🏢 Onsite | — | 2026-12-10 | Unstop |
 
 ## 📖 Interview Preparation
 

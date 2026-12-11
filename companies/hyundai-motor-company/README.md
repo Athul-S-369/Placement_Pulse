@@ -1,11 +1,11 @@
 # 🏢 Hyundai Motor Company
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-10*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-11*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Irvine, CA, Montgomery, AL
+- **Locations:** Montgomery, AL, Irvine, CA
 
 ## Current Opportunities
 

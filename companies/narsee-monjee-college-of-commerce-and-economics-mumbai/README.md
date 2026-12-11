@@ -1,6 +1,6 @@
 # 🏢 Narsee Monjee College of Commerce and Economics, Mumbai
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-10*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-11*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Terminal 360](https://unstop.com/competitions/terminal-360-narsee-monjee-college-of-commerce-and-economics-mumbai-1801514) | Narsee Monjee College of Commerce and Economics, Mumbai | India | 🏢 Onsite | — | 2026-12-10 | Unstop |
 
 ## 📖 Interview Preparation
 

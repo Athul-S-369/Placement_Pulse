@@ -1,6 +1,6 @@
 # 🏢 Pragati university
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-10*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-11*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Bug2Gold](https://unstop.com/hackathons/bug2gold-pragati-university-1851982) | Pragati university | India | 🏢 Onsite | — | 2026-12-10 | Unstop |
 
 ## 📖 Interview Preparation
 

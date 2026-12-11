@@ -1,13 +1,14 @@
 # 🎓 Internship
 
-**962 active** | **0 expired** | **962 total**
+**963 active** | **0 expired** | **963 total**
 
-*Last updated: 2026-12-10*
+*Last updated: 2026-12-11*
 
 ## Active Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Managed Care Pharmacy Resident - Product Strategy & Development](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Managed-Care-Resident---Evernorth---Remote-Hybrid--Product-Strategy---Development-_26015016) | Cigna Group | Bloomington, MN, Remote in USA, Morris Plains, NJ, St. Louis, MO | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Data Science Intern](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application?embed=true) | Bayesian Health | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Energy Supply Student Internship: Data Analytics and Data Science Intern](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) | EPRI | Remote in USA, Charlotte, NC | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Speech Intern 4](https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Speech-Intern-4_JR107037) | Centific | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |
@@ -107,4 +108,3 @@
 | [Software Engineering Intern](https://job-boards.greenhouse.io/wikimedia/jobs/8268853) | Wikimedia Foundation | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Business Intelligence Analyst Intern - Innovation & Data Science](https://www.businessolver.com/careers/openings/?gh_jid=8281727) | Businessolver | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Software Engineer – Machine Learning Intern/Co-op](http://jobs.ashbyhq.com/bree/5e79b2fd-164c-4e72-91ef-1b8fd1c5518a/application) | Bree | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |
-| [Mechatronics Intern](https://jobs.ashbyhq.com/physicalintelligence/0bcf909e-b38b-4276-91a1-e55c4c56a33a/application) | Physical Intelligence | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |

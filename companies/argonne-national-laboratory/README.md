@@ -1,11 +1,11 @@
 # 🏢 Argonne National Laboratory
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-10*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-11*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Remote in USA, Woodridge, IL, Woodridge, IL
+- **Locations:** Woodridge, IL, Remote in USA, Woodridge, IL
 
 ## Current Opportunities
 

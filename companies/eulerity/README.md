@@ -1,11 +1,11 @@
 # 🏢 Eulerity
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-10*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-11*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** NYC, Remote / Various
+- **Locations:** Remote / Various, NYC
 
 ## Current Opportunities
 

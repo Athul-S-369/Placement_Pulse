@@ -1,6 +1,6 @@
 # 🏢 S2S
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-10*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-11*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [PromptX](https://unstop.com/competitions/promptx-s2s-1721995) | S2S | India | 🏢 Onsite | — | 2026-12-10 | Unstop |
 
 ## 📖 Interview Preparation
 

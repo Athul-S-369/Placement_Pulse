@@ -1,6 +1,6 @@
 # 🏢 Indian Institute of Plantation Management, Bengaluru
 
-**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-10*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-11*
 
 ## Overview
 

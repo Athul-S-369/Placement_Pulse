@@ -1,11 +1,11 @@
 # 🏢 The Walt Disney Company
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-10*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-11*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Bristol, CT, Glendale, CA
+- **Locations:** Glendale, CA, Bristol, CT
 
 ## Current Opportunities
 

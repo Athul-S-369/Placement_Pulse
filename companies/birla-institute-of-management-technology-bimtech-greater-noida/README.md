@@ -1,6 +1,6 @@
 # 🏢 Birla Institute of Management Technology (BIMTECH), Greater Noida
 
-**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-10*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-11*
 
 ## Overview
 
