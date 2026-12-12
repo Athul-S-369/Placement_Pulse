@@ -1,11 +1,11 @@
 # 🏢 Hewlett Packard (HP)
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-11*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-12*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Remote / Various, Vancouver, WA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Vancouver, WA, Remote / Various
 
 ## Current Opportunities
 

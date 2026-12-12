@@ -1,11 +1,11 @@
 # 🏢 Innodata
 
-**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-11*
+**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-12*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Louisiana, South Carolina, Utah, Mississippi, West Virginia
+- **Locations:** Wisconsin, South Carolina, Minnesota, Idaho, Utah
 
 ## Current Opportunities
 

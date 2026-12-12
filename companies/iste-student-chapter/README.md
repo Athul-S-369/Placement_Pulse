@@ -1,6 +1,6 @@
 # 🏢 ISTE Student chapter
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-11*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-12*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [RRB NTPC & RRB Station Master Test Series 2026](https://unstop.com/quiz/rrb-ntpc-rrb-station-master-test-series-2026-iste-student-chapter-1830610) | ISTE Student chapter | India | 🏢 Onsite | — | 2026-12-11 | Unstop |
 
 ## 📖 Interview Preparation
 

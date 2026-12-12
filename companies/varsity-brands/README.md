@@ -1,11 +1,11 @@
 # 🏢 Varsity Brands
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-11*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-12*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Farmers Branch, TX, Indianapolis, IN, Kansas, Texas, Indiana, Remote in USA
+- **Locations:** Kansas, Texas, Indiana, Remote in USA, Farmers Branch, TX, Indianapolis, IN
 
 ## Current Opportunities
 

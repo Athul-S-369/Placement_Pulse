@@ -1,6 +1,6 @@
 # 🏢 Malla Reddy Engineering College for Women
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-11*
+**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-12*
 
 ## Overview
 

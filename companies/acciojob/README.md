@@ -1,6 +1,6 @@
 # 🏢 AccioJob
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-11*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-12*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [India AI Open 2026: Free AI Talent Contest for Students and Engineers](https://unstop.com/hackathons/india-ai-open-2026-free-ai-talent-contest-for-students-and-engineers-acciojob-1820502) | AccioJob | India | 🏢 Onsite | — | 2026-12-11 | Unstop |
 
 ## 📖 Interview Preparation
 

@@ -1,13 +1,14 @@
 # 💼 Fresher Job
 
-**1523 active** | **0 expired** | **1523 total**
+**1524 active** | **0 expired** | **1524 total**
 
-*Last updated: 2026-12-11*
+*Last updated: 2026-12-12*
 
 ## Active Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Mid Revenue Cycle Reporting Associate](https://moffitt.wd108.myworkdayjobs.com/Moffitt/job/Moffitt-Business-Center/Mid-Revenue-Cycle-Reporting-Associate_R-6590) | Moffitt Cancer Center | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Unreal Gameplay Developer - Mobile Game](https://jobs.ashbyhq.com/redlygames/c26d3b00-aabc-4d9b-a28a-50085ad303a9/application?embed=true) | Redly Games | Remote in UK | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Software Developer 1](https://liberty.wd5.myworkdayjobs.com/lu_job_board_staff/job/Remote-Location/Software-Developer-I-for-Information-Services_R0013531) | Liberty University | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Quant Developer – Early Career](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344/apply) | Gauntlet Networks | SF, LA, Remote in USA, NYC, Remote in Canada, United States | 🌐 Remote | — | — | SimplifyJobs New Grad |
@@ -107,4 +108,3 @@
 | [Software Engineer 1](https://job-boards.greenhouse.io/startree/jobs/6235909004) | StarTree | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [AI Accelerator RTL Microarchitecture/Design Engineer](https://jobs.lever.co/rosaiclabs/261df0f6-b4c6-4711-a5ee-a0bb67bcb840/apply) | RosaicLabs | Remote in India, Austin, TX, Santa Clara, CA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [AI-Generated Images Found in the Wild](https://jobs.ashbyhq.com/kled-ai/9eb333fc-9443-47b8-b7c7-3bc36f9376c1/application?embed=true) | Kled AI | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
-| [Data Annotator](https://job-boards.greenhouse.io/torcrobotics/jobs/8916771002) | Torc Robotics | Remote in Canada | 🌐 Remote | — | — | SimplifyJobs New Grad |

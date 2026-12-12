@@ -1,6 +1,6 @@
 # 🏢 Institute of Management Technology (IMT), Nagpur
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-11*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-12*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Finaholics Concord Case Competition](https://unstop.com/competitions/finaholics-concord-case-competition-institute-of-management-technology-imt-nagpur-1828503) | Institute of Management Technology (IMT), Nagpur | India | 🏢 Onsite | — | 2026-12-11 | Unstop |
 
 ## 📖 Interview Preparation
 
