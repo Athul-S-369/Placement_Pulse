@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Minnesota, South Carolina, West Virginia, Utah, New Mexico
+- **Locations:** Minnesota, Utah, Wisconsin, Wyoming, New Mexico
 
 ## Current Opportunities
 

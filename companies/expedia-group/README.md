@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Seattle, WA, Austin, TX, San Jose, CA, Remote / Various, London, UK, Montreal, QC, Canada
+- **Categories:** Internship, Fresher Job
+- **Locations:** Seattle, WA, Austin, TX, San Jose, CA, London, UK, Remote / Various, Montreal, QC, Canada
 
 ## Current Opportunities
 

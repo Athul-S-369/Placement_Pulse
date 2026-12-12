@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** St. Louis, MO, Augusta, ME, Bloomington, MN, Rochester, MI, San Antonio, TX
+- **Categories:** Internship, Fresher Job
+- **Locations:** Baltimore, MD, Westminster, CO, Rochester, MI, Southfield, MI, Jefferson City, MO
 
 ## Current Opportunities
 

@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Farmers Branch, TX, Indianapolis, IN, Remote in USA, Kansas, Texas, Indiana
+- **Locations:** Remote in USA, Farmers Branch, TX, Indianapolis, IN, Kansas, Texas, Indiana
 
 ## Current Opportunities
 

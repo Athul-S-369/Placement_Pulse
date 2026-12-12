@@ -37,9 +37,9 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 
 ## Latest Run
 
-**December 12, 2026** &nbsp;—&nbsp; **91** Fresher Job &nbsp;·&nbsp; **90** Internship &nbsp;·&nbsp; **10** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
+**December 12, 2026** &nbsp;—&nbsp; **92** Fresher Job &nbsp;·&nbsp; **90** Internship &nbsp;·&nbsp; **7** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
 
-**197 opportunities** added or updated in the latest run (December 12, 2026).
+**195 opportunities** added or updated in the latest run (December 12, 2026).
 
 | Role | Company | Location | Category | Mode | Deadline |
 |------|---------|----------|----------|------|----------|
@@ -126,6 +126,7 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Applications Development Associate](https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/IN---TDC-1-IN110/Applications-Devt-Associate_R25029948) | United Parcel Service (UPS) | Indiana | Fresher Job | Onsite | — |
 | [Forensic Regulatory Data Analyst](https://apply.workable.com/utilisave-llc-1/j/9ED27658CC/apply) | UtiliSave | Remote in USA | Fresher Job | Remote | — |
 | [Embedded Firmware Engineer](https://karman.applytojob.com/apply/ZATv9CJjd9/Embedded-Firmware-Engineer) | Utilidata | Remote in USA | Fresher Job | Remote | — |
+| [Flexport (YC W14) Is Hiring in Indonesia, India, and Thailan...](https://www.flexport.com/company/careers/) | Various | India | Fresher Job | Onsite | — |
 | [Full Stack Developer](https://varsitybrands.wd503.myworkdayjobs.com/externalcareersite/job/Full-Stack-Developer_JR114516) | Varsity Brands | Farmers Branch, TX, India | Fresher Job | Onsite | — |
 | [Data Annotation Specialist - Object Detection](https://apply.workable.com/volga-partners/j/6371769632/apply) | Volga Partners | Remote in USA | Fresher Job | Remote | — |
 | [Junior Software Developer](https://wellhealthtechnologiescorp.applytojob.com/apply/URnVV0S4yQ/Junior-Software-Developer) | WELLSTAR Technologies | Remote in Canada | Fresher Job | Remote | — |
@@ -136,16 +137,13 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Data Engineer](https://apply.workable.com/neurohire-dot-a-i/j/C81E83EEFA/apply) | neurohire.ai | Remote in Canada | Fresher Job | Remote | — |
 | [Forward Deployed Engineer](https://apply.workable.com/neurohire-dot-a-i/j/59974A3466/apply) | neurohire.ai | Remote in USA | Fresher Job | Remote | — |
 | [C++ Developer](https://job-boards.eu.greenhouse.io/thinkcellsoftware/jobs/4844280101) | think-cell | Remote in UK | Fresher Job | Remote | — |
-| [First Orbit — Build using Kepler](https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637) | AI Charge labs | India | Hackathon | Onsite | 2026-12-29 |
 | [Udayam- Rising Beyond Limits](https://unstop.com/competitions/udayam-rising-beyond-limits-ibs-hyderabad-1858108) | ICFAI Business School (IBS), | India | Hackathon | Onsite | 2027-01-10 |
-| [Dashboard Dynasty (Excel+Power Bi)](https://unstop.com/competitions/dashboard-dynasty-excelpower-bi-zephyr-2026-ips-business-school-ipsbs-jaipur-1856163) | IPS Business School (IPSBS), | India | Hackathon | Onsite | 2026-12-17 |
+| [Zero To One - Product Management Hackathon](https://unstop.com/competitions/zero-to-one-product-management-hackathon-iim-mumbai-1848590) | Indian Institute of Manageme | India | Hackathon | Onsite | 2027-01-10 |
 | [Capture The Flag (CTF)](https://unstop.com/competitions/capture-the-flag-ctf-prometeo-70-indian-institute-of-technology-iit-jodhpur-1854417) | Indian Institute of Technolo | India | Hackathon | Onsite | 2027-02-25 |
-| [Northbound](https://unstop.com/events/northbound-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1843018) | Loyola Institute of Business | India | Hackathon | Onsite | 2027-02-13 |
-| [Is Vibe Coding Enough to Build AI Products?](https://unstop.com/workshops-webinars/is-vibe-coding-enough-to-build-ai-products-manathanshala-pvt-ltd-1855776) | Manathanshala Pvt. Ltd. | India | Hackathon | Onsite | 2026-12-19 |
-| [Web & Coding Basics](https://unstop.com/quiz/web-coding-basics-nimblux-1857835) | NIMBLUX | India | Hackathon | Onsite | 2027-01-01 |
-| [Earn Your First Income Challenge Wave 02](https://unstop.com/competitions/earn-your-first-income-challenge-wave-02-polygnan-foundation-1856255) | Polygnan Foundation | India | Hackathon | Onsite | 2027-01-20 |
-| [Poonji Vidhya Mock Stock Challenge 2026 - For School Student...](https://unstop.com/competitions/poonji-vidhya-finance-challenge-2026-for-class-12-students-poonji-vidya-technologies-private-limited-1856535) | Poonji Vidya Technologies Pr | India | Hackathon | Onsite | 2026-12-19 |
+| [RAMP - Business Strategy Competition (Track 1)](https://unstop.com/competitions/ramp-business-strategy-competition-track-1-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1858312) | Malaviya National Institute  | India | Hackathon | Onsite | 2027-01-17 |
+| [CFA Level 1 Fixed Income Live Mock Test](https://unstop.com/quiz/cfa-level-1-fixed-income-live-mock-test-poonji-vidya-technologies-private-limited-1858558) | Poonji Vidya Technologies Pr | India | Hackathon | Onsite | 2026-12-27 |
 | [Free Live Webinar on Cyber Security with AI](https://unstop.com/workshops-webinars/free-live-webinar-on-cyber-security-with-ai-quality-thought-info-systems-1857958) | Quality Thought Info Systems | India | Hackathon | Onsite | 2026-12-15 |
+| [.Net Assessment Portal 2026](https://unstop.com/quiz/net-assessment-portal-2026-ramco-institute-of-technology-rit-tamil-nadu-1858548) | Ramco Institute of Technolog | India | Hackathon | Onsite | 2026-12-26 |
 | [Software Engineer Intern](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217) | Acuity Insurance | Remote in USA, Sheboygan, | Internship | Remote | — |
 | [Careers at Adobe](https://careers.adobe.com/us/en/) | Adobe | India | Internship | Onsite | — |
 | [Product Data Intern - Product Data](https://allegion.wd5.myworkdayjobs.com/EarlyTalent_Careers/job/Indianapolis-IN---Hague-Rd/Summer-Intern---Product-Data_JR37448) | Allegion | Indianapolis, IN, Colorad | Internship | Onsite | — |
@@ -359,6 +357,6 @@ The 50 most recently added active opportunities across all categories.
 
 <sub>Open-source &nbsp;·&nbsp; No paid APIs &nbsp;·&nbsp; 100% free &nbsp;·&nbsp; Built for Indian students</sub>
 
-<sub>Last generated: 2026-12-12 08:23 UTC</sub>
+<sub>Last generated: 2026-12-12 15:01 UTC</sub>
 
 </div>

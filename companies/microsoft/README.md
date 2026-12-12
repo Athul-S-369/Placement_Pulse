@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Student Ambassador, Internship
-- **Locations:** Redmond, WA, Mountain View, CA, Cambridge, MA, Redmond, WA, NYC, Redmond, WA, NYC
+- **Categories:** Internship, Fresher Job, Student Ambassador
+- **Locations:** Annapolis Junction, MD, Reston, VA, Mountain View, CA, Redmond, WA, NYC, NYC, Cambridge, MA, Mountain View, CA
 
 ## Current Opportunities
 

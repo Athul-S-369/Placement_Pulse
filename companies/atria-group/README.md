@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Jacksonville, FL, St. Louis, MO, Chicago, IL, NYC, Alpharetta, GA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Thousand Oaks, CA, NYC, Novato, CA, Dallas, TX, Sunnyvale, CA
 
 ## Current Opportunities
 
