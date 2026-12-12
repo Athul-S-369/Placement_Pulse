@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** London, UK, California, Waltham, MA, Gloucester, UK, Austin, TX
+- **Locations:** London, UK, Cambridge, UK, Welwyn Garden City, UK, SF, California, Waltham, MA, San Jose, CA
 
 ## Current Opportunities
 

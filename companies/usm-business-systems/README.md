@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Traverse City, MI, Columbus, OH, Jefferson City, MO, Bluemont, VA, NYC
+- **Locations:** St. Louis, MO, Augusta, ME, Bloomington, MN, Rochester, MI, San Antonio, TX
 
 ## Current Opportunities
 

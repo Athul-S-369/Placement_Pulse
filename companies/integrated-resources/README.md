@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Ambler, PA, Elmira, NY, Exton, PA, Santa Clara, CA, North Haven, CT
+- **Locations:** Birmingham, AL, Boston, MA, Cherry Hills Village, CO, North Haven, CT, Exton, PA
 
 ## Current Opportunities
 

@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Broomfield, CO, Plainview, NY, Jacksonville, FL, Novato, CA, Thousand Oaks, CA
+- **Locations:** Jacksonville, FL, St. Louis, MO, Chicago, IL, NYC, Alpharetta, GA
 
 ## Current Opportunities
 

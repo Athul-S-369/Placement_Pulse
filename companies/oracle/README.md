@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Allen, TX, Nashville, TN, Austin, TX, United States, United States, Ashburn, VA, Santa Clara, CA
+- **Locations:** Seattle, WA, Santa Clara, CA, Kitchener, ON, Canada, Ashburn, VA, Kansas City, MO, Kansas City, KS, Nashville, TN, Austin, TX, United States
 
 ## Current Opportunities
 

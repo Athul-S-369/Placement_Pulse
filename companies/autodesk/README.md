@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Remote in Canada, Remote in UK, Toronto, ON, Canada, Remote in Canada, Vancouver, BC, Canada
+- **Locations:** Remote in Canada, Toronto, ON, Canada, Remote in Canada, Remote in UK, Vancouver, BC, Canada
 
 ## Current Opportunities
 

@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Longueuil, QC, Canada, Arlington, VA, Goleta, CA, Cedar Rapids, IA, Huntsville, AL
+- **Locations:** Longueuil, QC, Canada, Barrie, ON, Canada, Andover, MA, Arlington, VA, Fort Wayne, IN
 
 ## Current Opportunities
 
