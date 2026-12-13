@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Lafayette, KS, San Diego, CA, California, Austin, TX, London, UK, Cambridge, UK, Welwyn Garden City, UK
+- **Categories:** Internship, Fresher Job
+- **Locations:** Gloucester, UK, Austin, TX, Waltham, MA, SF, London, UK, Cambridge, UK, Welwyn Garden City, UK
 
 ## Current Opportunities
 

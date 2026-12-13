@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**143 active** | **738 expired** | **881 total**
+**144 active** | **738 expired** | **882 total**
 
 *Last updated: 2026-12-13*
 
@@ -11,6 +11,7 @@
 | [Baloon National Hackathon 2.0](https://unstop.com/hackathons/baloon-national-hackathon-20-baloon-1859127) | Baloon | India | 🏢 Onsite | — | 2026-12-28 | Unstop |
 | [Box-Football](https://unstop.com/events/box-football-energia-27-annual-sports-fest-of-rgipt-rajiv-gandhi-institute-of-petroleum-technology-1858745) | Rajiv Gandhi Institute Of Petroleum Technology | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
 | [Kho-Kho](https://unstop.com/events/kho-kho-energia-27-annual-sports-fest-of-rgipt-rajiv-gandhi-institute-of-petroleum-technology-rgipt-jais-uttar-pr-1858757) | Rajiv Gandhi Institute of Petroleum Technology (RGIPT), Jais, Uttar Pradesh | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
+| [Hack On-Line](https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718) | Hack On-Line | India | 🏢 Onsite | — | 2027-02-28 | Unstop |
 | [First Orbit — Build using Kepler](https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637) | AI Charge labs | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
 | [Earn Your First Income Challenge Wave 02](https://unstop.com/competitions/earn-your-first-income-challenge-wave-02-polygnan-foundation-1856255) | Polygnan Foundation | India | 🏢 Onsite | — | 2027-01-20 | Unstop |
 | [Northbound](https://unstop.com/events/northbound-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1843018) | Loyola Institute of Business Administration (LIBA), Chennai | India | 🏢 Onsite | — | 2027-02-13 | Unstop |
@@ -107,7 +108,6 @@
 | [Reckown Challenge by Reckitt](https://unstop.com/competitions/crp-reckown-challenge-by-reckitt-reckitt-1818137) | Reckitt | India | 🏢 Onsite | — | 2026-12-16 | Unstop |
 | [Beyond the Frame - Reel Making Competition](https://unstop.com/events/beyond-the-frame-reel-making-competition-e-summit26-lnct-group-of-colleges-bhopal-madhya-pradesh-1823833) | LNCT Group of Colleges, Bhopal, Madhya Pradesh | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
 | [Mesa' Future Founders Challenge](https://unstop.com/competitions/mesa-future-founders-challenge-mesa-school-of-business-bangalore-1818973) | Mesa School of Business, Bangalore | India | 🏢 Onsite | — | 2027-01-29 | Unstop |
-| [Women for Worth](https://unstop.com/competitions/crp-women-for-worth-loreal-paris-x-entreprenaari-x-aspire-for-her-1806792) | LOreal Paris x EntrepreNaari x Aspire For Her | India | 🏢 Onsite | — | 2027-05-03 | Unstop |
 
 ## Recently Expired
 

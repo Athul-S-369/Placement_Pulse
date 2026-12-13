@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Morton Grove, IL, Madison, WI, St Paul, MN, Woodbury, MN, Brown Deer, WI, Atlanta, GA
+- **Locations:** Brown Deer, WI, Madison, WI, St Paul, MN, Woodbury, MN, Atlanta, GA, Morton Grove, IL
 
 ## Current Opportunities
 

@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Bloomington, MN, Manassas, VA, Baltimore, MD, Jefferson City, MO, Alexandria, VA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Bloomington, MN, Dublin, OH, El Segundo, CA, San Antonio, TX, Westminster, CO
 
 ## Current Opportunities
 

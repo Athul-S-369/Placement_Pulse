@@ -1,16 +1,17 @@
 # 🏢 Pennsylvania State University
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-13*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-13*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** State College, PA
+- **Locations:** State College, PA, Remote / Various
 
 ## Current Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Embedded Systems and Hardware Co-Op](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Warminster-PA/Embedded-Systems-and-Hardware-Co-Op_REQ_0000066566-2) | Pennsylvania State University | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |
 | [Liberatory Tech RA](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Liberatory-Tech-RA_REQ_0000079435-1) | Pennsylvania State University | State College, PA | 🏢 Onsite | — | — | SimplifyJobs / PittCSC |
 
 ## 📖 Interview Preparation
