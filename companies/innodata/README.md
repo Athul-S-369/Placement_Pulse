@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Minnesota, Remote in USA, Wyoming, Mississippi, South Carolina
+- **Locations:** South Carolina, New Mexico, West Virginia, Wisconsin, Remote in USA
 
 ## Current Opportunities
 

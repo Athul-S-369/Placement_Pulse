@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Sunnyvale, CA, Plainview, NY, NYC, San Jose, CA, Alpharetta, GA
+- **Categories:** Fresher Job, Internship
+- **Locations:** NYC, Thousand Oaks, CA, Novato, CA, Jacksonville, FL, Plainview, NY
 
 ## Current Opportunities
 

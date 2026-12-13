@@ -6,9 +6,9 @@
 
 **India's open-source aggregator for software internships, fresher jobs,<br>hackathons, fellowships, and placement opportunities.**
 
-[![Opportunities](https://img.shields.io/badge/Opportunities-3380-0d1117?style=flat-square&labelColor=0d1117&color=c9a84c)](#active-opportunities)
-[![Active](https://img.shields.io/badge/Active-2641-0d1117?style=flat-square&labelColor=0d1117&color=10b981)](#active-opportunities)
-[![Companies](https://img.shields.io/badge/Companies-2595-0d1117?style=flat-square&labelColor=0d1117&color=3b82f6)](#companies)
+[![Opportunities](https://img.shields.io/badge/Opportunities-3382-0d1117?style=flat-square&labelColor=0d1117&color=c9a84c)](#active-opportunities)
+[![Active](https://img.shields.io/badge/Active-2643-0d1117?style=flat-square&labelColor=0d1117&color=10b981)](#active-opportunities)
+[![Companies](https://img.shields.io/badge/Companies-2597-0d1117?style=flat-square&labelColor=0d1117&color=3b82f6)](#companies)
 [![India Only](https://img.shields.io/badge/India-Only-0d1117?style=flat-square&labelColor=FF9933&color=138808)](#)
 [![Updated](https://img.shields.io/badge/Updated-Dec%2013%202026-0d1117?style=flat-square&labelColor=0d1117&color=64748b)](#)
 
@@ -37,9 +37,9 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 
 ## Latest Run
 
-**December 13, 2026** &nbsp;—&nbsp; **91** Fresher Job &nbsp;·&nbsp; **89** Internship &nbsp;·&nbsp; **7** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
+**December 13, 2026** &nbsp;—&nbsp; **91** Fresher Job &nbsp;·&nbsp; **89** Internship &nbsp;·&nbsp; **6** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
 
-**193 opportunities** added or updated in the latest run (December 13, 2026).
+**192 opportunities** added or updated in the latest run (December 13, 2026).
 
 | Role | Company | Location | Category | Mode | Deadline |
 |------|---------|----------|----------|------|----------|
@@ -136,13 +136,12 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Data Engineer](https://apply.workable.com/neurohire-dot-a-i/j/C81E83EEFA/apply) | neurohire.ai | Remote in Canada | Fresher Job | Remote | — |
 | [Forward Deployed Engineer](https://apply.workable.com/neurohire-dot-a-i/j/59974A3466/apply) | neurohire.ai | Remote in USA | Fresher Job | Remote | — |
 | [C++ Developer](https://job-boards.eu.greenhouse.io/thinkcellsoftware/jobs/4844280101) | think-cell | Remote in UK | Fresher Job | Remote | — |
-| [Baloon National Hackathon 2.0](https://unstop.com/hackathons/baloon-national-hackathon-20-baloon-1859127) | Baloon | India | Hackathon | Onsite | 2026-12-28 |
-| [Hack On-Line](https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718) | Hack On-Line | India | Hackathon | Onsite | 2027-02-28 |
-| [Operacle 8.0](https://unstop.com/competitions/operacle-80-iim-kashipur-1849929) | Indian Institute of Manageme | India | Hackathon | Onsite | 2027-01-09 |
-| [Indian Equities Prediction Challenge](https://unstop.com/competitions/indian-equities-prediction-challenge-indiastox-1859720) | Indiastox | India | Hackathon | Onsite | 2026-12-19 |
-| [Box-Football](https://unstop.com/events/box-football-energia-27-annual-sports-fest-of-rgipt-rajiv-gandhi-institute-of-petroleum-technology-1858745) | Rajiv Gandhi Institute Of Pe | India | Hackathon | Onsite | 2026-12-26 |
-| [Kho-Kho](https://unstop.com/events/kho-kho-energia-27-annual-sports-fest-of-rgipt-rajiv-gandhi-institute-of-petroleum-technology-rgipt-jais-uttar-pr-1858757) | Rajiv Gandhi Institute of Pe | India | Hackathon | Onsite | 2026-12-26 |
-| [Beyond Coding: How to Become a High-Impact Software Engineer...](https://unstop.com/workshops-webinars/beyond-coding-how-to-become-a-high-impact-software-engineer-in-the-real-world-techbairn-1859060) | TechBairn | India | Hackathon | Onsite | 2026-12-21 |
+| [RoboWars](https://unstop.com/competitions/robowars-prometeo-70-indian-institute-of-technology-iit-jodhpur-1856551) | Indian Institute of Technolo | India | Hackathon | Onsite | 2027-02-25 |
+| [International Seminar - Dr. Shyama Prasad Mukherjee: Life, S...](https://unstop.com/conferences/international-seminar-dr-shyama-prasad-mukherjee-life-social-philosophy-and-linguistic-thought-jesus-and-mar-1858991) | Jesus and Mary College | India | Hackathon | Onsite | 2026-12-31 |
+| [Operations - Chain Compass: Operations & SCM Challenge](https://unstop.com/competitions/operations-chain-compass-operations-scm-challenge-loyola-institute-of-business-administration-liba-chennai-1860597) | Loyola Institute of Business | India | Hackathon | Onsite | 2027-02-13 |
+| [Startup Expo – E-Summit ’27](https://unstop.com/conferences/startup-expo-e-summit-27-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1860631) | Malaviya National Institute  | India | Hackathon | Onsite | 2026-12-27 |
+| [Conceptio 2027](https://unstop.com/competitions/conceptio-2027-manipal-entrepreneurship-summit-2027-manipal-institute-of-technologymanipal-1860128) | Manipal Institute of Technol | India | Hackathon | Onsite | 2027-02-03 |
+| [Gita Gauntlet - A Bhagavad Gita Quiz](https://unstop.com/quiz/gita-gauntlet-a-bahgavad-gita-quiz-vrindavan-chandrodaya-mandir-vrindavan-1860417) | Vrindavan Chandrodaya Mandir | India | Hackathon | Onsite | 2026-12-19 |
 | [Software Engineer Intern](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217) | Acuity Insurance | Remote in USA, Sheboygan, | Internship | Remote | — |
 | [Careers at Adobe](https://careers.adobe.com/us/en/) | Adobe | India | Internship | Onsite | — |
 | [Product Data Intern - Product Data](https://allegion.wd5.myworkdayjobs.com/EarlyTalent_Careers/job/Indianapolis-IN---Hague-Rd/Summer-Intern---Product-Data_JR37448) | Allegion | Indianapolis, IN, Colorad | Internship | Onsite | — |
@@ -242,7 +241,7 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 ## Active Opportunities
 
 The 50 most recently added active opportunities across all categories.
-[View all 3380 on the website.](https://athul-s-369.github.io/Placement_Pulse)
+[View all 3382 on the website.](https://athul-s-369.github.io/Placement_Pulse)
 
 | Role | Company | Location | Category | Mode | Deadline |
 |------|---------|----------|----------|------|----------|
@@ -252,6 +251,8 @@ The 50 most recently added active opportunities across all categories.
 | [Kho-Kho](https://unstop.com/events/kho-kho-energia-27-annual-sports-fest-of-rgipt-rajiv-gandhi-institute-of-petroleum-technology-rgipt-jais-uttar-pr-1858757) | Rajiv Gandhi Institute of Pe | India | Hackathon | Onsite | 2026-12-26 |
 | [Embedded Systems and Hardware Co-Op](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Warminster-PA/Embedded-Systems-and-Hardware-Co-Op_REQ_0000066566-2) | Pennsylvania State Universit | Remote / Various | Internship | Remote | Open |
 | [Hack On-Line](https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718) | Hack On-Line | India | Hackathon | Onsite | 2027-02-28 |
+| [Gita Gauntlet - A Bhagavad Gita Quiz](https://unstop.com/quiz/gita-gauntlet-a-bahgavad-gita-quiz-vrindavan-chandrodaya-mandir-vrindavan-1860417) | Vrindavan Chandrodaya Mandir | India | Hackathon | Onsite | 2026-12-19 |
+| [International Seminar - Dr. Shyama Prasad Mukherjee: Life, S...](https://unstop.com/conferences/international-seminar-dr-shyama-prasad-mukherjee-life-social-philosophy-and-linguistic-thought-jesus-and-mar-1858991) | Jesus and Mary College | India | Hackathon | Onsite | 2026-12-31 |
 | [Data Science Intern - MS/PhD](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Remote---United-States---US/Data-Science-Intern--MS-PhD--Summer-2027_R1608664) | Bristol Myers Squibb | Boston, MA, Remote in USA | Internship | Remote | Open |
 | [Mid Revenue Cycle Reporting Associate](https://moffitt.wd108.myworkdayjobs.com/Moffitt/job/Moffitt-Business-Center/Mid-Revenue-Cycle-Reporting-Associate_R-6590) | Moffitt Cancer Center | Remote in USA | Fresher Job | Remote | Open |
 | [First Orbit — Build using Kepler](https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637) | AI Charge labs | India | Hackathon | Onsite | 2026-12-29 |
@@ -294,8 +295,6 @@ The 50 most recently added active opportunities across all categories.
 | [Agentic AI & Enterprise Workflow Automation Intern](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336) | Bristol Myers Squibb | Remote in USA, Princeton, | Internship | Remote | Open |
 | [Context Data Analyst 1](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Context-Data-Analyst-I---Wisdom-AI_1679085-1) | Centene | Pennsylvania, Iowa, Calif | Fresher Job | Onsite | Open |
 | [Associate Software Engineer](https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003) | DHI Group | Des Moines, IA, Remote in | Fresher Job | Remote | Open |
-| [TECHNIKA ’27](https://unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793) | Birla Institute of Technolog | India | Hackathon | Onsite | 2027-01-15 |
-| [Startup Smackdown | Business Pitching Competition | Elevate ...](https://unstop.com/competitions/startup-smackdown-business-pitching-competition-elevate-30-elevate-30-vijaybhoomi-university-1848794) | Vijaybhoomi University | India | Hackathon | Onsite | 2026-12-31 |
 
 ---
 
@@ -305,7 +304,7 @@ The 50 most recently added active opportunities across all categories.
 |----------|-------|
 | [Fresher Job](categories/fresher-job/) | 1524 |
 | [Internship](categories/internship/) | 968 |
-| [Hackathon](categories/hackathon/) | 882 |
+| [Hackathon](categories/hackathon/) | 884 |
 | [Open Source Program](categories/open-source-program/) | 2 |
 | [Fellowship](categories/fellowship/) | 2 |
 | [Student Ambassador](categories/student-ambassador/) | 2 |
@@ -355,6 +354,6 @@ The 50 most recently added active opportunities across all categories.
 
 <sub>Open-source &nbsp;·&nbsp; No paid APIs &nbsp;·&nbsp; 100% free &nbsp;·&nbsp; Built for Indian students</sub>
 
-<sub>Last generated: 2026-12-13 06:36 UTC</sub>
+<sub>Last generated: 2026-12-13 13:48 UTC</sub>
 
 </div>

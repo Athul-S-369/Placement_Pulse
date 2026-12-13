@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Gloucester, UK, Austin, TX, Waltham, MA, SF, London, UK, Cambridge, UK, Welwyn Garden City, UK
+- **Categories:** Fresher Job, Internship
+- **Locations:** Morrisville, NC, London, UK, Cambridge, UK, Welwyn Garden City, UK, United States, Beaverton, OR, London, UK
 
 ## Current Opportunities
 

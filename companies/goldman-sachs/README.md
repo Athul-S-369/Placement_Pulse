@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Dallas, TX, London, UK, NYC
+- **Categories:** Fresher Job, Internship
+- **Locations:** NYC, London, UK, Dallas, TX
 
 ## Current Opportunities
 

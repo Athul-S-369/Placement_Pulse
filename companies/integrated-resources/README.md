@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Cherry Hills Village, CO, Boston, MA, Birmingham, AL, Milwaukee, WI, Cambridge, MA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Elmira, NY, Cherry Hills Village, CO, Boston, MA, Milwaukee, WI, North Haven, CT
 
 ## Current Opportunities
 
