@@ -1,6 +1,6 @@
 # 🏢 NERDCONF
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-12*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-13*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Merry Shipmas Bengaluru: Christmas AI Hackathon](https://unstop.com/hackathons/merry-shipmas-bengaluru-christmas-ai-hackathon-nerdconf-1820028) | NERDCONF | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
 
 ## 📖 Interview Preparation
 

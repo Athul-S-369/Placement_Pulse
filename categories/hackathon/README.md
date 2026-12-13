@@ -1,13 +1,16 @@
 # 🏆 Hackathon
 
-**146 active** | **732 expired** | **878 total**
+**143 active** | **738 expired** | **881 total**
 
-*Last updated: 2026-12-12*
+*Last updated: 2026-12-13*
 
 ## Active Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Baloon National Hackathon 2.0](https://unstop.com/hackathons/baloon-national-hackathon-20-baloon-1859127) | Baloon | India | 🏢 Onsite | — | 2026-12-28 | Unstop |
+| [Box-Football](https://unstop.com/events/box-football-energia-27-annual-sports-fest-of-rgipt-rajiv-gandhi-institute-of-petroleum-technology-1858745) | Rajiv Gandhi Institute Of Petroleum Technology | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
+| [Kho-Kho](https://unstop.com/events/kho-kho-energia-27-annual-sports-fest-of-rgipt-rajiv-gandhi-institute-of-petroleum-technology-rgipt-jais-uttar-pr-1858757) | Rajiv Gandhi Institute of Petroleum Technology (RGIPT), Jais, Uttar Pradesh | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
 | [First Orbit — Build using Kepler](https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637) | AI Charge labs | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
 | [Earn Your First Income Challenge Wave 02](https://unstop.com/competitions/earn-your-first-income-challenge-wave-02-polygnan-foundation-1856255) | Polygnan Foundation | India | 🏢 Onsite | — | 2027-01-20 | Unstop |
 | [Northbound](https://unstop.com/events/northbound-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1843018) | Loyola Institute of Business Administration (LIBA), Chennai | India | 🏢 Onsite | — | 2027-02-13 | Unstop |
@@ -27,7 +30,6 @@
 | [IDC-THINK-WAVE 2026](https://unstop.com/hackathons/idc-think-wave-2026-zeal-college-of-engineering-and-research-pune-1852026) | Zeal College of Engineering and Research, Pune. | India | 🏢 Onsite | — | 2026-12-19 | Unstop |
 | [Side Quest IRL – Google Gemini × Mood Indigo, IIT Bombay](https://unstop.com/quiz/side-quest-irl-google-gemini-mood-indigo-iit-bombay-greater-noida-institute-of-technology-gniot-1852524) | Greater Noida Institute of Technology (GNIOT) | India | 🏢 Onsite | — | 2026-12-15 | Unstop |
 | [CloudQuest - GH Raisoni College of Engineering](https://unstop.com/quiz/cloudquest-gh-raisoni-college-of-engineering-gh-raisoni-college-of-engineering-nagpur-1852071) | GH Raisoni College of Engineering Nagpur | India | 🏢 Onsite | — | 2027-01-03 | Unstop |
-| [ICEBERG HACKFEST'26](https://unstop.com/competitions/iceberg-hackfest26-iceberg-hackfest-sri-eshwar-college-of-engineering-sece-1851212) | Sri Eshwar College of Engineering (SECE) | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
 | [Monumentum Case Challenge 2027](https://unstop.com/competitions/monumentum-case-challenge-2027-monumentum-by-c4e-1851107) | Monumentum (by C4E) | India | 🏢 Onsite | — | 2027-03-19 | Unstop |
 | [The Great Indian Job Hunt 2027](https://unstop.com/quiz/the-great-indian-job-hunt-2027-elevate-careers-india-1852808) | Elevate Careers India | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
 | [Klymb AI Hackathon 2026: One Hackathon, Two Ways to Build](https://unstop.com/hackathons/klymb-ai-hackathon-2026-one-hackathon-two-ways-to-build-klymb-ai-1851398) | klymb AI | India | 🏢 Onsite | — | 2026-12-18 | Unstop |
@@ -87,14 +89,12 @@
 | [Frame 2 Frame](https://unstop.com/events/frame-2-frame-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1832364) | Indian Institute of Management (IIM), Jammu | India | 🏢 Onsite | — | 2026-12-19 | Unstop |
 | [NullOrigin: Beyond the Earth CTF | CyberHX International Space Cybersecurity Challenge 2027](https://unstop.com/hackathons/nullorigin-beyond-the-earth-ctf-cyberhx-international-space-cybersecurity-challenge-2027-cyber-hx-1832268) | Cyber HX | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
 | [Cadenza Pe Bawaal: Sophisticated music meets full on desi energy](https://unstop.com/events/cadenza-pe-bawaal-sophisticated-music-meets-full-on-desi-energy-konflux-2026-musicverse-one-universe-infinite-sou-1828044) | ICFAI Business School (IBS), Mumbai | India | 🏢 Onsite | — | 2026-12-13 | Unstop |
-| [Apwa Inter College General Knowledge Quiz 2026](https://unstop.com/quiz/apwa-inter-college-general-knowledge-quiz-2026-apwa-govt-degree-college-for-women-1832649) | APWA Govt Degree College for Women | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
 | [Tech Eximius 3.0](https://unstop.com/hackathons/tech-eximius-30-tech-circle-1829321) | Tech Circle | India | 🏢 Onsite | — | 2027-02-03 | Unstop |
 | [Cloud Essentials & Digital Transformation](https://unstop.com/quiz/cloud-essentials-digital-transformation-aditya-university-surampalam-1830335) | Aditya university surampalam | India | 🏢 Onsite | — | 2026-12-23 | Unstop |
 | [Craft N Code Andhra Pradesh](https://unstop.com/hackathons/craft-n-code-andhra-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831381) | International Institute of Information Technology (IIIT), Bhubaneswar | India | 🏢 Onsite | — | 2027-02-06 | Unstop |
 | [2nd International Conference on Emerging Challenges and Research Frontiers in Digital Transformation (ICECRF-2027)](https://unstop.com/conferences/2nd-international-conference-on-emerging-challenges-and-research-frontiers-in-digital-transformation-icecrf--1830708) | Vikrant University, Gwalior | India | 🏢 Onsite | — | 2027-01-05 | Unstop |
 | [AI Output Check Quiz: Find What the AI Got Wrong](https://unstop.com/quiz/ai-output-check-quiz-find-what-the-ai-got-wrong-iapqb-1827967) | IAPQB | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [UNIVION: CHRONOS DE NOVO](https://unstop.com/hackathons/univion-chronos-de-novo-sieeds-1826867) | SIEEDS | India | 🏢 Onsite | — | 2027-01-16 | Unstop |
-| [PromptWars x NEXORA](https://unstop.com/hackathons/promptwars-x-nexora-promptwars-x-nexora-nexora-navyug-1817824) | NEXORA Navyug | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
 | [PDH Open Tech & Innovation Challenge 2026](https://unstop.com/competitions/pdh-tech-ecosystem-chapter-builder-challenge-2026-prayagraj-devhub-1829032) | Prayagraj DevHub | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [Find Your North 2026: The Career Compass Challenge](https://unstop.com/quiz/find-your-north-2026-the-career-compass-challenge-the-north-axis-1824861) | The North Axis | India | 🏢 Onsite | — | 2026-12-13 | Unstop |
 | [AI CodeStorm 2026](https://unstop.com/hackathons/ai-codestorm-2026-proton-solutions-1826401) | Proton Solutions | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
@@ -102,17 +102,23 @@
 | [National-Level E-Paper Presentation- Advanced Technologies for Emerging Applications in Physics](https://unstop.com/competitions/national-level-e-paper-presentation-advanced-technologies-for-emerging-applications-in-physics-physithon-so-1828421) | Physithon Society, Kalindi College University of Delhi | India | 🏢 Onsite | — | 2026-12-15 | Unstop |
 | [Mobile App Club Powered By ISTE - Neural Drift '26](https://unstop.com/quiz/mobile-app-club-powered-by-iste-neural-drift-26-mkumarasamy-college-of-engineering-mkce-karur-tamil-nadu-1828461) | M.Kumarasamy College of Engineering (MKCE), Karur, Tamil Nadu | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
 | [National Finance Olympiad 2027](https://unstop.com/quiz/national-finance-olympiad-2027-shri-ram-college-of-commerce-srcc-1772202) | Shri Ram College of Commerce (SRCC) | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
-| [Kshitij '26 - The Case Study Competition](https://unstop.com/competitions/kshitij-26-the-case-study-competition-xim-university-bhubaneswar-1806010) | XIM University, Bhubaneswar | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
 | [OpenVerse '26](https://unstop.com/hackathons/openverse-26-campus-code-1821473) | Campus Code | India | 🏢 Onsite | — | 2027-01-01 | Unstop |
 | [Zenith'2k26](https://unstop.com/hackathons/zenith2k26-mlr-institute-of-technology-mlrit-hyderabad-1826211) | MLR Institute Of Technology (MLRIT), Hyderabad | India | 🏢 Onsite | — | 2026-12-13 | Unstop |
 | [Reckown Challenge by Reckitt](https://unstop.com/competitions/crp-reckown-challenge-by-reckitt-reckitt-1818137) | Reckitt | India | 🏢 Onsite | — | 2026-12-16 | Unstop |
 | [Beyond the Frame - Reel Making Competition](https://unstop.com/events/beyond-the-frame-reel-making-competition-e-summit26-lnct-group-of-colleges-bhopal-madhya-pradesh-1823833) | LNCT Group of Colleges, Bhopal, Madhya Pradesh | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
 | [Mesa' Future Founders Challenge](https://unstop.com/competitions/mesa-future-founders-challenge-mesa-school-of-business-bangalore-1818973) | Mesa School of Business, Bangalore | India | 🏢 Onsite | — | 2027-01-29 | Unstop |
+| [Women for Worth](https://unstop.com/competitions/crp-women-for-worth-loreal-paris-x-entreprenaari-x-aspire-for-her-1806792) | LOreal Paris x EntrepreNaari x Aspire For Her | India | 🏢 Onsite | — | 2027-05-03 | Unstop |
 
 ## Recently Expired
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [IMThefuture 11.0](https://unstop.com/competitions/imthefuture-110-imt-ghaziabad-1783064) | Institute of Management Technology (IMT), Ghaziabad | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
+| [Merry Shipmas Bengaluru: Christmas AI Hackathon](https://unstop.com/hackathons/merry-shipmas-bengaluru-christmas-ai-hackathon-nerdconf-1820028) | NERDCONF | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
+| [Kshitij '26 - The Case Study Competition](https://unstop.com/competitions/kshitij-26-the-case-study-competition-xim-university-bhubaneswar-1806010) | XIM University, Bhubaneswar | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
+| [PromptWars x NEXORA](https://unstop.com/hackathons/promptwars-x-nexora-promptwars-x-nexora-nexora-navyug-1817824) | NEXORA Navyug | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
+| [Apwa Inter College General Knowledge Quiz 2026](https://unstop.com/quiz/apwa-inter-college-general-knowledge-quiz-2026-apwa-govt-degree-college-for-women-1832649) | APWA Govt Degree College for Women | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
+| [ICEBERG HACKFEST'26](https://unstop.com/competitions/iceberg-hackfest26-iceberg-hackfest-sri-eshwar-college-of-engineering-sece-1851212) | Sri Eshwar College of Engineering (SECE) | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
 | [India AI Open 2026: Free AI Talent Contest for Students and Engineers](https://unstop.com/hackathons/india-ai-open-2026-free-ai-talent-contest-for-students-and-engineers-acciojob-1820502) | AccioJob | India | 🏢 Onsite | — | 2026-12-11 | Unstop |
 | [Finaholics Concord Case Competition](https://unstop.com/competitions/finaholics-concord-case-competition-institute-of-management-technology-imt-nagpur-1828503) | Institute of Management Technology (IMT), Nagpur | India | 🏢 Onsite | — | 2026-12-11 | Unstop |
 | [RRB NTPC & RRB Station Master Test Series 2026](https://unstop.com/quiz/rrb-ntpc-rrb-station-master-test-series-2026-iste-student-chapter-1830610) | ISTE Student chapter | India | 🏢 Onsite | — | 2026-12-11 | Unstop |
@@ -127,9 +133,3 @@
 | [AI Daily Quiz Challenge 2026](https://unstop.com/quiz/ai-daily-quiz-challenge-2026-quiznex-1844789) | QuizNex | India | 🏢 Onsite | — | 2026-12-10 | Unstop |
 | [Bug2Gold](https://unstop.com/hackathons/bug2gold-pragati-university-1851982) | Pragati university | India | 🏢 Onsite | — | 2026-12-10 | Unstop |
 | [Code Club Online Assessment- For First Year Students](https://unstop.com/hackathons/code-club-online-assessment-for-first-year-students-mkssss-cummins-college-of-engineering-for-women-ccoew-pun-1852459) | MKSSS's Cummins College of Engineering for Women (CCOEW), Pune | India | 🏢 Onsite | — | 2026-12-10 | Unstop |
-| [Gyantrix](https://unstop.com/quiz/gyantrix-catalyst-crew-dev-community-1792515) | Catalyst Crew Dev Community | India | 🏢 Onsite | — | 2026-12-09 | Unstop |
-| [Prompt War & Syntax Squad](https://unstop.com/hackathons/prompt-war-syntax-squad-padmabhooshan-vasantdada-patil-institute-of-technology-pvpit-pune-1818490) | Padmabhooshan Vasantdada Patil Institute of Technology (PVPIT), Pune | India | 🏢 Onsite | — | 2026-12-09 | Unstop |
-| [The First Offer – Your Roadmap to an IT Career](https://unstop.com/workshops-webinars/the-first-offer-your-roadmap-to-an-it-career-fazo-academy-1827592) | Fazo Academy | India | 🏢 Onsite | — | 2026-12-09 | Unstop |
-| [From Idea to Market: Product Thinking, User Research & Digital Growth](https://unstop.com/workshops-webinars/from-idea-to-market-product-thinking-user-research-digital-growth-sri-swarna-varahi-digital-innovatio-1827109) | Sri Swarna Varahi Digital Innovations | India | 🏢 Onsite | — | 2026-12-09 | Unstop |
-| [BlackPanda Labs CTF 2026 | Free International Cybersecurity Competition](https://unstop.com/hackathons/blackpanda-labs-ctf-2026-free-international-cybersecurity-competition-blackpandalabs-1825506) | blackpandalabs | India | 🏢 Onsite | — | 2026-12-08 | Unstop |
-| [Consultimate 11.0](https://unstop.com/competitions/consultimate-110-international-management-institute-imi-new-delhi-1829315) | International Management Institute (IMI), New Delhi | India | 🏢 Onsite | — | 2026-12-08 | Unstop |

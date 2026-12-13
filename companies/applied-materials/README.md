@@ -1,11 +1,11 @@
 # 🏢 Applied Materials
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-12*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-13*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Remote / Various, Austin, TX, Hillsboro, OR, Boise, ID, Albany, NY, Phoenix, AZ, Santa Clara, CA
+- **Locations:** Santa Clara, CA, Austin, TX, Hillsboro, OR, Boise, ID, Albany, NY, Phoenix, AZ, Remote / Various
 
 ## Current Opportunities
 

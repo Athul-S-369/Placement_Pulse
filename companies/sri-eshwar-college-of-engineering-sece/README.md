@@ -1,6 +1,6 @@
 # 🏢 Sri Eshwar College of Engineering (SECE)
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-12*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-13*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [ICEBERG HACKFEST'26](https://unstop.com/competitions/iceberg-hackfest26-iceberg-hackfest-sri-eshwar-college-of-engineering-sece-1851212) | Sri Eshwar College of Engineering (SECE) | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
 
 ## 📖 Interview Preparation
 

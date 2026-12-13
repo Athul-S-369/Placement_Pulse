@@ -1,11 +1,11 @@
 # 🏢 Tesla
 
-**10 active opportunities** | **10 total tracked** | *Last updated: 2026-12-12*
+**10 active opportunities** | **10 total tracked** | *Last updated: 2026-12-13*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Anaheim, CA, Dallas, TX, Palo Alto, CA, Palo Alto, CA, Fremont, CA, United States, Palo Alto, CA, Fremont, CA, Austin, TX
+- **Categories:** Fresher Job, Internship
+- **Locations:** Bellevue, WA, Austin, TX, Palo Alto, CA, Fremont, CA, Palo Alto, CA, Fremont, CA, United States
 
 ## Current Opportunities
 

@@ -1,11 +1,11 @@
 # 🏢 NVIDIA
 
-**11 active opportunities** | **11 total tracked** | *Last updated: 2026-12-12*
+**11 active opportunities** | **11 total tracked** | *Last updated: 2026-12-13*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Austin, TX, Remote in USA, Redmond, WA, Santa Clara, CA, Remote in USA, Santa Clara, CA, Remote in USA, United States, Toronto, ON, Canada, Remote in Canada, Santa Clara, CA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Remote in UK, Reading, UK, Austin, TX, Canada, Remote in Canada, Remote in USA, United States, Santa Clara, CA
 
 ## Current Opportunities
 

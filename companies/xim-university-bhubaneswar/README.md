@@ -1,6 +1,6 @@
 # 🏢 XIM University, Bhubaneswar
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-12*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-13*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Kshitij '26 - The Case Study Competition](https://unstop.com/competitions/kshitij-26-the-case-study-competition-xim-university-bhubaneswar-1806010) | XIM University, Bhubaneswar | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
 
 ## 📖 Interview Preparation
 

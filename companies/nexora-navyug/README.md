@@ -1,6 +1,6 @@
 # 🏢 NEXORA Navyug
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-12*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-13*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [PromptWars x NEXORA](https://unstop.com/hackathons/promptwars-x-nexora-promptwars-x-nexora-nexora-navyug-1817824) | NEXORA Navyug | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
 
 ## 📖 Interview Preparation
 

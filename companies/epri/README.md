@@ -1,11 +1,11 @@
 # 🏢 EPRI
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-12*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-13*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Palo Alto, CA, Washington, DC, Remote in USA, Remote in USA, Charlotte, NC, Knoxville, TN
+- **Locations:** Remote in USA, Charlotte, NC, Knoxville, TN, Palo Alto, CA, Washington, DC, Remote in USA
 
 ## Current Opportunities
 

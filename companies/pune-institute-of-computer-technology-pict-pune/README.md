@@ -1,6 +1,6 @@
 # 🏢 Pune Institute Of Computer Technology (PICT) Pune
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-12*
+**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-13*
 
 ## Overview
 

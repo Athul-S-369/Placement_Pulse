@@ -1,6 +1,6 @@
 # 🏢 APWA Govt Degree College for Women
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-12*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-13*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Apwa Inter College General Knowledge Quiz 2026](https://unstop.com/quiz/apwa-inter-college-general-knowledge-quiz-2026-apwa-govt-degree-college-for-women-1832649) | APWA Govt Degree College for Women | India | 🏢 Onsite | — | 2026-12-12 | Unstop |
 
 ## 📖 Interview Preparation
 

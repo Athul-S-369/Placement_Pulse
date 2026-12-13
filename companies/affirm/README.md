@@ -1,11 +1,11 @@
 # 🏢 Affirm
 
-**4 active opportunities** | **4 total tracked** | *Last updated: 2026-12-12*
+**4 active opportunities** | **4 total tracked** | *Last updated: 2026-12-13*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Remote in USA, SF, Remote in USA, NYC, San Francisco, CA, Remote in Canada
+- **Locations:** Remote in Canada, San Francisco, CA, Remote in USA, SF, Remote in USA, NYC
 
 ## Current Opportunities
 

@@ -1,11 +1,11 @@
 # 🏢 DataVisor
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-12*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-13*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Mountain View, CA, Remote in Canada
+- **Locations:** Remote in Canada, Mountain View, CA
 
 ## Current Opportunities
 
