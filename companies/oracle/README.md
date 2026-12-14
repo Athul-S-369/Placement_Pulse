@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Santa Clara, CA, Nashville, TN, Austin, TX, United States, Kansas City, MO, Kansas City, KS, Seattle, WA, Santa Clara, CA, Ashburn, VA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Kitchener, ON, Canada, United States, Kansas City, MO, Kansas City, KS, Seattle, WA, Santa Clara, CA, Santa Clara, CA
 
 ## Current Opportunities
 

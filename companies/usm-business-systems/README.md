@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** El Segundo, CA, St. Louis, MO, Bloomington, MN, Washington, DC, Alexandria, VA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Rochester, MI, Bluemont, VA, San Antonio, TX, California City, CA, Traverse City, MI
 
 ## Current Opportunities
 

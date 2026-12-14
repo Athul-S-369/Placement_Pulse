@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Arlington, VA, Cedar Rapids, IA, Indianapolis, IN, Barrie, ON, Canada, Huntsville, AL
+- **Categories:** Fresher Job, Internship
+- **Locations:** Andover, MA, Fort Wayne, IN, Goleta, CA, Arlington, VA, McKinney, TX
 
 ## Current Opportunities
 

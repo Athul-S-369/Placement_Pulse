@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**145 active** | **747 expired** | **892 total**
+**146 active** | **747 expired** | **893 total**
 
 *Last updated: 2026-12-14*
 
@@ -16,6 +16,7 @@
 | [Call for Research Papers | National Seminar on Viksit Bharat 2047](https://unstop.com/conferences/call-for-research-papers-national-seminar-on-viksit-bharat-2047-viksit-bharat-committee-cvs-1861521) | Viksit Bharat Committee, CVS | India | 🏢 Onsite | — | 2027-01-28 | Unstop |
 | [Side Quest IRL - Mystery Hunt](https://unstop.com/quiz/side-quest-irl-mystery-hunt-maharishi-university-of-information-technology-lucknow-uttar-pradesh-1859434) | Maharishi University of Information Technology, Lucknow, Uttar Pradesh | India | 🏢 Onsite | — | 2026-12-15 | Unstop |
 | [Stratagem 2026 - 27](https://unstop.com/competitions/stratagem-2026-27-fore-school-of-management-new-delhi-1851396) | FORE School of Management (FSM), New Delhi | India | 🏢 Onsite | — | 2027-01-01 | Unstop |
+| [Autonomous Control through Reinforcement Learning Workshop](https://unstop.com/workshops-webinars/autonomous-control-through-reinforcement-learning-workshop-indian-institute-of-space-science-and-tech-1826278) | Indian Institute of Space Science and Technology (IIST), Kerala | India | 🏢 Onsite | — | 2027-01-09 | Unstop |
 | [Baloon National Hackathon 2.0](https://unstop.com/hackathons/baloon-national-hackathon-20-baloon-1859127) | Baloon | India | 🏢 Onsite | — | 2026-12-28 | Unstop |
 | [Box-Football](https://unstop.com/events/box-football-energia-27-annual-sports-fest-of-rgipt-rajiv-gandhi-institute-of-petroleum-technology-1858745) | Rajiv Gandhi Institute Of Petroleum Technology | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
 | [Kho-Kho](https://unstop.com/events/kho-kho-energia-27-annual-sports-fest-of-rgipt-rajiv-gandhi-institute-of-petroleum-technology-rgipt-jais-uttar-pr-1858757) | Rajiv Gandhi Institute of Petroleum Technology (RGIPT), Jais, Uttar Pradesh | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
@@ -107,7 +108,6 @@
 | [Mobile App Club Powered By ISTE - Neural Drift '26](https://unstop.com/quiz/mobile-app-club-powered-by-iste-neural-drift-26-mkumarasamy-college-of-engineering-mkce-karur-tamil-nadu-1828461) | M.Kumarasamy College of Engineering (MKCE), Karur, Tamil Nadu | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
 | [National Finance Olympiad 2027](https://unstop.com/quiz/national-finance-olympiad-2027-shri-ram-college-of-commerce-srcc-1772202) | Shri Ram College of Commerce (SRCC) | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
 | [OpenVerse '26](https://unstop.com/hackathons/openverse-26-campus-code-1821473) | Campus Code | India | 🏢 Onsite | — | 2027-01-01 | Unstop |
-| [Reckown Challenge by Reckitt](https://unstop.com/competitions/crp-reckown-challenge-by-reckitt-reckitt-1818137) | Reckitt | India | 🏢 Onsite | — | 2026-12-16 | Unstop |
 
 ## Recently Expired
 

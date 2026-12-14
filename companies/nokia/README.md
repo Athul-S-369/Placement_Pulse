@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Canada, Long Island City, Queens, NY, Naperville, IL, Dallas, TX, Allentown, PA, Ottawa, ON, Canada
+- **Categories:** Fresher Job, Internship
+- **Locations:** Ottawa, ON, Canada, Long Island City, Queens, NY, Canada, United States, Jackson Township, NJ
 
 ## Current Opportunities
 

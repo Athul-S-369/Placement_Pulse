@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Santa Clara, CA, Morrisville, NC, London, UK, Cambridge, UK, Welwyn Garden City, UK, Gloucester, UK, Waltham, MA
+- **Categories:** Fresher Job, Internship
+- **Locations:** London, UK, London, UK, Cambridge, UK, Welwyn Garden City, UK, Gloucester, UK, United States, Waltham, MA
 
 ## Current Opportunities
 
