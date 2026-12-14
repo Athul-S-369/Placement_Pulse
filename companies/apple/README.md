@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Seattle, WA, Waltham, MA, Austin, TX, Lafayette, KS, San Jose, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Santa Clara, CA, Morrisville, NC, London, UK, Cambridge, UK, Welwyn Garden City, UK, Gloucester, UK, Waltham, MA
 
 ## Current Opportunities
 

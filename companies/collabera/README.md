@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Oakland, CA, Alameda, CA, Waukegan, IL, Eagan, MN, Princeton, NJ
+- **Locations:** Oakland, CA, Waukegan, IL, Madison, WI, Radcliff, KY, Princeton, NJ
 
 ## Current Opportunities
 

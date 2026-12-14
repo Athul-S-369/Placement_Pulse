@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Chicago, IL, Bluemont, VA, San Antonio, TX, Dublin, OH, El Segundo, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** El Segundo, CA, St. Louis, MO, Bloomington, MN, Washington, DC, Alexandria, VA
 
 ## Current Opportunities
 

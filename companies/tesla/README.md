@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Palo Alto, CA, Austin, TX, Orlando, FL, Bellevue, WA, Dallas, TX
+- **Categories:** Internship, Fresher Job
+- **Locations:** Draper, UT, Palo Alto, CA, Fremont, CA, United States, Orlando, FL, Fremont, CA, Palo Alto, CA, Fremont, CA, Austin, TX
 
 ## Current Opportunities
 

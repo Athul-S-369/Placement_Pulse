@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** McKinney, TX, Goleta, CA, Indianapolis, IN, Longueuil, QC, Canada, Fort Wayne, IN
+- **Categories:** Internship, Fresher Job
+- **Locations:** Arlington, VA, Cedar Rapids, IA, Indianapolis, IN, Barrie, ON, Canada, Huntsville, AL
 
 ## Current Opportunities
 
