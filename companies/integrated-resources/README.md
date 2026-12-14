@@ -1,11 +1,11 @@
 # 🏢 Integrated Resources
 
-**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-13*
+**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-14*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Elmira, NY, Cherry Hills Village, CO, Boston, MA, Milwaukee, WI, North Haven, CT
+- **Locations:** Exton, PA, Boston, MA, Elmira, NY, North Haven, CT, Cambridge, MA
 
 ## Current Opportunities
 

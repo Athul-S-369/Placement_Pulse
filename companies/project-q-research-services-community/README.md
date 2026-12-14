@@ -1,6 +1,6 @@
 # 🏢 PROJECT-Q Research Services & Community
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-13*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-14*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Q-SPARK 2.0 – 30-Day Online Quantum Computing Bootcamp](https://unstop.com/workshops-webinars/q-spark-20-30-day-online-quantum-computing-bootcamp-project-q-research-services-community-1834881) | PROJECT-Q Research Services & Community | India | 🏢 Onsite | — | 2026-12-13 | Unstop |
 
 ## 📖 Interview Preparation
 

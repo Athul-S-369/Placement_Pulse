@@ -1,6 +1,6 @@
 # 🏢 Gradient Learnings
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-13*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-14*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Master SQL for Data Analytics: Basic to Advanced](https://unstop.com/workshops-webinars/master-sql-for-data-analytics-basic-to-advanced-gradient-learnings-1839493) | Gradient Learnings | India | 🏢 Onsite | — | 2026-12-13 | Unstop |
 
 ## 📖 Interview Preparation
 

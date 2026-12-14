@@ -1,11 +1,11 @@
 # 🏢 Super
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-13*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-14*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Remote in Canada, Toronto, ON, Canada, Remote in Canada, Toronto, ON, Canada
+- **Locations:** Toronto, ON, Canada, Remote in Canada, Remote in Canada, Toronto, ON, Canada
 
 ## Current Opportunities
 

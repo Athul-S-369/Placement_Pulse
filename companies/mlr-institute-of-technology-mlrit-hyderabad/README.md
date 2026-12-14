@@ -1,6 +1,6 @@
 # 🏢 MLR Institute Of Technology (MLRIT), Hyderabad
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-13*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-14*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Zenith'2k26](https://unstop.com/hackathons/zenith2k26-mlr-institute-of-technology-mlrit-hyderabad-1826211) | MLR Institute Of Technology (MLRIT), Hyderabad | India | 🏢 Onsite | — | 2026-12-13 | Unstop |
 
 ## 📖 Interview Preparation
 

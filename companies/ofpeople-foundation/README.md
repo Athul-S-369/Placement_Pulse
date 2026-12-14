@@ -1,6 +1,6 @@
 # 🏢 Ofpeople Foundation
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-13*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-14*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [OfEd GATE CS & IT Free Mock Test 2026](https://unstop.com/quiz/ofed-gate-cs-it-free-mock-test-2026-ofpeople-foundation-1833848) | Ofpeople Foundation | India | 🏢 Onsite | — | 2026-12-13 | Unstop |
 
 ## 📖 Interview Preparation
 

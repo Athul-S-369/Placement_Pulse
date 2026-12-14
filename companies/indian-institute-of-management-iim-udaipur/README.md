@@ -1,6 +1,6 @@
 # 🏢 Indian Institute of Management (IIM), Udaipur
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-13*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-14*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Ops Samasya - 2026](https://unstop.com/competitions/ops-samasya-2026--1784643) | Indian Institute of Management (IIM), Udaipur | India | 🏢 Onsite | — | 2026-12-13 | Unstop |
 
 ## 📖 Interview Preparation
 

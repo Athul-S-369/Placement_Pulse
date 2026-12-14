@@ -1,11 +1,11 @@
 # 🏢 Fanatics
 
-**5 active opportunities** | **5 total tracked** | *Last updated: 2026-12-13*
+**5 active opportunities** | **5 total tracked** | *Last updated: 2026-12-14*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** NYC, Remote / Various, NYC, LA, Coppell, TX, United Kingdom, Denver, CO
+- **Locations:** NYC, LA, Coppell, TX, NYC, Denver, CO, United Kingdom, Remote / Various
 
 ## Current Opportunities
 

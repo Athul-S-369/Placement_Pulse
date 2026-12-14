@@ -1,11 +1,11 @@
 # 🏢 By Light Professional IT Services
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-13*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-14*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Hanover, MD, Orlando, FL, Remote in USA
+- **Locations:** Orlando, FL, Remote in USA, Hanover, MD
 
 ## Current Opportunities
 
