@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Southfield, MI, California City, CA, Westminster, CO, Jefferson City, MO, Augusta, ME
+- **Categories:** Internship, Fresher Job
+- **Locations:** NYC, Traverse City, MI, Dublin, OH, Westminster, CO, Bloomington, MN
 
 ## Current Opportunities
 

@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**152 active** | **748 expired** | **900 total**
+**156 active** | **748 expired** | **904 total**
 
 *Last updated: 2026-12-15*
 
@@ -15,6 +15,10 @@
 | [ScaleCrafts System Design Contest](https://unstop.com/competitions/scalecrafts-system-design-contest-scalecrafts-1862612) | Scalecrafts | India | 🏢 Onsite | — | 2026-12-20 | Unstop |
 | [Maharashtra Student Innovation Hackathon 2027](https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838) | Acharya Shrimannarayan Polytechnic, Pipri meghe ,Wardha | India | 🏢 Onsite | — | 2027-01-20 | Unstop |
 | [AI Agent Innovation Challenge 2026](https://unstop.com/hackathons/ai-agent-innovation-challenge-2026-hp-tech-board-1860307) | Hp Tech Board | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
+| [IGNITE CASE](https://unstop.com/competitions/ignite-case-government-college-of-engineering-amravati-maharshtra-1865497) | Government College Of Engineering Amravati, Maharshtra | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
+| [LOOP 2.0 - National Level Hackathon](https://unstop.com/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859) | Bharati Vidyapeeth College of Engineering (BVCOE), Navi Mumbai | India | 🏢 Onsite | — | 2027-03-13 | Unstop |
+| [Showdownn](https://unstop.com/hackathons/showdownn-mukti-nit-durgapur-1865347) | National Institute of Technology (NIT), Durgapur | India | 🏢 Onsite | — | 2027-01-21 | Unstop |
+| [Code Craft](https://unstop.com/hackathons/code-craft-anurag-university-1866404) | Anurag University | India | 🏢 Onsite | — | 2026-12-17 | Unstop |
 | [Case Quest](https://unstop.com/competitions/case-quest-cracknontech-1861184) | CracknonTech | India | 🏢 Onsite | — | 2026-12-27 | Unstop |
 | [AI QuizStorm - India’s Biggest Quiz Event](https://unstop.com/quiz/ai-quizstorm-origin-point-1861257) | Origin Point | India | 🏢 Onsite | — | 2027-01-06 | Unstop |
 | [cHRackdown - Challenge the Norm. Crack the Code](https://unstop.com/competitions/crp-chrackdown-challenge-the-norm-crack-the-code-webiz-2027-prin-ln-welingkar-institute-of-management-developme-1851733) | Prin. L.N. Welingkar Institute of Management Development and Research, Bengaluru | India | 🏢 Onsite | — | 2027-02-12 | Unstop |
@@ -104,10 +108,6 @@
 | [Tech Eximius 3.0](https://unstop.com/hackathons/tech-eximius-30-tech-circle-1829321) | Tech Circle | India | 🏢 Onsite | — | 2027-02-03 | Unstop |
 | [Cloud Essentials & Digital Transformation](https://unstop.com/quiz/cloud-essentials-digital-transformation-aditya-university-surampalam-1830335) | Aditya university surampalam | India | 🏢 Onsite | — | 2026-12-23 | Unstop |
 | [Craft N Code Andhra Pradesh](https://unstop.com/hackathons/craft-n-code-andhra-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831381) | International Institute of Information Technology (IIIT), Bhubaneswar | India | 🏢 Onsite | — | 2027-02-06 | Unstop |
-| [2nd International Conference on Emerging Challenges and Research Frontiers in Digital Transformation (ICECRF-2027)](https://unstop.com/conferences/2nd-international-conference-on-emerging-challenges-and-research-frontiers-in-digital-transformation-icecrf--1830708) | Vikrant University, Gwalior | India | 🏢 Onsite | — | 2027-01-05 | Unstop |
-| [AI Output Check Quiz: Find What the AI Got Wrong](https://unstop.com/quiz/ai-output-check-quiz-find-what-the-ai-got-wrong-iapqb-1827967) | IAPQB | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
-| [UNIVION: CHRONOS DE NOVO](https://unstop.com/hackathons/univion-chronos-de-novo-sieeds-1826867) | SIEEDS | India | 🏢 Onsite | — | 2027-01-16 | Unstop |
-| [PDH Open Tech & Innovation Challenge 2026](https://unstop.com/competitions/pdh-tech-ecosystem-chapter-builder-challenge-2026-prayagraj-devhub-1829032) | Prayagraj DevHub | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 
 ## Recently Expired
 

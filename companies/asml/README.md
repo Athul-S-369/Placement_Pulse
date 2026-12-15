@@ -4,7 +4,7 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
+- **Categories:** Internship, Fresher Job
 - **Locations:** Wilton, CT, Remote / Various, San Jose, CA
 
 ## Current Opportunities

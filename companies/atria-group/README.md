@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Sunnyvale, CA, Dallas, TX, Jacksonville, FL, NYC, Hartford, CT
+- **Categories:** Internship, Fresher Job
+- **Locations:** Jacksonville, FL, Plainview, NY, Alpharetta, GA, Novato, CA, Dallas, TX
 
 ## Current Opportunities
 

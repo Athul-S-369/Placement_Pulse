@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Santa Clara, CA, Remote in USA, Santa Clara, CA, Canada, Remote in Canada, Austin, TX, Remote in UK, Reading, UK
+- **Categories:** Internship, Fresher Job
+- **Locations:** Austin, TX, Remote in USA, Redmond, WA, Santa Clara, CA, Canada, Remote in Canada, Remote in USA, United States, Santa Clara, CA, Remote in UK, Reading, UK
 
 ## Current Opportunities
 
