@@ -1,11 +1,11 @@
 # 🏢 GE Appliances
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-14*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-15*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Louisville, KY, Remote / Various
+- **Locations:** Remote / Various, Louisville, KY
 
 ## Current Opportunities
 

@@ -1,11 +1,11 @@
 # 🏢 RESPEC
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-14*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-15*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Rapid City, SD, Richardson, TX
+- **Locations:** Richardson, TX, Rapid City, SD
 
 ## Current Opportunities
 

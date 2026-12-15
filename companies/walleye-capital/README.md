@@ -1,11 +1,11 @@
 # 🏢 Walleye Capital
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-14*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-15*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Miami, FL, NYC, Boston, MA
+- **Locations:** Boston, MA, Miami, FL, NYC
 
 ## Current Opportunities
 

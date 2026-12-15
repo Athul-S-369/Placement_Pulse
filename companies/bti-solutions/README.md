@@ -1,11 +1,11 @@
 # 🏢 BTI Solutions
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-14*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-15*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Plano, TX, Gilbert, AZ
+- **Locations:** Gilbert, AZ, Plano, TX
 
 ## Current Opportunities
 

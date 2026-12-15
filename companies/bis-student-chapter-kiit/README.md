@@ -1,6 +1,6 @@
 # 🏢 BIS Student Chapter KIIT
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-14*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-15*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [ProductVerse 2026](https://unstop.com/competitions/productverse-2026-bis-student-chapter-kiit-1839897) | BIS Student Chapter KIIT | India | 🏢 Onsite | — | 2026-12-14 | Unstop |
 
 ## 📖 Interview Preparation
 

@@ -1,11 +1,11 @@
 # 🏢 Ciena
 
-**4 active opportunities** | **4 total tracked** | *Last updated: 2026-12-14*
+**4 active opportunities** | **4 total tracked** | *Last updated: 2026-12-15*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Rochester, NY, Remote in Canada, Ottawa, ON, Canada, Remote in Canada, Québec City, QC, Canada
+- **Categories:** Internship, Fresher Job
+- **Locations:** Rochester, NY, Remote in Canada, Remote in Canada, Québec City, QC, Canada, Ottawa, ON, Canada
 
 ## Current Opportunities
 

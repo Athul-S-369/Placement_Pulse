@@ -1,11 +1,11 @@
 # 🏢 General Dynamics UK
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-14*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-15*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Ashford District, UK, Halifax Regional Municipality, NS, Canada
+- **Categories:** Internship, Fresher Job
+- **Locations:** Halifax Regional Municipality, NS, Canada, Ashford District, UK
 
 ## Current Opportunities
 

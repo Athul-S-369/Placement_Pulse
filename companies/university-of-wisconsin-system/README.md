@@ -1,11 +1,11 @@
 # 🏢 University of Wisconsin System
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-14*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-15*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** River Falls, WI, Winona, MN
+- **Locations:** Winona, MN, River Falls, WI
 
 ## Current Opportunities
 

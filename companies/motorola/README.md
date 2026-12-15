@@ -1,11 +1,11 @@
 # 🏢 Motorola
 
-**4 active opportunities** | **4 total tracked** | *Last updated: 2026-12-14*
+**4 active opportunities** | **4 total tracked** | *Last updated: 2026-12-15*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Alberta, Canada, Remote in Canada, Glasgow, UK, Leicester, UK, Remote in UK, Glasgow, UK, Allen, TX
+- **Locations:** Alberta, Canada, Remote in Canada, Allen, TX, Glasgow, UK, Leicester, UK, Remote in UK, Glasgow, UK
 
 ## Current Opportunities
 
