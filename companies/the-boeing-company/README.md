@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Hazelwood, MO, Seal Beach, CA, Bristol, UK, Fleet, UK, Camberley, UK, Huntsville, AL, Mesa, AZ
+- **Categories:** Fresher Job, Internship
+- **Locations:** Hazelwood, MO, Huntsville, AL, Mesa, AZ, Hazelwood, MO, Mesa, AZ, Bristol, UK, Fleet, UK, Camberley, UK
 
 ## Current Opportunities
 

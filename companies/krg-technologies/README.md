@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Redmond, WA, Folsom, CA, Phoenix, AZ, Tampa, FL, Bellevue, WA
+- **Locations:** Hillsboro, OR, Phoenix, AZ, Folsom, CA, Tampa, FL, Bellevue, WA
 
 ## Current Opportunities
 

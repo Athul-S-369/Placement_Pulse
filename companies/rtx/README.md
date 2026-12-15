@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Goleta, CA, Arlington, VA, Indianapolis, IN, Huntsville, AL, Barrie, ON, Canada
+- **Categories:** Fresher Job, Internship
+- **Locations:** Fort Wayne, IN, Huntsville, AL, Indianapolis, IN, Goleta, CA, Arlington, VA
 
 ## Current Opportunities
 

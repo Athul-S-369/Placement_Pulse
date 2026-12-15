@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Calgary, AB, Canada, Alameda, CA, Waukegan, IL, Princeton, NJ, Oakland, CA
+- **Locations:** Waukegan, IL, Calgary, AB, Canada, Eagan, MN, Princeton, NJ, Oakland, CA
 
 ## Current Opportunities
 
