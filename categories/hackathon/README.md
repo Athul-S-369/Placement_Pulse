@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**143 active** | **761 expired** | **904 total**
+**147 active** | **761 expired** | **908 total**
 
 *Last updated: 2026-12-16*
 
@@ -8,6 +8,10 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Call for Papers: 12th Global Leadership Research Conference (GLRC 2027)| HR TRACK](https://unstop.com/conferences/call-for-papers-12th-global-leadership-research-conference-glrc-2027-hr-track-abs-noida-1867368) | Amity School of Business, Noida | India | 🏢 Onsite | — | 2027-01-25 | Unstop |
+| [Open Terminal Season 1](https://unstop.com/hackathons/open-terminal-season-1-eleccio-1867333) | eleccio | India | 🏢 Onsite | — | 2027-03-31 | Unstop |
+| [Mackathons Primus 2026 | ₹70,000 Prize Pool Hackathon](https://unstop.com/hackathons/mackathons-primus-2026-rs70000-prize-pool-hackathon-pravin-patil-college-of-engineering-and-technology-mira-b-1867112) | Pravin Patil College of engineering and Technology Mira Bhayandar | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
+| [CADDATHON](https://unstop.com/hackathons/caddathon-cadd-centre-sriperumbudur-1866812) | Cadd Centre Sriperumbudur | India | 🏢 Onsite | — | 2027-01-03 | Unstop |
 | [HackNovax'27](https://unstop.com/hackathons/hacknovax27-hacknovax27-saveetha-school-of-engineering-1864049) | SAVEETHA SCHOOL OF ENGINEERING | India | 🏢 Onsite | — | 2027-01-24 | Unstop |
 | [Quackathon - 24-Hour Coding Agent Hackathon by Produck](https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011) | Produck | India | 🏢 Onsite | — | 2027-01-06 | Unstop |
 | [HackTheData](https://unstop.com/hackathons/hackthedata-neta-ji-shuabsh-university-of-technology-1864183) | Neta ji shuabsh university of technology | India | 🏢 Onsite | — | 2026-12-22 | Unstop |
@@ -104,10 +108,6 @@
 | [2nd International Conference on Emerging Challenges and Research Frontiers in Digital Transformation (ICECRF-2027)](https://unstop.com/conferences/2nd-international-conference-on-emerging-challenges-and-research-frontiers-in-digital-transformation-icecrf--1830708) | Vikrant University, Gwalior | India | 🏢 Onsite | — | 2027-01-05 | Unstop |
 | [AI Output Check Quiz: Find What the AI Got Wrong](https://unstop.com/quiz/ai-output-check-quiz-find-what-the-ai-got-wrong-iapqb-1827967) | IAPQB | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [UNIVION: CHRONOS DE NOVO](https://unstop.com/hackathons/univion-chronos-de-novo-sieeds-1826867) | SIEEDS | India | 🏢 Onsite | — | 2027-01-16 | Unstop |
-| [PDH Open Tech & Innovation Challenge 2026](https://unstop.com/competitions/pdh-tech-ecosystem-chapter-builder-challenge-2026-prayagraj-devhub-1829032) | Prayagraj DevHub | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
-| [AI CodeStorm 2026](https://unstop.com/hackathons/ai-codestorm-2026-proton-solutions-1826401) | Proton Solutions | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
-| [Mobile App Club Powered By ISTE - Neural Drift '26](https://unstop.com/quiz/mobile-app-club-powered-by-iste-neural-drift-26-mkumarasamy-college-of-engineering-mkce-karur-tamil-nadu-1828461) | M.Kumarasamy College of Engineering (MKCE), Karur, Tamil Nadu | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
-| [National Finance Olympiad 2027](https://unstop.com/quiz/national-finance-olympiad-2027-shri-ram-college-of-commerce-srcc-1772202) | Shri Ram College of Commerce (SRCC) | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
 
 ## Recently Expired
 

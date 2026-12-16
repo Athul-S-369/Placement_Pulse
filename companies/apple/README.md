@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** United States, Cupertino, CA, San Jose, CA, Cambridge, MA, Santa Clara, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** London, UK, Cambridge, UK, Welwyn Garden City, UK, Seattle, WA, Cupertino, CA, Morrisville, NC, SF
 
 ## Current Opportunities
 

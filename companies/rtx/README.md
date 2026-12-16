@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Longueuil, QC, Canada, Remote in USA, Huntsville, AL, Andover, MA, Indianapolis, IN
+- **Categories:** Internship, Fresher Job
+- **Locations:** Remote in USA, Andover, MA, Cedar Rapids, IA, Arlington, VA, Fort Wayne, IN
 
 ## Current Opportunities
 

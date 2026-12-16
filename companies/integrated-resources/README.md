@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Elmira, NY, Hickory, NC, Westborough, MA, Exton, PA, Cherry Hills Village, CO
+- **Categories:** Internship, Fresher Job
+- **Locations:** Hickory, NC, Exton, PA, Boston, MA, North Haven, CT, Cherry Hills Village, CO
 
 ## Current Opportunities
 

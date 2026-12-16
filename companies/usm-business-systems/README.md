@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Manassas, VA, Augusta, ME, Bloomington, MN, Baltimore, MD, San Antonio, TX
+- **Categories:** Internship, Fresher Job
+- **Locations:** Westminster, CO, Manassas, VA, Jefferson City, MO, Bluemont, VA, El Segundo, CA
 
 ## Current Opportunities
 
