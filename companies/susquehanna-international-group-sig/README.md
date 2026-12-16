@@ -1,16 +1,17 @@
 # 🏢 Susquehanna International Group (SIG)
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-16*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-16*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** London, UK, Ardmore, PA
+- **Categories:** Fresher Job, Internship
+- **Locations:** London, UK, Ardmore, PA, Remote / Various
 
 ## Current Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Quantitative Systematic Trading Intern](https://careers-sig.icims.com/jobs/10821/job?mobile=true&needsRedirect=false) | Susquehanna International Group (SIG) | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |
 | [Machine Learning Intern](https://careers-sig.icims.com/jobs/10785/job?mobile=true&needsRedirect=false) | Susquehanna International Group (SIG) | Ardmore, PA | 🏢 Onsite | — | — | SimplifyJobs / PittCSC |
 | [Fixed Income Trading Analyst - Early Careers](https://careers-sig.icims.com/jobs/10827/job?mobile=true&needsRedirect=false) | Susquehanna International Group (SIG) | London, UK | 🏢 Onsite | — | — | SimplifyJobs New Grad |
 

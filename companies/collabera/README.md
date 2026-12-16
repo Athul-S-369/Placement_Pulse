@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Madison, WI, Eagan, MN, Radcliff, KY, Alameda, CA, Calgary, AB, Canada
+- **Locations:** Calgary, AB, Canada, Salt Lake City, UT, Oakland, CA, Madison, WI, Alameda, CA
 
 ## Current Opportunities
 

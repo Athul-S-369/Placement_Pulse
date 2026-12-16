@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** United States, Gloucester, UK, Cambridge, MA, London, UK, Cambridge, UK, Welwyn Garden City, UK, Lafayette, KS
+- **Categories:** Fresher Job, Internship
+- **Locations:** London, UK, Cambridge, UK, Welwyn Garden City, UK, United States, Cambridge, MA, Waltham, MA, Lafayette, KS
 
 ## Current Opportunities
 

@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**150 active** | **761 expired** | **911 total**
+**152 active** | **761 expired** | **913 total**
 
 *Last updated: 2026-12-16*
 
@@ -15,6 +15,8 @@
 | [Cosmothon Junior](https://unstop.com/hackathons/cosmothon-junior-cosmino-1867646) | Cosmino | India | 🏢 Onsite | — | 2026-12-20 | Unstop |
 | [HABITia 2027](https://unstop.com/competitions/habitia-2027-vesim-vivekanand-educational-societys-institute-of-management-1847628) | VESIM - Vivekanand Educational Society's Institute of Management | India | 🏢 Onsite | — | 2027-01-30 | Unstop |
 | [VishwaNova 2.0 - National Level Project Hackathon](https://unstop.com/hackathons/vishwanova-20-national-level-project-hackathon-mit-world-peace-university-pune-maharashtra-1858769) | MIT World Peace University, Pune, Maharashtra | India | 🏢 Onsite | — | 2027-02-11 | Unstop |
+| [Chakravyuh 2.0](https://unstop.com/competitions/chakravyuh-20-lal-bahadur-shastri-institute-of-management-1868695) | Lal Bahadur Shastri Institute of Management | India | 🏢 Onsite | — | 2027-01-18 | Unstop |
+| [SuperKreatives Buildathon](https://unstop.com/hackathons/superkreatives-buildathon-superkreatives-1867890) | superkreatives | India | 🏢 Onsite | — | 2026-12-20 | Unstop |
 | [HackNovax'27](https://unstop.com/hackathons/hacknovax27-hacknovax27-saveetha-school-of-engineering-1864049) | SAVEETHA SCHOOL OF ENGINEERING | India | 🏢 Onsite | — | 2027-01-24 | Unstop |
 | [Quackathon - 24-Hour Coding Agent Hackathon by Produck](https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011) | Produck | India | 🏢 Onsite | — | 2027-01-06 | Unstop |
 | [HackTheData](https://unstop.com/hackathons/hackthedata-neta-ji-shuabsh-university-of-technology-1864183) | Neta ji shuabsh university of technology | India | 🏢 Onsite | — | 2026-12-22 | Unstop |
@@ -106,8 +108,6 @@
 | [Frame 2 Frame](https://unstop.com/events/frame-2-frame-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1832364) | Indian Institute of Management (IIM), Jammu | India | 🏢 Onsite | — | 2026-12-19 | Unstop |
 | [NullOrigin: Beyond the Earth CTF | CyberHX International Space Cybersecurity Challenge 2027](https://unstop.com/hackathons/nullorigin-beyond-the-earth-ctf-cyberhx-international-space-cybersecurity-challenge-2027-cyber-hx-1832268) | Cyber HX | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
 | [Tech Eximius 3.0](https://unstop.com/hackathons/tech-eximius-30-tech-circle-1829321) | Tech Circle | India | 🏢 Onsite | — | 2027-02-03 | Unstop |
-| [Cloud Essentials & Digital Transformation](https://unstop.com/quiz/cloud-essentials-digital-transformation-aditya-university-surampalam-1830335) | Aditya university surampalam | India | 🏢 Onsite | — | 2026-12-23 | Unstop |
-| [Craft N Code Andhra Pradesh](https://unstop.com/hackathons/craft-n-code-andhra-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831381) | International Institute of Information Technology (IIIT), Bhubaneswar | India | 🏢 Onsite | — | 2027-02-06 | Unstop |
 
 ## Recently Expired
 

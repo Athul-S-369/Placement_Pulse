@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Indianapolis, IN, Barrie, ON, Canada, Fort Wayne, IN, Remote in USA, Longueuil, QC, Canada
+- **Categories:** Fresher Job, Internship
+- **Locations:** Remote in USA, Richardson, TX, Huntsville, AL, Andover, MA, Remote in USA, Longueuil, QC, Canada
 
 ## Current Opportunities
 

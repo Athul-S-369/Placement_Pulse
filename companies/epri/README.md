@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Remote in USA, Charlotte, NC, Palo Alto, CA, Washington, DC, Remote in USA, Knoxville, TN
+- **Locations:** Remote in USA, Charlotte, NC, Knoxville, TN, Palo Alto, CA, Washington, DC, Remote in USA
 
 ## Current Opportunities
 
