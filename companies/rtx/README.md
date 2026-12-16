@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Remote in USA, Richardson, TX, Huntsville, AL, Andover, MA, Remote in USA, Longueuil, QC, Canada
+- **Locations:** Longueuil, QC, Canada, Barrie, ON, Canada, Cedar Rapids, IA, Huntsville, AL, Arlington, VA
 
 ## Current Opportunities
 

@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-16T19:06:34.550886Z",
+  "generated_at": "2026-12-16T23:13:48.006143Z",
   "date": "2026-12-16",
-  "total": 3422,
-  "active": 2660,
+  "total": 3424,
+  "active": 2662,
   "new_today": 194,
-  "companies": 2635,
+  "companies": 2636,
   "categories": {
     "fresher-job": 1530,
-    "internship": 973,
-    "hackathon": 913,
+    "internship": 974,
+    "hackathon": 914,
     "open-source-program": 2,
     "fellowship": 2,
     "student-ambassador": 2
@@ -59,6 +59,10 @@
       "count": 11
     },
     {
+      "name": "Salesforce",
+      "count": 10
+    },
+    {
       "name": "Oracle",
       "count": 10
     },
@@ -69,10 +73,6 @@
     {
       "name": "Tesla",
       "count": 10
-    },
-    {
-      "name": "Salesforce",
-      "count": 9
     },
     {
       "name": "Leidos",
@@ -105,11 +105,11 @@
     "frontend": 25,
     "mobile": 12,
     "design": 2,
-    "devops": 23,
-    "cloud": 33
+    "devops": 24,
+    "cloud": 34
   },
   "work_modes": {
     "remote": 714,
-    "onsite": 2708
+    "onsite": 2710
   }
 }

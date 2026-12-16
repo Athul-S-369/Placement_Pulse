@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Chantilly, VA, Dublin, OH, Westminster, CO, St. Louis, MO, Rochester, MI
+- **Locations:** Chantilly, VA, Westminster, CO, El Segundo, CA, San Antonio, TX, Baltimore, MD
 
 ## Current Opportunities
 

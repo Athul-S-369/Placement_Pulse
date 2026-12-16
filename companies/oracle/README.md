@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** United States, Nashville, TN, Austin, TX, United States, Nashville, TN, Kitchener, ON, Canada, Santa Clara, CA
+- **Locations:** Kansas City, MO, Kansas City, KS, Nashville, TN, Pleasanton, CA, San Carlos, CA, Santa Clara, CA, Kitchener, ON, Canada, Ashburn, VA
 
 ## Current Opportunities
 

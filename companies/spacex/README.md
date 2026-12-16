@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Redmond, WA, West Athens, CA, Bastrop, TX, Sunnyvale, CA, Remote in USA, Remote in UK, Remote in Australia, Remote in Canada
+- **Locations:** Remote in USA, Remote in UK, Remote in Australia, Remote in Canada, Bothell, WA, Bastrop, TX, Texas, West Athens, CA
 
 ## Current Opportunities
 

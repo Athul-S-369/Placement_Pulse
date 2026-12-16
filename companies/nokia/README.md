@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Jackson Township, NJ, Long Island City, Queens, NY, NYC, Sunnyvale, CA, Sunnyvale, CA, United States
+- **Locations:** Jackson Township, NJ, Long Island City, Queens, NY, Allentown, PA, California, Naperville, IL, Dallas, TX
 
 ## Current Opportunities
 

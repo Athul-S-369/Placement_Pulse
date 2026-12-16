@@ -1,6 +1,6 @@
 # 🎓 Internship
 
-**973 active** | **0 expired** | **973 total**
+**974 active** | **0 expired** | **974 total**
 
 *Last updated: 2026-12-16*
 
@@ -11,6 +11,7 @@
 | [Product Management Intern](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) | Akamai Technologies | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [AI Data Engineering Intern](https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531/application?embed=true) | Angi | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Quantitative Systematic Trading Intern](https://careers-sig.icims.com/jobs/10821/job?mobile=true&needsRedirect=false) | Susquehanna International Group (SIG) | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |
+| [Finance Intern - Finance Operations Associate](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1) | Salesforce | Indianapolis, IN, Atlanta, GA | 🏢 Onsite | — | — | SimplifyJobs / PittCSC |
 | [Business Analytics Intern](https://jobs.dayforcehcm.com/en-US/indianapoliscolts/CANDIDATEPORTAL/jobs/2221) | Indianapolis Colts | Indianapolis, IN | 🏢 Onsite | — | — | SimplifyJobs / PittCSC |
 | [AI PhD Discovery Data Science Intern - AI&R PhD Discovery Data Science Internship](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/AI-PhD-Discovery-Data-Science-Intern-_R-115761) | Lilly USA | Indianapolis, IN | 🏢 Onsite | — | — | SimplifyJobs / PittCSC |
 | [Graduate Research Assistant Intern](https://uasys.wd5.myworkdayjobs.com/uasys/job/Little-Rock/COSMOS---Graduate-Research-Assistant--Developer-_R0053891) | University of Arkansas | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |
@@ -107,4 +108,3 @@
 | [AI Workflow Intern](https://mantech.avature.net/en_US/careers/JobDetail/66705) | ManTech | Remote in USA, Stafford, VA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Software Development Engineer Intern](https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Seattle-WA-2nd-Ave/Software-Development-Engineer---Intern_P751630) | Zillow | Seattle, WA, Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Software Engineering Co-op](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Software-Engineering---2026-Spring-Co-Op_R67662) | Motorola Solutions | Remote in USA, Chicago, IL | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
-| [Application Development Intern](https://jobs.smartrecruiters.com/NorthwesternMutual/85751711) | Northwestern Mutual | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |
