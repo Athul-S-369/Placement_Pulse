@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** San Jose, CA, Seattle, WA, SF, San Jose, CA, Seattle, WA, India
+- **Locations:** India, Seattle, WA, SF, San Jose, CA, San Jose, CA, Seattle, WA
 
 ## Current Opportunities
 

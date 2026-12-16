@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Open Source Program, Fresher Job
-- **Locations:** Seattle, WA, Mountain View, CA, Sunnyvale, CA, London, UK, Irvine, CA
+- **Locations:** Seattle, WA, Remote, Mountain View, CA, London, UK, Sunnyvale, CA
 
 ## Current Opportunities
 

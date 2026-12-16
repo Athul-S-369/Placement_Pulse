@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** London, UK, Cambridge, UK, Welwyn Garden City, UK, Seattle, WA, Cupertino, CA, Morrisville, NC, SF
+- **Locations:** United States, Gloucester, UK, Cambridge, MA, London, UK, Cambridge, UK, Welwyn Garden City, UK, Lafayette, KS
 
 ## Current Opportunities
 

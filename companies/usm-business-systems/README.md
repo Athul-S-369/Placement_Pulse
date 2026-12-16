@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Westminster, CO, Manassas, VA, Jefferson City, MO, Bluemont, VA, El Segundo, CA
+- **Locations:** Jefferson City, MO, Washington, DC, Southfield, MI, Baltimore, MD, Alexandria, VA
 
 ## Current Opportunities
 
