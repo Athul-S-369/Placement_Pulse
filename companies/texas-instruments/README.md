@@ -1,11 +1,11 @@
 # 🏢 Texas Instruments
 
-**6 active opportunities** | **6 total tracked** | *Last updated: 2026-12-15*
+**6 active opportunities** | **6 total tracked** | *Last updated: 2026-12-16*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Richardson, TX, Dallas, TX, Tucson, AZ, United States, Dallas, TX, Knoxville, TN
+- **Categories:** Fresher Job, Internship
+- **Locations:** United States, Dallas, TX, Dallas, TX, Tucson, AZ, Knoxville, TN, Richardson, TX
 
 ## Current Opportunities
 

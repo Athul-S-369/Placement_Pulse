@@ -1,6 +1,6 @@
 # 🏢 Physithon Society, Kalindi College University of Delhi
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-15*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-16*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [National-Level E-Paper Presentation- Advanced Technologies for Emerging Applications in Physics](https://unstop.com/competitions/national-level-e-paper-presentation-advanced-technologies-for-emerging-applications-in-physics-physithon-so-1828421) | Physithon Society, Kalindi College University of Delhi | India | 🏢 Onsite | — | 2026-12-15 | Unstop |
 
 ## 📖 Interview Preparation
 

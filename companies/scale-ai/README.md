@@ -1,11 +1,11 @@
 # 🏢 Scale AI
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-15*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-16*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** SF, NYC, Remote in USA, SF
+- **Locations:** SF, Remote in USA, SF, NYC
 
 ## Current Opportunities
 

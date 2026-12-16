@@ -1,11 +1,11 @@
 # 🏢 Illinois Tool Works
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-15*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-16*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Appleton, WI, Norwood, MA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Norwood, MA, Appleton, WI
 
 ## Current Opportunities
 

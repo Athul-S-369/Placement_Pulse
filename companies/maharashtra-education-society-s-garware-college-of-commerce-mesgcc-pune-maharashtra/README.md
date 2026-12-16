@@ -1,6 +1,6 @@
 # 🏢 Maharashtra Education Society's Garware College of Commerce (MESGCC), Pune, Maharashtra
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-15*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-16*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Yathartha: The Branding Contest](https://unstop.com/competitions/yathartha-the-branding-contest-indovention-where-innovation-is-limitless-2026-maharashtra-education-society-1816888) | Maharashtra Education Society's Garware College of Commerce (MESGCC), Pune, Maharashtra | India | 🏢 Onsite | — | 2026-12-15 | Unstop |
 
 ## 📖 Interview Preparation
 

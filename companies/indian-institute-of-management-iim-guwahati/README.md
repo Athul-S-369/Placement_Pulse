@@ -1,6 +1,6 @@
 # 🏢 Indian Institute of Management (IIM), Guwahati
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-15*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-16*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Second Serving – A Business Revival Case Competition](https://unstop.com/competitions/second-serving-a-business-revival-case-competition-indian-institute-of-management-iim-guwahati-1814542) | Indian Institute of Management (IIM), Guwahati | India | 🏢 Onsite | — | 2026-12-15 | Unstop |
 
 ## 📖 Interview Preparation
 

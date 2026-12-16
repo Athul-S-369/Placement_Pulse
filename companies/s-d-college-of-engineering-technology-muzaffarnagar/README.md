@@ -1,6 +1,6 @@
 # 🏢 S. D. College of Engineering & Technology, Muzaffarnagar
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-15*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-16*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Google Side Quest - Win Exciting Rewards](https://unstop.com/quiz/google-side-quest-win-exciting-rewards-s-d-college-of-engineering-technology-muzaffarnagar-1861626) | S. D. College of Engineering & Technology, Muzaffarnagar | India | 🏢 Onsite | — | 2026-12-15 | Unstop |
 
 ## 📖 Interview Preparation
 

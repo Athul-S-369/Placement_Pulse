@@ -1,11 +1,11 @@
 # 🏢 RTX
 
-**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-15*
+**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-16*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Indianapolis, IN, Goleta, CA, Remote in USA, Barrie, ON, Canada, Arlington, VA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Longueuil, QC, Canada, Remote in USA, Huntsville, AL, Andover, MA, Indianapolis, IN
 
 ## Current Opportunities
 

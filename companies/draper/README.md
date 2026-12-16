@@ -1,11 +1,11 @@
 # 🏢 Draper
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-15*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-16*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Cambridge, MA, Remote in USA, Cambridge, MA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Cambridge, MA, Cambridge, MA, Remote in USA
 
 ## Current Opportunities
 

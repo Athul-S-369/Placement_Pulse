@@ -1,13 +1,15 @@
 # 🎓 Internship
 
-**970 active** | **0 expired** | **970 total**
+**972 active** | **0 expired** | **972 total**
 
-*Last updated: 2026-12-15*
+*Last updated: 2026-12-16*
 
 ## Active Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Product Management Intern](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) | Akamai Technologies | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
+| [AI Data Engineering Intern](https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531/application?embed=true) | Angi | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Business Analytics Intern](https://jobs.dayforcehcm.com/en-US/indianapoliscolts/CANDIDATEPORTAL/jobs/2221) | Indianapolis Colts | Indianapolis, IN | 🏢 Onsite | — | — | SimplifyJobs / PittCSC |
 | [AI PhD Discovery Data Science Intern - AI&R PhD Discovery Data Science Internship](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/AI-PhD-Discovery-Data-Science-Intern-_R-115761) | Lilly USA | Indianapolis, IN | 🏢 Onsite | — | — | SimplifyJobs / PittCSC |
 | [Graduate Research Assistant Intern](https://uasys.wd5.myworkdayjobs.com/uasys/job/Little-Rock/COSMOS---Graduate-Research-Assistant--Developer-_R0053891) | University of Arkansas | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |
@@ -106,5 +108,3 @@
 | [Software Engineering Co-op](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Software-Engineering---2026-Spring-Co-Op_R67662) | Motorola Solutions | Remote in USA, Chicago, IL | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Application Development Intern](https://jobs.smartrecruiters.com/NorthwesternMutual/85751711) | Northwestern Mutual | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |
 | [Research Intern](https://jobs.ashbyhq.com/clickhouse/558c0c16-5fde-407a-966b-7a2255d3531b/application?embed=true) | ClickHouse | Remote in Germany, SF, Remote in USA, Remote in Netherlands | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
-| [Gameplay Programmer Intern](https://job-boards.greenhouse.io/insomniac/jobs/6226611004) | Insomniac Games | Burbank, CA, Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
-| [Safety Research Scholar Intern](https://job-boards.greenhouse.io/scaleai/jobs/4744402005) | Scale AI | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |

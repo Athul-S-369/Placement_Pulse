@@ -1,6 +1,6 @@
 # 🏢 mVuew
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-15*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-16*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [GTM Challenge: Build & Execute the Go-To-Market Strategy for mVuew](https://unstop.com/competitions/gtm-challenge-build-execute-the-go-to-market-strategy-for-mvuew-mvuew-1837232) | mVuew | India | 🏢 Onsite | — | 2026-12-15 | Unstop |
 
 ## 📖 Interview Preparation
 

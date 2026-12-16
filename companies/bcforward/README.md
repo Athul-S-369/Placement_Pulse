@@ -1,11 +1,11 @@
 # 🏢 BCforward
 
-**6 active opportunities** | **6 total tracked** | *Last updated: 2026-12-15*
+**6 active opportunities** | **6 total tracked** | *Last updated: 2026-12-16*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** SF, Jackson Township, NJ, San Ramon, CA, Bellevue, WA, Roanoke, VA, Boston, MA, San Antonio, TX
+- **Locations:** Chicago, IL, Bellevue, WA, Boston, MA, San Antonio, TX, Roanoke, VA
 
 ## Current Opportunities
 
