@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Jackson Township, NJ, Allentown, PA, United States, Ottawa, ON, Canada, Sunnyvale, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Vancouver, BC, Canada, Ottawa, ON, Canada, NYC, Sunnyvale, CA, Allentown, PA, San Jose, CA
 
 ## Current Opportunities
 

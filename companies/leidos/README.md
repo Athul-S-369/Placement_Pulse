@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Annapolis Junction, MD, Chesapeake, VA, Reston, VA, Remote in USA, Columbia, MD
+- **Locations:** Columbia, MD, Remote in USA, Chesapeake, VA, Huntsville, AL, Annapolis Junction, MD
 
 ## Current Opportunities
 

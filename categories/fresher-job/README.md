@@ -1,6 +1,6 @@
 # 💼 Fresher Job
 
-**1533 active** | **0 expired** | **1533 total**
+**1536 active** | **0 expired** | **1536 total**
 
 *Last updated: 2026-12-17*
 
@@ -11,6 +11,9 @@
 | [AI Engineer Entry Level](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level) | Red Hawk Technologies | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Full Stack Engineer 1](https://republic.wd5.myworkdayjobs.com/Republic/job/Remote---USA/Full-Stack-Engineer-I_R-190283) | Republic Services | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Front End Accessibility Engineer](https://job-boards.greenhouse.io/oddball/jobs/8237487003) | Oddball | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
+| [AI Field Developer](https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae) | WhiteMatter | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
+| [Junior AI Developer](https://nucleusfinancial.careers.hibob.com/jobs/df7847b0-a4a1-4e11-b860-4337769f73a9) | Nucleus Group | Remote in UK | 🌐 Remote | — | — | SimplifyJobs New Grad |
+| [Data Conversion Analyst](https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Remote-United-States/Data-Conversion-Analyst_REQ-1696) | ABC Fitness | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Data Analyst](https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Remote---Indiana/Data-Analyst_R-100886) | Analytical Mechanics Associates | Indiana | 🏢 Onsite | — | — | SimplifyJobs New Grad |
 | [Associate Backend Engineer](https://job-boards.greenhouse.io/gitlab/jobs/8955474002) | GitLab | Remote in UK | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Junior Java Web Developer with German](https://apply.workable.com/european-dynamics/j/FB5FEAB4D8/apply) | EUROPEAN DYNAMICS | Remote in Finland, Remote in Poland, Remote in Portugal, Remote in Russia, Remote in Czechia, Remote in Slovenia, Remote in Germany, Remote in Belgium, Remote in North Macedonia, Remote in Norway, Remote in Slovakia, Remote in Belarus, Remote in Iceland, Remote in Monaco, Remote in Guernsey, Remote in Jersey, Remote in UK, Remote in Ireland, Remote in Ukraine, Remote in Greece, Remote in Faroe Islands, Remote in Andorra, Remote in Netherlands, Remote in Svalbard and Jan Mayen, Remote in Liechtenstein, Remote in Hungary, Remote in San Marino, Remote in Holy See (Vatican City State), Remote in Bulgaria, Remote in Denmark, Remote in Malta, Remote in Albania, Remote in Serbia, Remote in Moldova, Remote in Isle of Man, Remote in Spain, Remote in Luxembourg, Remote in Sweden, Remote in Switzerland, Remote in Åland Islands, Remote in Gibraltar, Remote in Croatia, Remote in Montenegro, Remote in Romania, Remote in Latvia, Remote in Bosnia and Herzegovina, Remote in Austria, Remote in Italy, Remote in Lithuania, Remote in Estonia, Remote in France | 🌐 Remote | — | — | SimplifyJobs New Grad |
@@ -105,6 +108,3 @@
 | [Research Associate - Data Curation](https://apply.workable.com/drug-hunter/j/A2FD4EB245/apply) | Drug Hunter | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Applied AI Engineer](https://apply.workable.com/raydar/j/A876C6B170/apply) | Raydar | SF, Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [AI Product Engineer / Forward Deployed Engineer](https://apply.workable.com/raydar/j/31364F00E3/apply) | Raydar | London, UK, SF, Austin, TX, Remote in USA, Remote in Canada | 🌐 Remote | — | — | SimplifyJobs New Grad |
-| [AI Tutor – Oromo](https://job-boards.greenhouse.io/xai/jobs/5270907007) | xAI | Remote in USA, Remote in UK, Remote in Australia, Remote in Canada | 🌐 Remote | — | — | SimplifyJobs New Grad |
-| [Associate Software Engineer](https://ascensushr.wd1.myworkdayjobs.com/ascensuscareers/job/Remote-Nationwide/AI-Software-Engineer_R0021417) | Ascensus | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
-| [Assistant Data Analyst](https://cw.wd1.myworkdayjobs.com/external/job/Leeds-West-Yorkshire-United-Kingdom/Assistant-Data-Analyst_R337647) | Cushman & Wakefield | Remote in UK | 🌐 Remote | — | — | SimplifyJobs New Grad |

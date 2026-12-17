@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Seattle, WA, Santa Clara, CA, Cambridge, MA, Austin, TX, SF
+- **Categories:** Internship, Fresher Job
+- **Locations:** Seattle, WA, Santa Clara, CA, Beaverton, OR, Cambridge, MA, London, UK, Cambridge, UK, Welwyn Garden City, UK
 
 ## Current Opportunities
 

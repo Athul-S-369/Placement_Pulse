@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Broomfield, CO, Dallas, TX, Novato, CA, NYC, San Jose, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Novato, CA, NYC, Jacksonville, FL, San Jose, CA, Sunnyvale, CA
 
 ## Current Opportunities
 

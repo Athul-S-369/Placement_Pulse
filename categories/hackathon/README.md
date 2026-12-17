@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**152 active** | **765 expired** | **917 total**
+**156 active** | **765 expired** | **921 total**
 
 *Last updated: 2026-12-17*
 
@@ -11,6 +11,10 @@
 | [QES Grand Prix - Literati - A Language & Literature Themed Quiz](https://unstop.com/quiz/qes-grand-prix-literati-a-language-literature-themed-quiz-quiz-ergo-sum-1869568) | Quiz Ergo Sum | India | 🏢 Onsite | — | 2027-01-16 | Unstop |
 | [HACK DEVENGERS 3.0](https://unstop.com/hackathons/hack-devengers-30-drvirendra-swarup-institute-of-computer-studies-1869532) | Dr.Virendra Swarup Institute of Computer Studies | India | 🏢 Onsite | — | 2027-01-23 | Unstop |
 | [Innovators Hub Hackathon 2K27](https://unstop.com/hackathons/innovators-hub-hackathon-2k27-code-crate-1868991) | Code Crate | India | 🏢 Onsite | — | 2027-01-10 | Unstop |
+| [Riko Labs & Research Quiz -1](https://unstop.com/quiz/riko-labs-research-quiz-1-riko-labs-and-research-private-limited-1870727) | Riko Labs and Research Private Limited | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
+| [Exclusive MBA Event: Accelerate Your Career at Access MBA Bangalore](https://unstop.com/conferences/exclusive-mba-event-accelerate-your-career-at-access-mba-bangalore-advent-group-1870605) | Advent Group | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
+| [Ekam AI Build Sprint: Chatbot Accuracy Challenge](https://unstop.com/hackathons/ekam-ai-build-sprint-chatbot-accuracy-challenge-ekamapps-1870094) | EkamApps | India | 🏢 Onsite | — | 2027-01-04 | Unstop |
+| [BuildOff 2026: Autonomous Garbage-Collecting Robot Challenge](https://unstop.com/hackathons/buildoff-2026-autonomous-garbage-collecting-robot-challenge-centre-of-excellence-on-biologically-inspired-rob-1869836) | Centre of Excellence on Biologically inspired Robots and Drones (CoE-BIRD), IIT Delhi | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
 | [Call for Papers: 12th Global Leadership Research Conference (GLRC 2027)| HR TRACK](https://unstop.com/conferences/call-for-papers-12th-global-leadership-research-conference-glrc-2027-hr-track-abs-noida-1867368) | Amity School of Business, Noida | India | 🏢 Onsite | — | 2027-01-25 | Unstop |
 | [Open Terminal Season 1](https://unstop.com/hackathons/open-terminal-season-1-eleccio-1867333) | eleccio | India | 🏢 Onsite | — | 2027-03-31 | Unstop |
 | [Mackathons Primus 2026 | ₹70,000 Prize Pool Hackathon](https://unstop.com/hackathons/mackathons-primus-2026-rs70000-prize-pool-hackathon-pravin-patil-college-of-engineering-and-technology-mira-b-1867112) | Pravin Patil College of engineering and Technology Mira Bhayandar | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
@@ -104,10 +108,6 @@
 | [Project VICE 2026 | 31-Days Open-World Tech Experience](https://unstop.com/events/project-vice-2026-31-days-open-world-tech-experience-project-vice-2026-codenprofit-technologies-1833217) | codenprofit Technologies | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [Sea Raiders Showdown - Inter College Basketball Competition](https://unstop.com/events/sea-raiders-showdown-inter-college-basketball-competition-magnus-20-narsee-monjee-institute-of-management-studies-1836246) | Narsee Monjee Institute of Management Studies (NMIMS), Hyderabad | India | 🏢 Onsite | — | 2027-01-25 | Unstop |
 | [Vishleshan: Call for Articles](https://unstop.com/competitions/vishleshan-call-for-articles-symbiosis-college-of-arts-commerce-scac-pune-1834166) | Symbiosis College of Arts & Commerce (SCAC), Pune | India | 🏢 Onsite | — | 2027-01-04 | Unstop |
-| [HansInnoverse 2.0](https://unstop.com/competitions/hansinnoverse-20-ordinateur-1803411) | Ordinateur | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
-| [DataVista](https://unstop.com/competitions/datavista-dattansh-2027-symbiosis-center-for-information-technology-scit-pune-1836040) | Symbiosis Center for Information Technology (SCIT), Pune | India | 🏢 Onsite | — | 2027-01-07 | Unstop |
-| [NOC Zero: Learn. Build. Fix.](https://unstop.com/hackathons/noc-zero-learn-build-fix-iitm-1834785) | IITM | India | 🏢 Onsite | — | 2027-01-04 | Unstop |
-| [Imagica Build: AI Innovation & Product Building Challenge](https://unstop.com/competitions/imagica-build-ai-innovation-product-building-challenge-httpsbuildimagicacoin-imagica-1830594) | Imagica | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 
 ## Recently Expired
 

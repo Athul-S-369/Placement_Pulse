@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Bloomington, MN, Baltimore, MD, Columbus, OH, Washington, DC, Rochester, MI
+- **Categories:** Internship, Fresher Job
+- **Locations:** San Antonio, TX, El Segundo, CA, Columbus, OH, Traverse City, MI, Dublin, OH
 
 ## Current Opportunities
 

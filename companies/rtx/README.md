@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Barrie, ON, Canada, Goleta, CA, McKinney, TX, Fort Wayne, IN, Cedar Rapids, IA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Barrie, ON, Canada, Cedar Rapids, IA, Remote in USA, Fort Wayne, IN, Huntsville, AL
 
 ## Current Opportunities
 
