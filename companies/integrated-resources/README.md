@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Santa Clara, CA, Milwaukee, WI, Cambridge, MA, Elmira, NY, Westborough, MA
+- **Locations:** Elmira, NY, Cambridge, MA, Exton, PA, Milwaukee, WI, Hickory, NC
 
 ## Current Opportunities
 

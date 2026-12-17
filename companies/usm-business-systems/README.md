@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** San Antonio, TX, El Segundo, CA, Columbus, OH, Traverse City, MI, Dublin, OH
+- **Locations:** Baltimore, MD, Rochester, MI, Columbus, OH, Alexandria, VA, Manassas, VA
 
 ## Current Opportunities
 

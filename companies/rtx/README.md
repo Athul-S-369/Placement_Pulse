@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Barrie, ON, Canada, Cedar Rapids, IA, Remote in USA, Fort Wayne, IN, Huntsville, AL
+- **Locations:** Huntsville, AL, Barrie, ON, Canada, Indianapolis, IN, McKinney, TX, Longueuil, QC, Canada
 
 ## Current Opportunities
 

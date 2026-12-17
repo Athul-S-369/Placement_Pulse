@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Novato, CA, NYC, Jacksonville, FL, San Jose, CA, Sunnyvale, CA
+- **Locations:** Sunnyvale, CA, Chicago, IL, Dallas, TX, St. Louis, MO, Thousand Oaks, CA
 
 ## Current Opportunities
 
