@@ -1,11 +1,11 @@
 # 🏢 Atria Group
 
-**13 active opportunities** | **13 total tracked** | *Last updated: 2026-12-16*
+**13 active opportunities** | **13 total tracked** | *Last updated: 2026-12-17*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** NYC, Dallas, TX, Alpharetta, GA, Plainview, NY, Thousand Oaks, CA
+- **Locations:** Broomfield, CO, Dallas, TX, Novato, CA, NYC, San Jose, CA
 
 ## Current Opportunities
 

@@ -1,6 +1,6 @@
 # 🏢 Government College of Engineering, Erode
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-16*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-17*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [SIDE QUEST IRL | Google Gemini Challenge](https://unstop.com/competitions/side-quest-irl-google-gemini-challenge-government-college-of-engineering-erode-1853128) | Government College of Engineering, Erode | India | 🏢 Onsite | — | 2026-12-16 | Unstop |
 
 ## 📖 Interview Preparation
 

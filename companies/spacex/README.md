@@ -1,11 +1,11 @@
 # 🏢 SpaceX
 
-**10 active opportunities** | **10 total tracked** | *Last updated: 2026-12-16*
+**10 active opportunities** | **10 total tracked** | *Last updated: 2026-12-17*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Remote in USA, Remote in UK, Remote in Australia, Remote in Canada, Bothell, WA, Bastrop, TX, Texas, West Athens, CA
+- **Locations:** Bastrop, TX, Texas, West Athens, CA, Brownsville, TX, Sunnyvale, CA
 
 ## Current Opportunities
 

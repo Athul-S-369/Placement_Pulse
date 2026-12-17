@@ -1,11 +1,11 @@
 # 🏢 RTX
 
-**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-16*
+**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-17*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Longueuil, QC, Canada, Barrie, ON, Canada, Cedar Rapids, IA, Huntsville, AL, Arlington, VA
+- **Locations:** Barrie, ON, Canada, Goleta, CA, McKinney, TX, Fort Wayne, IN, Cedar Rapids, IA
 
 ## Current Opportunities
 

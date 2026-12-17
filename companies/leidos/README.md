@@ -1,11 +1,11 @@
 # 🏢 Leidos
 
-**9 active opportunities** | **9 total tracked** | *Last updated: 2026-12-16*
+**9 active opportunities** | **9 total tracked** | *Last updated: 2026-12-17*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Reston, VA, Huntsville, AL, Annapolis Junction, MD, Aurora, CO, Annapolis Junction, MD, Alexandria, VA, San Diego, CA, Chesapeake, VA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Annapolis Junction, MD, Chesapeake, VA, Reston, VA, Remote in USA, Columbia, MD
 
 ## Current Opportunities
 

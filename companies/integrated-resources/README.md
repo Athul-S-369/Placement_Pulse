@@ -1,11 +1,11 @@
 # 🏢 Integrated Resources
 
-**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-16*
+**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-17*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Ambler, PA, North Haven, CT, Westborough, MA, Elmira, NY, Hickory, NC
+- **Locations:** Santa Clara, CA, Cambridge, MA, Hickory, NC, Birmingham, AL, Ambler, PA
 
 ## Current Opportunities
 

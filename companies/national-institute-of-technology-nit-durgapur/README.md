@@ -1,6 +1,6 @@
 # 🏢 National Institute of Technology (NIT), Durgapur
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-16*
+**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-17*
 
 ## Overview
 

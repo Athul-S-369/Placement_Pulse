@@ -1,13 +1,14 @@
 # 🎓 Internship
 
-**974 active** | **0 expired** | **974 total**
+**975 active** | **0 expired** | **975 total**
 
-*Last updated: 2026-12-16*
+*Last updated: 2026-12-17*
 
 ## Active Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [PhD Intern - Quantum Computing](https://careers.pnnl.gov/jobs/16190?icims=1&lang=en-us) | Pacific Northwest National Laboratory | Seattle, WA, Remote in USA, Richland, WA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Product Management Intern](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) | Akamai Technologies | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [AI Data Engineering Intern](https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531/application?embed=true) | Angi | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Quantitative Systematic Trading Intern](https://careers-sig.icims.com/jobs/10821/job?mobile=true&needsRedirect=false) | Susquehanna International Group (SIG) | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |
@@ -107,4 +108,3 @@
 | [Seasonal Associate Intern - Full Stack Developer](https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/Seasonal-Associate--Full-Stack-Developer--Remote-_R2603571) | ICF International | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [AI Workflow Intern](https://mantech.avature.net/en_US/careers/JobDetail/66705) | ManTech | Remote in USA, Stafford, VA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Software Development Engineer Intern](https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Seattle-WA-2nd-Ave/Software-Development-Engineer---Intern_P751630) | Zillow | Seattle, WA, Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
-| [Software Engineering Co-op](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Software-Engineering---2026-Spring-Co-Op_R67662) | Motorola Solutions | Remote in USA, Chicago, IL | 🌐 Remote | — | — | SimplifyJobs / PittCSC |

@@ -1,6 +1,6 @@
 # 🏢 Rajiv Gandhi Institute of Petroleum Technology (RGIPT), Jais, Uttar Pradesh
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-16*
+**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-17*
 
 ## Overview
 

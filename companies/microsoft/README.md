@@ -1,11 +1,11 @@
 # 🏢 Microsoft
 
-**16 active opportunities** | **16 total tracked** | *Last updated: 2026-12-16*
+**16 active opportunities** | **16 total tracked** | *Last updated: 2026-12-17*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship, Student Ambassador
-- **Locations:** Berkeley, CA, Burlington, MA, NYC, Kitsap County, WA, Redmond, WA, India (Campus), Cambridge, MA, NYC
+- **Locations:** India (Campus), Cambridge, MA, NYC, Cambridge, MA, Mountain View, CA, Berkeley, CA, Burlington, MA, NYC
 
 ## Current Opportunities
 
