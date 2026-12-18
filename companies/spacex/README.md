@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** West Athens, CA, Remote in USA, Remote in UK, Remote in Australia, Remote in Canada, Bothell, WA, Brownsville, TX, Texas
+- **Locations:** Palo Alto, CA, Texas, Bastrop, TX, Irvine, CA, Cape Canaveral, FL, Brownsville, TX, Redmond, WA, McGregor, TX, West Athens, CA, Sunnyvale, CA, Bastrop, TX, Sunnyvale, CA
 
 ## Current Opportunities
 

@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Dallas, TX, Thousand Oaks, CA, St. Louis, MO, NYC, Plainview, NY
+- **Locations:** Plainview, NY, NYC, Chicago, IL, Alpharetta, GA, Jacksonville, FL
 
 ## Current Opportunities
 

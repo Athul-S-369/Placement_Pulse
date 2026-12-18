@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Westminster, CO, Dublin, OH, Manassas, VA, NYC, Augusta, ME
+- **Locations:** Jefferson City, MO, Bloomington, MN, El Segundo, CA, San Antonio, TX, Traverse City, MI
 
 ## Current Opportunities
 

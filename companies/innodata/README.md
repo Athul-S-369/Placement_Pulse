@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Idaho, Wisconsin, Utah, Remote in USA, Ohio
+- **Locations:** Utah, Louisiana, Minnesota, New Mexico, Ohio
 
 ## Current Opportunities
 

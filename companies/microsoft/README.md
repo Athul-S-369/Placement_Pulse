@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship, Student Ambassador
-- **Locations:** Annapolis Junction, MD, Reston, VA, Redmond, WA, Mountain View, CA, Berkeley, CA, Burlington, MA, Remote in USA, United States, NYC
+- **Categories:** Student Ambassador, Fresher Job, Internship
+- **Locations:** Redmond, WA, NYC, NYC, Vancouver, BC, Canada, Cambridge, MA, Redmond, WA, India (Campus)
 
 ## Current Opportunities
 

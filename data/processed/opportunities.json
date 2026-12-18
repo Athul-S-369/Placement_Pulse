@@ -103341,5 +103341,36 @@
     "verification_status": "unverified",
     "is_duplicate": false,
     "duplicate_of": ""
+  },
+  {
+    "id": "759f9173a68d8a79",
+    "title": "Member of Technical Staff - Post-Training Infrastructure",
+    "company": "Inferact",
+    "company_slug": "inferact",
+    "category": "fresher-job",
+    "domain_tags": [
+      "cloud"
+    ],
+    "tags": [],
+    "location": "SF, Remote in USA",
+    "work_mode": "remote",
+    "is_india": true,
+    "apply_link": "https://jobs.ashbyhq.com/inferact/cd7571a3-4c85-4321-aaa0-e9c3134e8b3c/application?embed=true",
+    "source_url": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json",
+    "source_name": "SimplifyJobs New Grad",
+    "date_found": "2026-12-18",
+    "date_posted": "",
+    "deadline": "",
+    "last_checked": "2026-12-18",
+    "batch_eligible": [],
+    "experience_required": "0",
+    "skills_required": [],
+    "salary": "",
+    "stipend": "",
+    "description": "",
+    "responsibilities": [],
+    "verification_status": "unverified",
+    "is_duplicate": false,
+    "duplicate_of": ""
   }
 ]
