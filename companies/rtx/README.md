@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Remote in USA, Andover, MA, Remote in USA, Richardson, TX, Cedar Rapids, IA, Indianapolis, IN
+- **Locations:** Longueuil, QC, Canada, Indianapolis, IN, Goleta, CA, Andover, MA, McKinney, TX
 
 ## Current Opportunities
 

@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**153 active** | **769 expired** | **922 total**
+**160 active** | **769 expired** | **929 total**
 
 *Last updated: 2026-12-18*
 
@@ -8,6 +8,13 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Inner Circle Hack '26](https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073) | Jaypee Institute of Information Technology (JIIT), Noida | India | 🏢 Onsite | — | 2027-01-01 | Unstop |
+| [Boardroom Crisis 2026](https://unstop.com/competitions/boardroom-crisis-2026-pune-institute-of-business-management-1872466) | Pune Institute of Business Management | India | 🏢 Onsite | — | 2027-01-27 | Unstop |
+| [GREEN INNOVATION CHALLENGE](https://unstop.com/competitions/green-innovation-challenge-bharati-vidyapeeth-deemed-to-be-university-college-of-architecture-pune-1872329) | Bharati Vidyapeeth (Deemed to be University) College of Architecture, Pune | India | 🏢 Onsite | — | 2027-01-05 | Unstop |
+| [Cyberspark 2026 – Innovation & Project Presentation](https://unstop.com/competitions/cyberspark-2026-innovation-project-presentation-sri-venkateswara-college-of-engineering-1872300) | Sri Venkateswara College of Engineering | India | 🏢 Onsite | — | 2026-12-23 | Unstop |
+| [CloudQuest - Guru nanak university hyderabad](https://unstop.com/quiz/cloudquest-guru-nanak-university-hyderabad-guru-nanak-university-secunderabad-telangana-1872331) | Guru Nanak University, Secunderabad, Telangana | India | 🏢 Onsite | — | 2027-01-05 | Unstop |
+| [ECLORE 2K26](https://unstop.com/events/eclore-2k26-jntuk-dms-1872122) | JNTUK - DMS | India | 🏢 Onsite | — | 2026-12-21 | Unstop |
+| [Money Matters: A Practical Workshop on Financial Planning & Investing](https://unstop.com/workshops-webinars/money-matters-a-practical-workshop-on-financial-planning-investing-kuberzo-1872184) | Kuberzo | India | 🏢 Onsite | — | 2027-01-04 | Unstop |
 | [QES Grand Prix - Literati - A Language & Literature Themed Quiz](https://unstop.com/quiz/qes-grand-prix-literati-a-language-literature-themed-quiz-quiz-ergo-sum-1869568) | Quiz Ergo Sum | India | 🏢 Onsite | — | 2027-01-16 | Unstop |
 | [HACK DEVENGERS 3.0](https://unstop.com/hackathons/hack-devengers-30-drvirendra-swarup-institute-of-computer-studies-1869532) | Dr.Virendra Swarup Institute of Computer Studies | India | 🏢 Onsite | — | 2027-01-23 | Unstop |
 | [Innovators Hub Hackathon 2K27](https://unstop.com/hackathons/innovators-hub-hackathon-2k27-code-crate-1868991) | Code Crate | India | 🏢 Onsite | — | 2027-01-10 | Unstop |
@@ -101,13 +108,6 @@
 | [AI-Powered Digital Marketing Challenge 2026](https://unstop.com/competitions/ai-powered-digital-marketing-challenge-2026-zizzet-1840617) | Zizzet | India | 🏢 Onsite | — | 2027-01-06 | Unstop |
 | [Winter of Code](https://unstop.com/competitions/winter-of-code-winter-of-code-1840321) | winter of code | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [Design Hacks - Beyond The Blueprint Competition](https://unstop.com/competitions/design-hacks-beyond-the-blueprint-competition-ceg-tech-forum-1836828) | CEG Tech Forum | India | 🏢 Onsite | — | 2027-01-30 | Unstop |
-| [Build Setu 2026: National Prototype & Ai Hackathon](https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448) | Gyan Setu | India | 🏢 Onsite | — | 2027-01-08 | Unstop |
-| [Project VICE 2026 | 31-Days Open-World Tech Experience](https://unstop.com/events/project-vice-2026-31-days-open-world-tech-experience-project-vice-2026-codenprofit-technologies-1833217) | codenprofit Technologies | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
-| [Sea Raiders Showdown - Inter College Basketball Competition](https://unstop.com/events/sea-raiders-showdown-inter-college-basketball-competition-magnus-20-narsee-monjee-institute-of-management-studies-1836246) | Narsee Monjee Institute of Management Studies (NMIMS), Hyderabad | India | 🏢 Onsite | — | 2027-01-25 | Unstop |
-| [Vishleshan: Call for Articles](https://unstop.com/competitions/vishleshan-call-for-articles-symbiosis-college-of-arts-commerce-scac-pune-1834166) | Symbiosis College of Arts & Commerce (SCAC), Pune | India | 🏢 Onsite | — | 2027-01-04 | Unstop |
-| [HansInnoverse 2.0](https://unstop.com/competitions/hansinnoverse-20-ordinateur-1803411) | Ordinateur | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
-| [DataVista](https://unstop.com/competitions/datavista-dattansh-2027-symbiosis-center-for-information-technology-scit-pune-1836040) | Symbiosis Center for Information Technology (SCIT), Pune | India | 🏢 Onsite | — | 2027-01-07 | Unstop |
-| [NOC Zero: Learn. Build. Fix.](https://unstop.com/hackathons/noc-zero-learn-build-fix-iitm-1834785) | IITM | India | 🏢 Onsite | — | 2027-01-04 | Unstop |
 
 ## Recently Expired
 

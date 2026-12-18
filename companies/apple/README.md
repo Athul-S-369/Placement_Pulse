@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** London, UK, Cupertino, CA, Beaverton, OR, California, United States
+- **Locations:** Austin, TX, Gloucester, UK, Beaverton, OR, Cupertino, CA, Waltham, MA
 
 ## Current Opportunities
 

@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Remote / Various, State College, PA
+- **Locations:** State College, PA, Remote / Various
 
 ## Current Opportunities
 

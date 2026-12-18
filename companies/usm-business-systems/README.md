@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Washington, DC, Jefferson City, MO, Bloomington, MN, Baltimore, MD, St. Louis, MO
+- **Locations:** Westminster, CO, Dublin, OH, Manassas, VA, NYC, Augusta, ME
 
 ## Current Opportunities
 
