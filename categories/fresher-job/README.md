@@ -1,13 +1,14 @@
 # 💼 Fresher Job
 
-**1537 active** | **0 expired** | **1537 total**
+**1538 active** | **0 expired** | **1538 total**
 
-*Last updated: 2026-12-17*
+*Last updated: 2026-12-18*
 
 ## Active Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [AI Tutor – Maltese](https://boards.greenhouse.io/spacex/jobs/8946178002) | SpaceX | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [AI Engineer Entry Level](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level) | Red Hawk Technologies | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Full Stack Engineer 1](https://republic.wd5.myworkdayjobs.com/Republic/job/Remote---USA/Full-Stack-Engineer-I_R-190283) | Republic Services | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Front End Accessibility Engineer](https://job-boards.greenhouse.io/oddball/jobs/8237487003) | Oddball | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
@@ -107,4 +108,3 @@
 | [Business Data Analyst](https://apply.workable.com/neurohire-dot-a-i/j/516C3CF516/apply) | neurohire.ai | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Bilingual Thai Generalist](https://apply.workable.com/weekday-1/j/E18C7D5B5A/apply) | Weekday AI | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Research Associate - Data Curation](https://apply.workable.com/drug-hunter/j/A2FD4EB245/apply) | Drug Hunter | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
-| [Applied AI Engineer](https://apply.workable.com/raydar/j/A876C6B170/apply) | Raydar | SF, Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |

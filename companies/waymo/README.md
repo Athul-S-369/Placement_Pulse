@@ -1,11 +1,11 @@
 # 🏢 Waymo
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-17*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-18*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Remote / Various, Mountain View, CA
+- **Locations:** Mountain View, CA, Remote / Various
 
 ## Current Opportunities
 

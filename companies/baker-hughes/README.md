@@ -1,11 +1,11 @@
 # 🏢 Baker Hughes
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-17*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-18*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Sharonville, OH, Bristol, UK
+- **Categories:** Fresher Job, Internship
+- **Locations:** Bristol, UK, Sharonville, OH
 
 ## Current Opportunities
 

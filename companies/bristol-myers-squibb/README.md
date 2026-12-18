@@ -1,11 +1,11 @@
 # 🏢 Bristol Myers Squibb
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-17*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-18*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Boston, MA, Remote in USA, Madison, NJ, Princeton, NJ, Princeton, NJ, Remote in USA, Princeton, NJ
+- **Categories:** Fresher Job, Internship
+- **Locations:** Princeton, NJ, Boston, MA, Remote in USA, Madison, NJ, Princeton, NJ, Remote in USA, Princeton, NJ
 
 ## Current Opportunities
 

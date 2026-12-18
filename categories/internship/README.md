@@ -1,13 +1,15 @@
 # 🎓 Internship
 
-**975 active** | **0 expired** | **975 total**
+**977 active** | **0 expired** | **977 total**
 
-*Last updated: 2026-12-17*
+*Last updated: 2026-12-18*
 
 ## Active Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Controls Support Engineer Intern](https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1) | Vanderlande Industries | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
+| [Geospatial Analytics & Mapping Intern](https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false) | Prosper Global | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [PhD Intern - Quantum Computing](https://careers.pnnl.gov/jobs/16190?icims=1&lang=en-us) | Pacific Northwest National Laboratory | Seattle, WA, Remote in USA, Richland, WA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Product Management Intern](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) | Akamai Technologies | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [AI Data Engineering Intern](https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531/application?embed=true) | Angi | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
@@ -106,5 +108,3 @@
 | [AI & Data Automation Developer Co-op](https://apply.workable.com/coretek-services/j/21D19CC253/apply) | Coretek Services | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Performance and Marketing Communications Analyst Intern](https://careers.kentro.us/jobs/4562?icims=1) | Kentro | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Seasonal Associate Intern - Full Stack Developer](https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/Seasonal-Associate--Full-Stack-Developer--Remote-_R2603571) | ICF International | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
-| [AI Workflow Intern](https://mantech.avature.net/en_US/careers/JobDetail/66705) | ManTech | Remote in USA, Stafford, VA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
-| [Software Development Engineer Intern](https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Seattle-WA-2nd-Ave/Software-Development-Engineer---Intern_P751630) | Zillow | Seattle, WA, Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |

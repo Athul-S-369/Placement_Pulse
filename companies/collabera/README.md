@@ -1,11 +1,11 @@
 # 🏢 Collabera
 
-**9 active opportunities** | **9 total tracked** | *Last updated: 2026-12-17*
+**9 active opportunities** | **9 total tracked** | *Last updated: 2026-12-18*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Alameda, CA, Madison, WI, Radcliff, KY, Eagan, MN, Princeton, NJ
+- **Locations:** Alameda, CA, Princeton, NJ, Salt Lake City, UT, Madison, WI, Oakland, CA
 
 ## Current Opportunities
 

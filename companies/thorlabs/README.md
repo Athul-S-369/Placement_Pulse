@@ -1,6 +1,6 @@
 # 🏢 Thorlabs
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-17*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-18*
 
 ## Overview
 

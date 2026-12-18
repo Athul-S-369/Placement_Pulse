@@ -1,11 +1,11 @@
 # 🏢 Apple
 
-**17 active opportunities** | **17 total tracked** | *Last updated: 2026-12-17*
+**17 active opportunities** | **17 total tracked** | *Last updated: 2026-12-18*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Cambridge, MA, United States, Beaverton, OR, California, Cupertino, CA
+- **Categories:** Fresher Job, Internship
+- **Locations:** London, UK, Cupertino, CA, Beaverton, OR, California, United States
 
 ## Current Opportunities
 

@@ -1,6 +1,6 @@
 # 🏢 Anurag University
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-17*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-18*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Code Craft](https://unstop.com/hackathons/code-craft-anurag-university-1866404) | Anurag University | India | 🏢 Onsite | — | 2026-12-17 | Unstop |
 
 ## 📖 Interview Preparation
 

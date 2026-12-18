@@ -1,11 +1,11 @@
 # 🏢 Atria Group
 
-**13 active opportunities** | **13 total tracked** | *Last updated: 2026-12-17*
+**13 active opportunities** | **13 total tracked** | *Last updated: 2026-12-18*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Sunnyvale, CA, Chicago, IL, Dallas, TX, St. Louis, MO, Thousand Oaks, CA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Chicago, IL, Jacksonville, FL, NYC, Novato, CA, San Jose, CA
 
 ## Current Opportunities
 

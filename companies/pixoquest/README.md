@@ -1,6 +1,6 @@
 # 🏢 Pixoquest
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-17*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-18*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [One Question Away from 1](https://unstop.com/quiz/one-question-away-from-1-pixoquest-1841447) | Pixoquest | India | 🏢 Onsite | — | 2026-12-17 | Unstop |
 
 ## 📖 Interview Preparation
 
