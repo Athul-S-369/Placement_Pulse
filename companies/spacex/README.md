@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Bastrop, TX, Remote in USA, Texas, Brownsville, TX, Remote in USA, Remote in UK, Remote in Australia, Remote in Canada
+- **Categories:** Internship, Fresher Job
+- **Locations:** Sunnyvale, CA, Palo Alto, CA, Brownsville, TX, Bastrop, TX, Irvine, CA, Cape Canaveral, FL, Brownsville, TX, Redmond, WA, McGregor, TX, West Athens, CA, Sunnyvale, CA, Redmond, WA
 
 ## Current Opportunities
 

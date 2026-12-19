@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Longueuil, QC, Canada, Goleta, CA, Arlington, VA, Remote in USA, Richardson, TX, Fort Wayne, IN
+- **Categories:** Internship, Fresher Job
+- **Locations:** Barrie, ON, Canada, Arlington, VA, Remote in USA, Richardson, TX, Goleta, CA, Fort Wayne, IN
 
 ## Current Opportunities
 

@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Student Ambassador, Internship
-- **Locations:** Cambridge, MA, NYC, Cambridge, MA, Mountain View, CA, Mountain View, CA, Berkeley, CA, Burlington, MA, Vancouver, BC, Canada
+- **Categories:** Internship, Fresher Job, Student Ambassador
+- **Locations:** Cambridge, MA, Redmond, WA, India (Campus), Cambridge, MA, NYC, Redmond, WA, Mountain View, CA, Berkeley, CA, Burlington, MA
 
 ## Current Opportunities
 

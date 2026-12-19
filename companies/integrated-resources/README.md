@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Birmingham, AL, Milwaukee, WI, Boston, MA, Westborough, MA, Cherry Hills Village, CO
+- **Categories:** Internship, Fresher Job
+- **Locations:** Westborough, MA, Ambler, PA, Cherry Hills Village, CO, Birmingham, AL, Exton, PA
 
 ## Current Opportunities
 

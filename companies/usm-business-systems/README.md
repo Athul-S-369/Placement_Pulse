@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Columbus, OH, Alexandria, VA, Rochester, MI, Chantilly, VA, Manassas, VA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Alexandria, VA, Manassas, VA, Bloomington, MN, St. Louis, MO, Bluemont, VA
 
 ## Current Opportunities
 
