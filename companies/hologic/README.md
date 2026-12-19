@@ -1,11 +1,11 @@
 # 🏢 Hologic
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-18*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-19*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Remote in UK, St Cloud, MN, Minneapolis, MN
+- **Locations:** St Cloud, MN, Minneapolis, MN, Remote in UK
 
 ## Current Opportunities
 

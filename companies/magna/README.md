@@ -1,11 +1,11 @@
 # 🏢 Magna
 
-**6 active opportunities** | **6 total tracked** | *Last updated: 2026-12-18*
+**6 active opportunities** | **6 total tracked** | *Last updated: 2026-12-19*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Troy, MI, Grand Rapids, MI, Newmarket, ON, Canada, Vaughan, ON, Canada, Oakville, ON, Canada
+- **Locations:** Newmarket, ON, Canada, Vaughan, ON, Canada, Troy, MI, Auburn Hills, MI, Oakville, ON, Canada
 
 ## Current Opportunities
 

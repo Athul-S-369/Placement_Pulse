@@ -1,11 +1,11 @@
 # 🏢 Honeywell
 
-**5 active opportunities** | **5 total tracked** | *Last updated: 2026-12-18*
+**5 active opportunities** | **5 total tracked** | *Last updated: 2026-12-19*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** North Haven, CT, Phoenix, AZ, St. Charles, IL, Clearwater, FL, Minneapolis, MN, Mason, OH
+- **Locations:** Clearwater, FL, Minneapolis, MN, St. Charles, IL, Mason, OH, Phoenix, AZ, North Haven, CT
 
 ## Current Opportunities
 

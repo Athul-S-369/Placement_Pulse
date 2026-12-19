@@ -1,6 +1,6 @@
 # 🏢 CodeNeuraX
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-18*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-19*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [CodeNeuraX: AlgoRush](https://unstop.com/hackathons/codeneurax-algorush-codeneurax-1737089) | CodeNeuraX | India | 🏢 Onsite | — | 2026-12-18 | Unstop |
 
 ## 📖 Interview Preparation
 

@@ -1,13 +1,14 @@
 # 💼 Fresher Job
 
-**1539 active** | **0 expired** | **1539 total**
+**1540 active** | **0 expired** | **1540 total**
 
-*Last updated: 2026-12-18*
+*Last updated: 2026-12-19*
 
 ## Active Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [AI Software Engineer Associate](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/AI-Software-Engineer-Associate_RQ234312-1) | General Dynamics Information Technology | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [AI Tutor – Maltese](https://boards.greenhouse.io/spacex/jobs/8946178002) | SpaceX | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Member of Technical Staff - Post-Training Infrastructure](https://jobs.ashbyhq.com/inferact/cd7571a3-4c85-4321-aaa0-e9c3134e8b3c/application?embed=true) | Inferact | SF, Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [AI Engineer Entry Level](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level) | Red Hawk Technologies | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
@@ -107,4 +108,3 @@
 | [Data Annotation Specialist - Object Detection](https://apply.workable.com/volga-partners/j/6371769632/apply) | Volga Partners | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Software Developer](https://apply.workable.com/neurohire-dot-a-i/j/01ECE8E2C4/apply) | neurohire.ai | Remote in Canada | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Business Data Analyst](https://apply.workable.com/neurohire-dot-a-i/j/516C3CF516/apply) | neurohire.ai | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
-| [Bilingual Thai Generalist](https://apply.workable.com/weekday-1/j/E18C7D5B5A/apply) | Weekday AI | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |

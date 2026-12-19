@@ -1,11 +1,11 @@
 # 🏢 Canon
 
-**6 active opportunities** | **6 total tracked** | *Last updated: 2026-12-18*
+**6 active opportunities** | **6 total tracked** | *Last updated: 2026-12-19*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Plainview, NY, Irvine, CA, Brooklyn, NY, Queens, NY, Rochester, NY, Coppell, TX
+- **Locations:** Rochester, NY, Plainview, NY, Irvine, CA, Coppell, TX, Albany, GA
 
 ## Current Opportunities
 

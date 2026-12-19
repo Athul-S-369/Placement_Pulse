@@ -1,6 +1,6 @@
 # 🏢 Techfest IIT Bombay
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-18*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-19*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Robosoccer](https://unstop.com/competitions/robosoccer-techfest-iit-bombay-2026-27-techfest-iit-bombay-1819653) | Techfest IIT Bombay | India | 🏢 Onsite | — | 2026-12-18 | Unstop |
 
 ## 📖 Interview Preparation
 

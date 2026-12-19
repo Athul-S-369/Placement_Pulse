@@ -1,6 +1,6 @@
 # 🏢 Codevirus Security
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-18*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-19*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Infinity'26](https://unstop.com/competitions/infinity26-codevirus-security-1813374) | Codevirus Security | India | 🏢 Onsite | — | 2026-12-18 | Unstop |
 
 ## 📖 Interview Preparation
 

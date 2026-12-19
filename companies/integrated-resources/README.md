@@ -1,11 +1,11 @@
 # 🏢 Integrated Resources
 
-**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-18*
+**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-19*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Westborough, MA, Ambler, PA, North Haven, CT, Milwaukee, WI, Santa Clara, CA
+- **Locations:** Birmingham, AL, Milwaukee, WI, Boston, MA, Westborough, MA, Cherry Hills Village, CO
 
 ## Current Opportunities
 
