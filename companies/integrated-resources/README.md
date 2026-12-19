@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Westborough, MA, Ambler, PA, Cherry Hills Village, CO, Birmingham, AL, Exton, PA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Hickory, NC, Cherry Hills Village, CO, North Haven, CT, Ambler, PA, Elmira, NY
 
 ## Current Opportunities
 

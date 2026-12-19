@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**159 active** | **774 expired** | **933 total**
+**161 active** | **774 expired** | **935 total**
 
 *Last updated: 2026-12-19*
 
@@ -12,6 +12,8 @@
 | [Shuttler](https://unstop.com/events/shuttler-revelation27-symbiosis-institute-of-business-management-sibm-bangalore-1844840) | Symbiosis Institute of Business Management (SIBM), Bangalore | India | 🏢 Onsite | — | 2027-01-17 | Unstop |
 | [HACKMoR 2027](https://unstop.com/hackathons/hackmor-2027-manav-rachna-university-faridabad-1851375) | Manav Rachna University (MRU), Faridabad | India | 🏢 Onsite | — | 2027-01-07 | Unstop |
 | [HWM Esports Tournament](https://unstop.com/events/hwm-esports-tournament-rajiv-academy-for-technology-and-management-1814147) | Rajiv academy for technology and management | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
+| [HackTheThrone Hackathon](https://unstop.com/hackathons/hackthethrone-hackathon-hackwithpune-1874819) | HackWithPune | India | 🏢 Onsite | — | 2027-01-22 | Unstop |
+| [Coderrr Hackathon 001 — ₹30,000 Cash Prize Pool](https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821) | Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra | India | 🏢 Onsite | — | 2027-01-09 | Unstop |
 | [Inner Circle Hack '26](https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073) | Jaypee Institute of Information Technology (JIIT), Noida | India | 🏢 Onsite | — | 2027-01-01 | Unstop |
 | [Boardroom Crisis 2026](https://unstop.com/competitions/boardroom-crisis-2026-pune-institute-of-business-management-1872466) | Pune Institute of Business Management | India | 🏢 Onsite | — | 2027-01-27 | Unstop |
 | [GREEN INNOVATION CHALLENGE](https://unstop.com/competitions/green-innovation-challenge-bharati-vidyapeeth-deemed-to-be-university-college-of-architecture-pune-1872329) | Bharati Vidyapeeth (Deemed to be University) College of Architecture, Pune | India | 🏢 Onsite | — | 2027-01-05 | Unstop |
@@ -106,8 +108,6 @@
 | [Ecoyaan Reel Revolution](https://unstop.com/events/ecoyaan-reel-revolution-ecoyaan-1832565) | Ecoyaan | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
 | [HackTheFuture Hackathon](https://unstop.com/hackathons/hackthefuture-hackathon-buildx-1839918) | BuildX | India | 🏢 Onsite | — | 2027-01-04 | Unstop |
 | [Reflections Competitions: December-2026](https://unstop.com/competitions/reflections-competitions-december-2026-peoples-reflection-1839999) | People's Reflection | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
-| [HackNexus’27](https://unstop.com/hackathons/hacknexus27-kpr-institution-of-engineering-and-technology-1825823) | KPR Institution of Engineering and Technology | India | 🏢 Onsite | — | 2027-01-27 | Unstop |
-| [AI-Powered Digital Marketing Challenge 2026](https://unstop.com/competitions/ai-powered-digital-marketing-challenge-2026-zizzet-1840617) | Zizzet | India | 🏢 Onsite | — | 2027-01-06 | Unstop |
 
 ## Recently Expired
 

@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Barrie, ON, Canada, Arlington, VA, Remote in USA, Richardson, TX, Goleta, CA, Fort Wayne, IN
+- **Categories:** Fresher Job, Internship
+- **Locations:** McKinney, TX, Huntsville, AL, Arlington, VA, Remote in USA, Richardson, TX, Goleta, CA
 
 ## Current Opportunities
 

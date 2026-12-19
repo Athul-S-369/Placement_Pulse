@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Alexandria, VA, Manassas, VA, Bloomington, MN, St. Louis, MO, Bluemont, VA
+- **Categories:** Fresher Job, Internship
+- **Locations:** NYC, Rochester, MI, Westminster, CO, California City, CA, Baltimore, MD
 
 ## Current Opportunities
 
