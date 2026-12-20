@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Hackathon, Internship, Fresher Job
-- **Locations:** Indianapolis, IN, Atlanta, GA, London, UK, India, Indianapolis, IN, Chicago, IL, Palo Alto, CA, Seattle, WA, Indianapolis, IN, SF, Dallas, TX, Bellevue, WA
+- **Categories:** Hackathon, Fresher Job, Internship
+- **Locations:** Indianapolis, IN, Chicago, IL, Indianapolis, IN, Dallas, TX, Indianapolis, IN, India, Indianapolis, IN, Atlanta, GA
 
 ## Current Opportunities
 

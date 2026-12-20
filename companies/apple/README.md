@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Cambridge, MA, SF, Waltham, MA, Lafayette, KS, California
+- **Categories:** Fresher Job, Internship
+- **Locations:** Seattle, WA, San Diego, CA, Austin, TX, Cambridge, MA, Gloucester, UK
 
 ## Current Opportunities
 

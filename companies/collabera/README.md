@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Oakland, CA, Madison, WI, Princeton, NJ, Eagan, MN, Calgary, AB, Canada
+- **Locations:** Eagan, MN, Madison, WI, Princeton, NJ, Waukegan, IL, Salt Lake City, UT
 
 ## Current Opportunities
 

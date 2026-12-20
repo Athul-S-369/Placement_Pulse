@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Texas, Bastrop, TX, Sunnyvale, CA, Redmond, WA, Palo Alto, CA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Bothell, WA, Brownsville, TX, Texas, Bastrop, TX, Remote in USA
 
 ## Current Opportunities
 

@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Washington, DC, Chicago, IL, Dublin, OH, California City, CA, El Segundo, CA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Jefferson City, MO, California City, CA, Bloomington, MN, Dublin, OH, NYC
 
 ## Current Opportunities
 
