@@ -1,6 +1,6 @@
 # 🏢 Manathanshala Pvt. Ltd.
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-19*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-20*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Is Vibe Coding Enough to Build AI Products?](https://unstop.com/workshops-webinars/is-vibe-coding-enough-to-build-ai-products-manathanshala-pvt-ltd-1855776) | Manathanshala Pvt. Ltd. | India | 🏢 Onsite | — | 2026-12-19 | Unstop |
 
 ## 📖 Interview Preparation
 

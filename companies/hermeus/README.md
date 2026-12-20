@@ -1,11 +1,11 @@
 # 🏢 Hermeus
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-19*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-20*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** LA, Atlanta, GA
+- **Locations:** Atlanta, GA, LA
 
 ## Current Opportunities
 

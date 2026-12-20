@@ -1,6 +1,6 @@
 # 🏢 Jaipuria Institute of Management (JIM), Lucknow
 
-**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-19*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-20*
 
 ## Overview
 

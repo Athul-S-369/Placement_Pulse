@@ -1,11 +1,11 @@
 # 🏢 Veeva Systems
 
-**5 active opportunities** | **5 total tracked** | *Last updated: 2026-12-19*
+**5 active opportunities** | **5 total tracked** | *Last updated: 2026-12-20*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Toronto, ON, Canada, London, UK, Raleigh, NC, Pleasanton, CA, Kansas City, MO
+- **Categories:** Internship, Fresher Job
+- **Locations:** Raleigh, NC, Toronto, ON, Canada, Kansas City, MO, Pleasanton, CA, London, UK
 
 ## Current Opportunities
 

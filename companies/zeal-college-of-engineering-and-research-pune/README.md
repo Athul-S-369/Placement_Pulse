@@ -1,6 +1,6 @@
 # 🏢 Zeal College of Engineering and Research, Pune.
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-19*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-20*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [IDC-THINK-WAVE 2026](https://unstop.com/hackathons/idc-think-wave-2026-zeal-college-of-engineering-and-research-pune-1852026) | Zeal College of Engineering and Research, Pune. | India | 🏢 Onsite | — | 2026-12-19 | Unstop |
 
 ## 📖 Interview Preparation
 

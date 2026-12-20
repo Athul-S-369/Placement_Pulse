@@ -1,11 +1,11 @@
 # 🏢 Physical Intelligence
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-19*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-20*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** SF, Remote / Various
+- **Locations:** Remote / Various, SF
 
 ## Current Opportunities
 

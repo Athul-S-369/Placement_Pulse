@@ -1,6 +1,6 @@
 # 🏢 Indian Institute of Management (IIM), Jammu
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-19*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-20*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Frame 2 Frame](https://unstop.com/events/frame-2-frame-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1832364) | Indian Institute of Management (IIM), Jammu | India | 🏢 Onsite | — | 2026-12-19 | Unstop |
 
 ## 📖 Interview Preparation
 

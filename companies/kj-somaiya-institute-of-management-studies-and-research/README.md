@@ -1,6 +1,6 @@
 # 🏢 KJ Somaiya Institute of Management Studies and Research
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-19*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-20*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [NeXuS 3.0](https://unstop.com/competitions/nexus-30-kj-somaiya-institute-of-management-studies-and-research-1831382) | KJ Somaiya Institute of Management Studies and Research | India | 🏢 Onsite | — | 2026-12-19 | Unstop |
 
 ## 📖 Interview Preparation
 
