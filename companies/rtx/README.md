@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** McKinney, TX, Arlington, VA, Huntsville, AL, Indianapolis, IN, Remote in USA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Fort Wayne, IN, Indianapolis, IN, Remote in USA, Longueuil, QC, Canada, Barrie, ON, Canada
 
 ## Current Opportunities
 

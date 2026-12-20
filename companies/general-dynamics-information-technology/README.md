@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Seattle, WA, Shreveport, LA, Remote in USA, Florida, Hanover, MD
+- **Locations:** Remote in USA, Shreveport, LA, Seattle, WA, Florida, Hanover, MD
 
 ## Current Opportunities
 

@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Bothell, WA, Brownsville, TX, Texas, Bastrop, TX, Remote in USA
+- **Categories:** Internship, Fresher Job
+- **Locations:** West Athens, CA, Remote in USA, Remote in USA, Remote in UK, Remote in Australia, Remote in Canada, Bastrop, TX, Brownsville, TX
 
 ## Current Opportunities
 

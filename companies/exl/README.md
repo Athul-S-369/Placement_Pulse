@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Remote in USA, United States
+- **Categories:** Internship, Fresher Job
+- **Locations:** United States, Remote in USA
 
 ## Current Opportunities
 

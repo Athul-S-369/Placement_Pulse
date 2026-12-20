@@ -139,13 +139,13 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Forward Deployed Engineer](https://apply.workable.com/neurohire-dot-a-i/j/59974A3466/apply) | neurohire.ai | Remote in USA | Fresher Job | Remote | — |
 | [C++ Developer](https://job-boards.eu.greenhouse.io/thinkcellsoftware/jobs/4844280101) | think-cell | Remote in UK | Fresher Job | Remote | — |
 | [PromptVerse 3.0](https://unstop.com/competitions/promptverse-30-fore-school-of-management-new-delhi-1850844) | FORE School of Management (F | India | Hackathon | Onsite | 2027-01-07 |
-| [National Mathematics Day – Math Mania 2026](https://unstop.com/quiz/national-mathematics-day-math-mania-2026-iste-student-chapter-1876155) | ISTE Student chapter | India | Hackathon | Onsite | 2027-01-03 |
-| [Bot Battleground | Enyugma '27-IIIT Bhagalpur](https://unstop.com/competitions/bot-battleground-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhaga-1874930) | Indian Institute of Informat | India | Hackathon | Onsite | 2027-02-19 |
-| [Ideastorm-Prelims(Chandigarh)](https://unstop.com/competitions/ideastorm-prelimschandigarh-indian-institute-of-technology-roorkee-1876339) | Indian Institute of Technolo | India | Hackathon | Onsite | 2027-01-03 |
-| [Bharat AI Launchpad 2027 - National-level AI hackathon](https://unstop.com/hackathons/bharat-ai-launchpad-2027-national-level-ai-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1875729) | K. J. Somaiya College of Eng | India | Hackathon | Onsite | 2027-01-23 |
+| [Business Quiz Competition](https://unstop.com/quiz/business-quiz-competition-ibs-hyderabad-1876776) | ICFAI Business School (IBS), | India | Hackathon | Onsite | 2026-12-23 |
+| [RoboHaul | Enyugma '27-IIIT Bhagalpur](https://unstop.com/competitions/robohaul-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874929) | Indian Institute of Informat | India | Hackathon | Onsite | 2027-02-20 |
+| [Ideastorm-Prelims(Chandigarh)](https://unstop.com/competitions/ideastorm-prelimschandigarh-indian-institute-of-technology-roorkee-1876339) | Indian Institute of Technolo | India | Hackathon | Onsite | 2027-01-06 |
 | [PRAHAAR (STREET PLAY)](https://unstop.com/events/prahaar-street-play-lal-bahadur-shastri-institute-of-management-1876010) | Lal Bahadur Shastri Institut | India | Hackathon | Onsite | 2027-01-31 |
 | [Skillumni Medical Coding Assesment](https://unstop.com/quiz/skillumni-medical-coding-assesment-skillumni-1876112) | Skillumni | India | Hackathon | Onsite | 2027-01-04 |
 | [TechXplore – Technical Workshop Series](https://unstop.com/workshops-webinars/techxplore-technical-workshop-series-smt-kashibai-navale-college-of-engineering-sknce-pune-1866547) | Smt Kashibai Navale College  | India | Hackathon | Onsite | 2026-12-25 |
+| [Nexus BizVerse](https://unstop.com/quiz/nexus-bizverse-vit-vellore-1876652) | Vellore Institute of Technol | India | Hackathon | Onsite | 2026-12-22 |
 | [TechNova 2027](https://unstop.com/hackathons/technova-2027-xavier-institute-of-engineering-1857150) | Xavier Institute of Engineer | India | Hackathon | Onsite | 2027-01-14 |
 | [Software Engineer Intern](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217) | Acuity Insurance | Remote in USA, Sheboygan, | Internship | Remote | — |
 | [Careers at Adobe](https://careers.adobe.com/us/en/) | Adobe | India | Internship | Onsite | — |
@@ -357,6 +357,6 @@ The 50 most recently added active opportunities across all categories.
 
 <sub>Open-source &nbsp;·&nbsp; No paid APIs &nbsp;·&nbsp; 100% free &nbsp;·&nbsp; Built for Indian students</sub>
 
-<sub>Last generated: 2026-12-20 14:46 UTC</sub>
+<sub>Last generated: 2026-12-20 20:17 UTC</sub>
 
 </div>
