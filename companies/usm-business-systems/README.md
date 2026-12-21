@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** San Antonio, TX, Bloomington, MN, Columbus, OH, Alexandria, VA, Rochester, MI
+- **Categories:** Fresher Job, Internship
+- **Locations:** St. Louis, MO, Manassas, VA, Dublin, OH, Rochester, MI, Augusta, ME
 
 ## Current Opportunities
 

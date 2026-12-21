@@ -1,6 +1,6 @@
 # 💼 Fresher Job
 
-**1540 active** | **0 expired** | **1540 total**
+**1541 active** | **0 expired** | **1541 total**
 
 *Last updated: 2026-12-21*
 
@@ -8,6 +8,7 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Associate Data Engineer](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237) | Elliott Davis | Nashville, TN, Remote in USA, Raleigh, NC, Greenville, SC, Charlotte, NC, Charleston, SC, Chattanooga, TN, Columbia, SC | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [AI Software Engineer Associate](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/AI-Software-Engineer-Associate_RQ234312-1) | General Dynamics Information Technology | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [AI Tutor – Maltese](https://boards.greenhouse.io/spacex/jobs/8946178002) | SpaceX | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Member of Technical Staff - Post-Training Infrastructure](https://jobs.ashbyhq.com/inferact/cd7571a3-4c85-4321-aaa0-e9c3134e8b3c/application?embed=true) | Inferact | SF, Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
@@ -107,4 +108,3 @@
 | [Data Annotator - AI Training](https://apply.workable.com/nogigiddy/j/EEFA76F1E9/apply) | NoGigiddy | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Data Annotation Specialist - Object Detection](https://apply.workable.com/volga-partners/j/6371769632/apply) | Volga Partners | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Software Developer](https://apply.workable.com/neurohire-dot-a-i/j/01ECE8E2C4/apply) | neurohire.ai | Remote in Canada | 🌐 Remote | — | — | SimplifyJobs New Grad |
-| [Business Data Analyst](https://apply.workable.com/neurohire-dot-a-i/j/516C3CF516/apply) | neurohire.ai | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |

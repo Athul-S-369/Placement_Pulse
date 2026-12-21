@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job, Student Ambassador
-- **Locations:** Cambridge, MA, NYC, Cambridge, MA, Mountain View, CA, Annapolis Junction, MD, Reston, VA, Vancouver, BC, Canada, India (Campus)
+- **Categories:** Fresher Job, Student Ambassador, Internship
+- **Locations:** Cambridge, MA, Kitsap County, WA, Redmond, WA, Mountain View, CA, India (Campus), Vancouver, BC, Canada, Redmond, WA, Mountain View, CA
 
 ## Current Opportunities
 

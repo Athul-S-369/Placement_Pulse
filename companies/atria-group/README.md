@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Thousand Oaks, CA, Alpharetta, GA, Jacksonville, FL, Chicago, IL, Novato, CA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Alpharetta, GA, Sunnyvale, CA, Plainview, NY, Broomfield, CO, Dallas, TX
 
 ## Current Opportunities
 

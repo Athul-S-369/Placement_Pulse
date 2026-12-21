@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Milwaukee, WI, Exton, PA, Hickory, NC, Birmingham, AL, Santa Clara, CA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Cherry Hills Village, CO, North Haven, CT, Elmira, NY, Ambler, PA, Birmingham, AL
 
 ## Current Opportunities
 
