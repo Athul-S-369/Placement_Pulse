@@ -1,6 +1,6 @@
 # 🏢 Amazon Web Services (AWS)
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-20*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-21*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Student AI Bootcamp – Sponsored by AWS](https://unstop.com/competitions/crp-student-ai-bootcamp-sponsored-by-aws-amazon-web-services-aws-1772721) | Amazon Web Services (AWS) | India | 🏢 Onsite | — | 2026-12-20 | Unstop |
 
 ## 📖 Interview Preparation
 

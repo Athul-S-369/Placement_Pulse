@@ -1,6 +1,6 @@
 # 🏢 Scalecrafts
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-20*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-21*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [ScaleCrafts System Design Contest](https://unstop.com/competitions/scalecrafts-system-design-contest-scalecrafts-1862612) | Scalecrafts | India | 🏢 Onsite | — | 2026-12-20 | Unstop |
 
 ## 📖 Interview Preparation
 

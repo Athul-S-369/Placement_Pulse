@@ -1,11 +1,11 @@
 # 🏢 BAE Systems
 
-**7 active opportunities** | **7 total tracked** | *Last updated: 2026-12-20*
+**7 active opportunities** | **7 total tracked** | *Last updated: 2026-12-21*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Fort Wayne, IN, Girvan, UK, Fort Worth, TX, Cedar Rapids, IA, Greenlawn, NY
+- **Locations:** Totowa, NJ, Fort Wayne, IN, Greenlawn, NY, Cedar Rapids, IA, Girvan, UK
 
 ## Current Opportunities
 

@@ -1,6 +1,6 @@
 # 🏢 Cosmino
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-20*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-21*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Cosmothon Junior](https://unstop.com/hackathons/cosmothon-junior-cosmino-1867646) | Cosmino | India | 🏢 Onsite | — | 2026-12-20 | Unstop |
 
 ## 📖 Interview Preparation
 

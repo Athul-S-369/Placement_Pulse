@@ -1,6 +1,6 @@
 # 🏢 superkreatives
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-20*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-21*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [SuperKreatives Buildathon](https://unstop.com/hackathons/superkreatives-buildathon-superkreatives-1867890) | superkreatives | India | 🏢 Onsite | — | 2026-12-20 | Unstop |
 
 ## 📖 Interview Preparation
 

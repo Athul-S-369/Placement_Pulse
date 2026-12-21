@@ -1,11 +1,11 @@
 # 🏢 Apple
 
-**17 active opportunities** | **17 total tracked** | *Last updated: 2026-12-20*
+**17 active opportunities** | **17 total tracked** | *Last updated: 2026-12-21*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Cupertino, CA, San Jose, CA, United States, Waltham, MA, Lafayette, KS
+- **Locations:** Cambridge, MA, Lafayette, KS, Santa Clara, CA, Waltham, MA, London, UK, Cambridge, UK, Welwyn Garden City, UK
 
 ## Current Opportunities
 

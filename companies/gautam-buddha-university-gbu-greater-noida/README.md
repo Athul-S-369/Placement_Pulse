@@ -1,6 +1,6 @@
 # 🏢 Gautam Buddha University (GBU), Greater Noida
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-20*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-21*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Elite Coders Winter of Code 2026 | Campus Ambassador Program](https://unstop.com/quiz/elite-coders-winter-of-code-2026-campus-ambassador-program-gautam-buddha-university-gbu-greater-noida-1853956) | Gautam Buddha University (GBU), Greater Noida | India | 🏢 Onsite | — | 2026-12-20 | Unstop |
 
 ## 📖 Interview Preparation
 

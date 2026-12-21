@@ -1,6 +1,6 @@
 # 🏢 University of Texas at Austin
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-20*
+**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-21*
 
 ## Overview
 
