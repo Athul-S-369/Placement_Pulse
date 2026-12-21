@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Seattle, WA, LA, Denver, CO, LA, Kent, WA, Kent, WA, Washington, Huntsville, AL
+- **Locations:** LA, Kent, WA, Seattle, WA, LA, Denver, CO, Washington, Huntsville, AL, Kent, WA
 
 ## Current Opportunities
 

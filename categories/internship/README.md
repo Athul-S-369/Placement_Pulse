@@ -1,6 +1,6 @@
 # 🎓 Internship
 
-**977 active** | **0 expired** | **977 total**
+**979 active** | **0 expired** | **979 total**
 
 *Last updated: 2026-12-21*
 
@@ -8,6 +8,8 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Product Operations Intern - Government Products](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) | Henry Ford Health | Remote in USA, Troy, MI | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
+| [Product Analytics Intern](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171) | Insulet | Texas, Florida, Remote in UK, Remote in Mexico, Lisbon, Portugal, Guadalajara, Jalisco, Mexico, Massachusetts, Remote in Spain | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Controls Support Engineer Intern](https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1) | Vanderlande Industries | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Geospatial Analytics & Mapping Intern](https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false) | Prosper Global | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [PhD Intern - Quantum Computing](https://careers.pnnl.gov/jobs/16190?icims=1&lang=en-us) | Pacific Northwest National Laboratory | Seattle, WA, Remote in USA, Richland, WA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
@@ -106,5 +108,3 @@
 | [Machine Learning Science Intern](https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Machine-Learning-Science-Intern---PhD---2026---Austin--San-Jose_R-98585) | Expedia Group | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |
 | [Software Engineer Co-op](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CO-AURORA-S77--16470-E-Hughes-Dr--BLDG-S77/Part-Time-Software-Engineer-Co-op-Remote-_01883451) | RTX | Remote in USA, Richardson, TX | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [AI & Data Automation Developer Co-op](https://apply.workable.com/coretek-services/j/21D19CC253/apply) | Coretek Services | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
-| [Performance and Marketing Communications Analyst Intern](https://careers.kentro.us/jobs/4562?icims=1) | Kentro | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
-| [Seasonal Associate Intern - Full Stack Developer](https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/Seasonal-Associate--Full-Stack-Developer--Remote-_R2603571) | ICF International | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |

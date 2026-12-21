@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Austin, TX, Irvine, CA, Santa Clara, CA, Hayward, CA, Lancaster, PA
+- **Locations:** Austin, TX, Santa Clara, CA, Lancaster, PA, Hayward, CA, Irvine, CA
 
 ## Current Opportunities
 

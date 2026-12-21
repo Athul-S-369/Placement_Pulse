@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** St. Louis, MO, Manassas, VA, Dublin, OH, Rochester, MI, Augusta, ME
+- **Locations:** Bloomington, MN, Augusta, ME, Chantilly, VA, Chicago, IL, St. Louis, MO
 
 ## Current Opportunities
 

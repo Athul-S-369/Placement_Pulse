@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Richmond, VA, Little Rock, AR, Redmond, WA, Waukesha, WI
+- **Locations:** Little Rock, AR, Redmond, WA, Waukesha, WI, Richmond, VA
 
 ## Current Opportunities
 

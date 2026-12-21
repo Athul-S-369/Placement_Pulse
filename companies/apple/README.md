@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** SF, California, San Diego, CA, Austin, TX, San Jose, CA
+- **Locations:** Morrisville, NC, Lafayette, KS, Beaverton, OR, Austin, TX, Santa Clara, CA
 
 ## Current Opportunities
 

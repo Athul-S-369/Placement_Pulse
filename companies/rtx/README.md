@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Arlington, VA, Longueuil, QC, Canada, Andover, MA, Indianapolis, IN, Fort Wayne, IN
+- **Locations:** Goleta, CA, Arlington, VA, McKinney, TX, Barrie, ON, Canada, Andover, MA
 
 ## Current Opportunities
 

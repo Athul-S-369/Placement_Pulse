@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**153 active** | **788 expired** | **941 total**
+**156 active** | **788 expired** | **944 total**
 
 *Last updated: 2026-12-21*
 
@@ -12,6 +12,9 @@
 | [The Best Manager](https://unstop.com/conferences/the-best-manager-e-summit-2027-indian-institute-of-information-technology-design-and-manufacturing-iiitdm-ka-1874254) | Indian Institute of Information Technology, Design and Manufacturing (IIITDM), Kancheepuram | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
 | [BYOB 1.0 | National Business AI Case Competition | CTAI, IIM Ranchi x Jigyaasa AI](https://unstop.com/competitions/byob-10-national-business-ai-case-competition-ctai-iim-ranchi-x-jigyaasa-ai-centre-for-teaching-with-artifi-1877450) | Centre for Teaching with Artificial Intelligence - IIM Ranchi | India | 🏢 Onsite | — | 2027-02-13 | Unstop |
 | [Campus Ambassador](https://unstop.com/competitions/campus-ambassador-our-startup-freelancer-1827598) | Our Startup Freelancer | India | 🏢 Onsite | — | 2027-01-03 | Unstop |
+| [OpenGrid 1.0](https://unstop.com/hackathons/opengrid-10-hackhire-1879273) | HackHire | India | 🏢 Onsite | — | 2027-01-21 | Unstop |
+| [RESURGE | Public Enterprise Turnaround Challenge](https://unstop.com/competitions/resurge-public-enterprise-turnaround-challenge-enactus-cvs-1879342) | Enactus CVS | India | 🏢 Onsite | — | 2027-02-21 | Unstop |
+| [HIERROVERSE – January 2027 Edition | Free Cybersecurity & Technology Magazine](https://unstop.com/workshops-webinars/hierroverse-january-2027-edition-free-cybersecurity-technology-magazine-hierroshield-1878980) | Hierroshield | India | 🏢 Onsite | — | 2027-01-04 | Unstop |
 | [Hack&Chill 4.0](https://unstop.com/hackathons/hackchill-40-gdgc-adgips-1874966) | GDGC ADGIPS | India | 🏢 Onsite | — | 2027-01-25 | Unstop |
 | [TechNova 2027](https://unstop.com/hackathons/technova-2027-xavier-institute-of-engineering-1857150) | Xavier Institute of Engineering | India | 🏢 Onsite | — | 2027-01-14 | Unstop |
 | [Coding Contest](https://unstop.com/quiz/coding-contest-centurion-university-of-technology-and-management-cutm-odisha-1873894) | Centurion University of Technology and Management (CUTM), Odisha | India | 🏢 Onsite | — | 2026-12-25 | Unstop |
@@ -105,9 +108,6 @@
 | [Ecoyaan Reel Revolution](https://unstop.com/events/ecoyaan-reel-revolution-ecoyaan-1832565) | Ecoyaan | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
 | [HackTheFuture Hackathon](https://unstop.com/hackathons/hackthefuture-hackathon-buildx-1839918) | BuildX | India | 🏢 Onsite | — | 2027-01-04 | Unstop |
 | [Reflections Competitions: December-2026](https://unstop.com/competitions/reflections-competitions-december-2026-peoples-reflection-1839999) | People's Reflection | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
-| [HackNexus’27](https://unstop.com/hackathons/hacknexus27-kpr-institution-of-engineering-and-technology-1825823) | KPR Institution of Engineering and Technology | India | 🏢 Onsite | — | 2027-01-27 | Unstop |
-| [AI-Powered Digital Marketing Challenge 2026](https://unstop.com/competitions/ai-powered-digital-marketing-challenge-2026-zizzet-1840617) | Zizzet | India | 🏢 Onsite | — | 2027-01-06 | Unstop |
-| [Winter of Code](https://unstop.com/competitions/winter-of-code-winter-of-code-1840321) | winter of code | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 
 ## Recently Expired
 

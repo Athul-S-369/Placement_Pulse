@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Alpharetta, GA, Sunnyvale, CA, Plainview, NY, Broomfield, CO, Dallas, TX
+- **Locations:** Plainview, NY, Chicago, IL, San Jose, CA, Sunnyvale, CA, Jacksonville, FL
 
 ## Current Opportunities
 
