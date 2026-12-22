@@ -1,11 +1,11 @@
 # 🏢 Apple
 
-**17 active opportunities** | **17 total tracked** | *Last updated: 2026-12-21*
+**17 active opportunities** | **17 total tracked** | *Last updated: 2026-12-22*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Morrisville, NC, Lafayette, KS, Beaverton, OR, Austin, TX, Santa Clara, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Seattle, WA, Austin, TX, Beaverton, OR, Lafayette, KS, London, UK
 
 ## Current Opportunities
 

@@ -1,11 +1,11 @@
 # 🏢 Collabera
 
-**9 active opportunities** | **9 total tracked** | *Last updated: 2026-12-21*
+**9 active opportunities** | **9 total tracked** | *Last updated: 2026-12-22*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Eagan, MN, Calgary, AB, Canada, Princeton, NJ, Alameda, CA, Salt Lake City, UT
+- **Locations:** Waukegan, IL, Madison, WI, Alameda, CA, Radcliff, KY, Salt Lake City, UT
 
 ## Current Opportunities
 

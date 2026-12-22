@@ -1,6 +1,6 @@
 # 🏢 Centre for Teaching with Artificial Intelligence - IIM Ranchi
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-21*
+**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-22*
 
 ## Overview
 

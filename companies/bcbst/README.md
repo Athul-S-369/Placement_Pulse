@@ -1,11 +1,11 @@
 # 🏢 BCBST
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-21*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-22*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Remote in USA, Chattanooga, TN
+- **Categories:** Internship, Fresher Job
+- **Locations:** Chattanooga, TN, Remote in USA
 
 ## Current Opportunities
 

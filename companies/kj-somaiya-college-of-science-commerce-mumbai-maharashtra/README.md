@@ -1,6 +1,6 @@
 # 🏢 KJ Somaiya College Of Science & Commerce, Mumbai, Maharashtra
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-21*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-22*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Realms 2.0 – National XR Hackathon](https://unstop.com/hackathons/realms-20-national-xr-hackathon-kj-somaiya-college-of-science-commerce-mumbai-maharashtra-1844916) | KJ Somaiya College Of Science & Commerce, Mumbai, Maharashtra | India | 🏢 Onsite | — | 2026-12-21 | Unstop |
 
 ## 📖 Interview Preparation
 

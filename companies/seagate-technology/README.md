@@ -1,16 +1,17 @@
 # 🏢 Seagate Technology
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-21*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-22*
 
 ## Overview
 
-- **Categories:** Fresher Job
-- **Locations:** Bloomington, MN
+- **Categories:** Internship, Fresher Job
+- **Locations:** Bloomington, MN, Fremont, CA, Shakopee, MN, Remote in USA, Longmont, CO, Edina, MN, Bloomington, MN
 
 ## Current Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Software Engineer Intern - Edge Engineering, Client Software](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors) | Seagate Technology | Bloomington, MN, Fremont, CA, Shakopee, MN, Remote in USA, Longmont, CO, Edina, MN | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Engineer – Early Career - Wafer Photolithography CAD](https://seagatecareers.com/job/Bloomington-Engineer-Wafer-Photolithography-CAD-(Early-Career)-MN/1395217100/?ats=successfactors) | Seagate Technology | Bloomington, MN | 🏢 Onsite | — | — | SimplifyJobs New Grad |
 
 ## 📖 Interview Preparation

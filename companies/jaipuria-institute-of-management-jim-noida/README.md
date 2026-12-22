@@ -1,6 +1,6 @@
 # 🏢 Jaipuria Institute of Management (JIM), Noida
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-21*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-22*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [MIND-MATRIX](https://unstop.com/events/mind-matrix-gravity-2k26-jaipuria-institute-of-management-noida-1847868) | Jaipuria Institute of Management (JIM), Noida | India | 🏢 Onsite | — | 2026-12-21 | Unstop |
 
 ## 📖 Interview Preparation
 

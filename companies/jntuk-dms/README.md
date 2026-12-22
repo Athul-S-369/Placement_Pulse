@@ -1,6 +1,6 @@
 # 🏢 JNTUK - DMS
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-21*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-22*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [ECLORE 2K26](https://unstop.com/events/eclore-2k26-jntuk-dms-1872122) | JNTUK - DMS | India | 🏢 Onsite | — | 2026-12-21 | Unstop |
 
 ## 📖 Interview Preparation
 

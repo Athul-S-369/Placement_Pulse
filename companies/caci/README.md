@@ -1,11 +1,11 @@
 # 🏢 CACI
 
-**7 active opportunities** | **7 total tracked** | *Last updated: 2026-12-21*
+**7 active opportunities** | **7 total tracked** | *Last updated: 2026-12-22*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Bethesda, MD, Remote in USA, Sterling, VA, Denver, CO, Fayetteville, NC, Hanover, MD, Riverside, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Bethesda, MD, Riverside, CA, Remote in USA, Sterling, VA, Denver, CO, Hanover, MD, Remote in USA
 
 ## Current Opportunities
 

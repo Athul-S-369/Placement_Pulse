@@ -1,11 +1,11 @@
 # 🏢 Vanderlande Industries
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-21*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-22*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Remote in USA, Marietta, GA, Remote in USA
+- **Locations:** Remote in USA, Remote in USA, Marietta, GA
 
 ## Current Opportunities
 
