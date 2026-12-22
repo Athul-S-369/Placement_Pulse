@@ -1,16 +1,17 @@
 # 🏢 SpaceX
 
-**11 active opportunities** | **11 total tracked** | *Last updated: 2026-12-22*
+**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-22*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Redmond, WA, West Athens, CA, Palo Alto, CA, Bothell, WA, Bastrop, TX
+- **Categories:** Fresher Job, Internship
+- **Locations:** Bastrop, TX, Bastrop, TX, Irvine, CA, Cape Canaveral, FL, Brownsville, TX, Redmond, WA, McGregor, TX, West Athens, CA, Sunnyvale, CA, Remote in USA, Texas, Palo Alto, CA
 
 ## Current Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [AI Tutor - Irish](https://job-boards.greenhouse.io/spacexglobal/jobs/8991293002) | SpaceX | Remote in UK | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [AI Tutor – Maltese](https://boards.greenhouse.io/spacex/jobs/8946178002) | SpaceX | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [AI Tutor - Oromo](https://boards.greenhouse.io/spacex/jobs/8946176002) | SpaceX | Remote in USA, Remote in UK, Remote in Australia, Remote in Canada | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Software Engineering Intern/Co-op](https://boards.greenhouse.io/spacex/jobs/8403219002) | SpaceX | Bastrop, TX, Irvine, CA, Cape Canaveral, FL, Brownsville, TX, Redmond, WA, McGregor, TX, West Athens, CA, Sunnyvale, CA | 🏢 Onsite | — | — | SimplifyJobs / PittCSC |

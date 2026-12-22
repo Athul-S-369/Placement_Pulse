@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**155 active** | **791 expired** | **946 total**
+**159 active** | **791 expired** | **950 total**
 
 *Last updated: 2026-12-22*
 
@@ -10,6 +10,10 @@
 |------|---------|----------|------|----------------|----------|--------|
 | [Hackcelerate '27 - National Level 24-Hour Innovation Hackathon](https://unstop.com/hackathons/hackcelerate-27-national-level-24-hour-innovation-hackathon-srm-university-ramapuram-chennai-1876816) | SRM University, Ramapuram, Chennai | India | 🏢 Onsite | — | 2027-01-30 | Unstop |
 | [nVisionX'27 Case Study](https://unstop.com/competitions/nvisionx27-case-study-elan-nvision-2027-elan-nvision-1870224) | Elan & nVision | India | 🏢 Onsite | — | 2027-01-10 | Unstop |
+| [Code Relay](https://unstop.com/hackathons/code-relay-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1882172) | Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai | India | 🏢 Onsite | — | 2027-01-05 | Unstop |
+| [AIML QUIZ COMPETITION](https://unstop.com/quiz/aiml-quiz-competition-biforgence-private-limited-1882101) | Biforgence Private Limited | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
+| [MastersUp All-India GATE DA Mock Test 2027](https://unstop.com/competitions/mastersup-all-india-gate-da-mock-test-2027-masters-up-1882106) | Masters Up | India | 🏢 Onsite | — | 2027-01-22 | Unstop |
+| [Global Equity Valuation Competition (Season 4)](https://unstop.com/competitions/global-equity-valuation-competition-season-4-astotz-investment-research-1881830) | A.Stotz Investment Research | India | 🏢 Onsite | — | 2027-01-21 | Unstop |
 | [Evolvers Hyderabad Season 2](https://unstop.com/hackathons/evolvers-hyderabad-season-2-evolvers-hyderabad-1858148) | Evolvers Hyderabad | India | 🏢 Onsite | — | 2027-01-26 | Unstop |
 | [The Best Manager](https://unstop.com/conferences/the-best-manager-e-summit-2027-indian-institute-of-information-technology-design-and-manufacturing-iiitdm-ka-1874254) | Indian Institute of Information Technology, Design and Manufacturing (IIITDM), Kancheepuram | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
 | [BYOB 1.0 | National Business AI Case Competition | CTAI, IIM Ranchi x Jigyaasa AI](https://unstop.com/competitions/byob-10-national-business-ai-case-competition-ctai-iim-ranchi-x-jigyaasa-ai-centre-for-teaching-with-artifi-1877450) | Centre for Teaching with Artificial Intelligence - IIM Ranchi | India | 🏢 Onsite | — | 2027-02-13 | Unstop |
@@ -104,10 +108,6 @@
 | [TechFiesta'27](https://unstop.com/hackathons/techfiesta27-pune-institute-of-computer-technology-pict-pune-1842625) | Pune Institute Of Computer Technology (PICT) Pune | India | 🏢 Onsite | — | 2027-02-21 | Unstop |
 | [EchoVerse 2026](https://unstop.com/hackathons/echoverse-2026-echo-engineers-1841591) | ECHO ENGINEERS | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
 | [IdeationX 3.0](https://unstop.com/competitions/crp-ideationx-30-sbi-life-1826000) | SBI Life | India | 🏢 Onsite | — | 2027-02-18 | Unstop |
-| [Ecoyaan Reel Revolution](https://unstop.com/events/ecoyaan-reel-revolution-ecoyaan-1832565) | Ecoyaan | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
-| [HackTheFuture Hackathon](https://unstop.com/hackathons/hackthefuture-hackathon-buildx-1839918) | BuildX | India | 🏢 Onsite | — | 2027-01-04 | Unstop |
-| [Reflections Competitions: December-2026](https://unstop.com/competitions/reflections-competitions-december-2026-peoples-reflection-1839999) | People's Reflection | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
-| [HackNexus’27](https://unstop.com/hackathons/hacknexus27-kpr-institution-of-engineering-and-technology-1825823) | KPR Institution of Engineering and Technology | India | 🏢 Onsite | — | 2027-01-27 | Unstop |
 
 ## Recently Expired
 

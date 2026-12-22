@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-22T06:59:15.896822Z",
+  "generated_at": "2026-12-22T16:05:38.877931Z",
   "date": "2026-12-22",
-  "total": 3473,
-  "active": 2681,
-  "new_today": 194,
-  "companies": 2680,
+  "total": 3478,
+  "active": 2686,
+  "new_today": 192,
+  "companies": 2684,
   "categories": {
-    "fresher-job": 1541,
+    "fresher-job": 1542,
     "internship": 980,
-    "hackathon": 946,
+    "hackathon": 950,
     "open-source-program": 2,
     "fellowship": 2,
     "student-ambassador": 2
@@ -43,6 +43,10 @@
       "count": 12
     },
     {
+      "name": "SpaceX",
+      "count": 12
+    },
+    {
       "name": "Integrated Resources",
       "count": 12
     },
@@ -52,10 +56,6 @@
     },
     {
       "name": "JP Morgan Chase",
-      "count": 11
-    },
-    {
-      "name": "SpaceX",
       "count": 11
     },
     {
@@ -96,7 +96,7 @@
     }
   ],
   "domain_tags": {
-    "ai-ml": 449,
+    "ai-ml": 450,
     "data-science": 238,
     "software-engineering": 505,
     "backend": 26,
@@ -109,7 +109,7 @@
     "cloud": 35
   },
   "work_modes": {
-    "remote": 731,
-    "onsite": 2742
+    "remote": 732,
+    "onsite": 2746
   }
 }

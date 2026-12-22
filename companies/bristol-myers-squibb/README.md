@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Princeton, NJ, Remote in USA, Princeton, NJ, Boston, MA, Remote in USA, Madison, NJ, Princeton, NJ
+- **Categories:** Fresher Job, Internship
+- **Locations:** Boston, MA, Remote in USA, Madison, NJ, Princeton, NJ, Princeton, NJ, Remote in USA, Princeton, NJ
 
 ## Current Opportunities
 

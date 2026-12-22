@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Ambler, PA, Westborough, MA, Boston, MA, Milwaukee, WI, Cherry Hills Village, CO
+- **Categories:** Fresher Job, Internship
+- **Locations:** Milwaukee, WI, Birmingham, AL, Hickory, NC, Westborough, MA, Ambler, PA
 
 ## Current Opportunities
 

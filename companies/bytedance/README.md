@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** San Diego, CA, Seattle, WA, San Jose, CA, Remote / Various
+- **Locations:** San Jose, CA, Seattle, WA, Remote / Various, San Diego, CA
 
 ## Current Opportunities
 

@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Allentown, PA, Naperville, IL, California, Jackson Township, NJ, San Jose, CA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Naperville, IL, San Jose, CA, California, Long Island City, Queens, NY, NYC, Sunnyvale, CA
 
 ## Current Opportunities
 

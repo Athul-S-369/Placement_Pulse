@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Washington, DC, Dublin, OH, Baltimore, MD, California City, CA, Augusta, ME
+- **Categories:** Fresher Job, Internship
+- **Locations:** Manassas, VA, Augusta, ME, El Segundo, CA, Washington, DC, San Antonio, TX
 
 ## Current Opportunities
 

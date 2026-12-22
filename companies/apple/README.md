@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Seattle, WA, Austin, TX, Beaverton, OR, Lafayette, KS, London, UK
+- **Categories:** Fresher Job, Internship
+- **Locations:** San Jose, CA, San Diego, CA, SF, Cupertino, CA, Lafayette, KS
 
 ## Current Opportunities
 
