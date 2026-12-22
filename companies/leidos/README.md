@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Reston, VA, Remote in USA, Annapolis Junction, MD, Chesapeake, VA, Indianapolis, IN
+- **Categories:** Internship, Fresher Job
+- **Locations:** Indianapolis, IN, Columbia, MD, Remote in USA, Shiloh, IL, Odenton, MD, Huntsville, AL, Annapolis Junction, MD
 
 ## Current Opportunities
 

@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Arlington, VA, Remote in USA, Richardson, TX, Remote in USA, Andover, MA, Indianapolis, IN
+- **Locations:** Barrie, ON, Canada, Indianapolis, IN, Andover, MA, Fort Wayne, IN, Remote in USA, Richardson, TX
 
 ## Current Opportunities
 

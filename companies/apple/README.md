@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** San Jose, CA, San Diego, CA, SF, Cupertino, CA, Lafayette, KS
+- **Locations:** Gloucester, UK, Santa Clara, CA, Morrisville, NC, San Jose, CA, Beaverton, OR
 
 ## Current Opportunities
 

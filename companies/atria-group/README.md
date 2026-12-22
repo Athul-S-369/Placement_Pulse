@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Thousand Oaks, CA, San Jose, CA, St. Louis, MO, Chicago, IL, Broomfield, CO
+- **Locations:** NYC, San Jose, CA, Hartford, CT, Dallas, TX, Chicago, IL
 
 ## Current Opportunities
 

@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**159 active** | **791 expired** | **950 total**
+**162 active** | **791 expired** | **953 total**
 
 *Last updated: 2026-12-22*
 
@@ -14,6 +14,9 @@
 | [AIML QUIZ COMPETITION](https://unstop.com/quiz/aiml-quiz-competition-biforgence-private-limited-1882101) | Biforgence Private Limited | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
 | [MastersUp All-India GATE DA Mock Test 2027](https://unstop.com/competitions/mastersup-all-india-gate-da-mock-test-2027-masters-up-1882106) | Masters Up | India | 🏢 Onsite | — | 2027-01-22 | Unstop |
 | [Global Equity Valuation Competition (Season 4)](https://unstop.com/competitions/global-equity-valuation-competition-season-4-astotz-investment-research-1881830) | A.Stotz Investment Research | India | 🏢 Onsite | — | 2027-01-21 | Unstop |
+| [Trivia Clash 2026 – The Ultimate Speed Quiz](https://unstop.com/quiz/trivia-clash-2026-the-ultimate-speed-quiz-mindspark-trivia-community-1881755) | Mindspark Trivia Community | India | 🏢 Onsite | — | 2027-01-05 | Unstop |
+| [VERTEX INNOVATE 2027](https://unstop.com/hackathons/vertex-innovate-2027-jm-vertex-technologies-pvt-ltd-1882204) | JM VERTEX TECHNOLOGIES PVT LTD | India | 🏢 Onsite | — | 2027-01-07 | Unstop |
+| [CRUCIBLE'27: 24-Hour Bizathon](https://unstop.com/competitions/crucible27-24-hour-bizathon-e-cell-gla-university-greater-noida-1874082) | E-Cell, GLA University, Greater Noida | India | 🏢 Onsite | — | 2027-01-15 | Unstop |
 | [Evolvers Hyderabad Season 2](https://unstop.com/hackathons/evolvers-hyderabad-season-2-evolvers-hyderabad-1858148) | Evolvers Hyderabad | India | 🏢 Onsite | — | 2027-01-26 | Unstop |
 | [The Best Manager](https://unstop.com/conferences/the-best-manager-e-summit-2027-indian-institute-of-information-technology-design-and-manufacturing-iiitdm-ka-1874254) | Indian Institute of Information Technology, Design and Manufacturing (IIITDM), Kancheepuram | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
 | [BYOB 1.0 | National Business AI Case Competition | CTAI, IIM Ranchi x Jigyaasa AI](https://unstop.com/competitions/byob-10-national-business-ai-case-competition-ctai-iim-ranchi-x-jigyaasa-ai-centre-for-teaching-with-artifi-1877450) | Centre for Teaching with Artificial Intelligence - IIM Ranchi | India | 🏢 Onsite | — | 2027-02-13 | Unstop |
@@ -105,9 +108,6 @@
 | [Young Cognitive Researchers Challenge](https://unstop.com/competitions/young-cognitive-researchers-challenge-indian-cognitive-festival-2026-youth-cognitive-mission-1844133) | Youth Cognitive Mission | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [Beyond Limits 2027](https://unstop.com/hackathons/beyond-limits-2027-beunwrapd-1844080) | Beunwrapd | India | 🏢 Onsite | — | 2027-02-01 | Unstop |
 | [Surrogate Entrepreneur National Quiz 2026](https://unstop.com/quiz/surrogate-entrepreneur-national-quiz-2026-national-entrepreneurship-series-2026-think-compete-lead-surrogate-entrep-1842560) | Surrogate Entrepreneur | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
-| [TechFiesta'27](https://unstop.com/hackathons/techfiesta27-pune-institute-of-computer-technology-pict-pune-1842625) | Pune Institute Of Computer Technology (PICT) Pune | India | 🏢 Onsite | — | 2027-02-21 | Unstop |
-| [EchoVerse 2026](https://unstop.com/hackathons/echoverse-2026-echo-engineers-1841591) | ECHO ENGINEERS | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
-| [IdeationX 3.0](https://unstop.com/competitions/crp-ideationx-30-sbi-life-1826000) | SBI Life | India | 🏢 Onsite | — | 2027-02-18 | Unstop |
 
 ## Recently Expired
 

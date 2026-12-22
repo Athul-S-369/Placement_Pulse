@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Milwaukee, WI, Birmingham, AL, Hickory, NC, Westborough, MA, Ambler, PA
+- **Locations:** Santa Clara, CA, Westborough, MA, Birmingham, AL, Ambler, PA, Boston, MA
 
 ## Current Opportunities
 

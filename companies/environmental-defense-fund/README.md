@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Boston, MA, Washington, DC, SF, Austin, TX, Remote in USA, Raleigh, NC, NYC, Boulder, CO, New Orleans, LA, Remote in USA, Remote in USA, St. Petersburg, FL
+- **Categories:** Internship, Fresher Job
+- **Locations:** Remote in USA, St. Petersburg, FL, New Orleans, LA, Remote in USA, Boston, MA, Washington, DC, SF, Austin, TX, Remote in USA, Raleigh, NC, NYC, Boulder, CO
 
 ## Current Opportunities
 

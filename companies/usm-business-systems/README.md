@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Manassas, VA, Augusta, ME, El Segundo, CA, Washington, DC, San Antonio, TX
+- **Locations:** Rochester, MI, San Antonio, TX, Columbus, OH, Southfield, MI, Bloomington, MN
 
 ## Current Opportunities
 
