@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Cincinnati, OH, Waco, TX, Ottawa, ON, Canada, Philadelphia, PA, Rochester, NY
+- **Locations:** Melbourne, FL, El Dorado, AR, Philadelphia, PA, Waco, TX, Cincinnati, OH
 
 ## Current Opportunities
 

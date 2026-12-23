@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** California City, CA, Manassas, VA, Traverse City, MI, Southfield, MI, Jefferson City, MO
+- **Locations:** San Antonio, TX, Traverse City, MI, Bloomington, MN, Southfield, MI, Augusta, ME
 
 ## Current Opportunities
 

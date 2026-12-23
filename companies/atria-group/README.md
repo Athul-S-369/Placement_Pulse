@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Sunnyvale, CA, Broomfield, CO, Dallas, TX, Hartford, CT, Chicago, IL
+- **Locations:** Thousand Oaks, CA, Alpharetta, GA, Broomfield, CO, San Jose, CA, Dallas, TX
 
 ## Current Opportunities
 

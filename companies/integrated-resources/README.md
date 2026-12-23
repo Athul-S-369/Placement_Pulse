@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Santa Clara, CA, Boston, MA, Milwaukee, WI, Ambler, PA, Cherry Hills Village, CO
+- **Locations:** North Haven, CT, Cambridge, MA, Elmira, NY, Cherry Hills Village, CO, Westborough, MA
 
 ## Current Opportunities
 

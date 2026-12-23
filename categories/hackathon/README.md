@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**162 active** | **792 expired** | **954 total**
+**163 active** | **792 expired** | **955 total**
 
 *Last updated: 2026-12-23*
 
@@ -9,6 +9,7 @@
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
 | [Sheet Surfer Cup #1: a 45-minute Excel challenge](https://unstop.com/competitions/sheet-surfer-cup-1-a-45-minute-excel-challenge-sheet-surfer-1882785) | Sheet Surfer | India | 🏢 Onsite | — | 2027-01-30 | Unstop |
+| [FINNOVATE 2027](https://unstop.com/workshops-webinars/finnovate-2027-finnovate-2027-iit-madras-1884669) | IIT Madras | India | 🏢 Onsite | — | 2027-01-04 | Unstop |
 | [Hackcelerate '27 - National Level 24-Hour Innovation Hackathon](https://unstop.com/hackathons/hackcelerate-27-national-level-24-hour-innovation-hackathon-srm-university-ramapuram-chennai-1876816) | SRM University, Ramapuram, Chennai | India | 🏢 Onsite | — | 2027-01-30 | Unstop |
 | [nVisionX'27 Case Study](https://unstop.com/competitions/nvisionx27-case-study-elan-nvision-2027-elan-nvision-1870224) | Elan & nVision | India | 🏢 Onsite | — | 2027-01-10 | Unstop |
 | [Code Relay](https://unstop.com/hackathons/code-relay-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1882172) | Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai | India | 🏢 Onsite | — | 2027-01-05 | Unstop |
@@ -107,7 +108,6 @@
 | [PRASTAAV 2027](https://unstop.com/competitions/prastaav-2027-siib-pune-1846621) | Symbiosis Institute of International Business (SIIB), Pune | India | 🏢 Onsite | — | 2027-01-29 | Unstop |
 | [Young Cognitive Researchers Challenge](https://unstop.com/competitions/young-cognitive-researchers-challenge-indian-cognitive-festival-2026-youth-cognitive-mission-1844133) | Youth Cognitive Mission | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [Beyond Limits 2027](https://unstop.com/hackathons/beyond-limits-2027-beunwrapd-1844080) | Beunwrapd | India | 🏢 Onsite | — | 2027-02-01 | Unstop |
-| [Surrogate Entrepreneur National Quiz 2026](https://unstop.com/quiz/surrogate-entrepreneur-national-quiz-2026-national-entrepreneurship-series-2026-think-compete-lead-surrogate-entrep-1842560) | Surrogate Entrepreneur | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
 
 ## Recently Expired
 

@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Cupertino, CA, Gloucester, UK, Santa Clara, CA, Waltham, MA, California
+- **Locations:** London, UK, Seattle, WA, Waltham, MA, Beaverton, OR, Cupertino, CA
 
 ## Current Opportunities
 
