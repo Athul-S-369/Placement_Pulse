@@ -1,6 +1,6 @@
 # 🏢 Neta ji shuabsh university of technology
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-22*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-23*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [HackTheData](https://unstop.com/hackathons/hackthedata-neta-ji-shuabsh-university-of-technology-1864183) | Neta ji shuabsh university of technology | India | 🏢 Onsite | — | 2026-12-22 | Unstop |
 
 ## 📖 Interview Preparation
 

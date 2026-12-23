@@ -1,13 +1,14 @@
 # 🏆 Hackathon
 
-**162 active** | **791 expired** | **953 total**
+**162 active** | **792 expired** | **954 total**
 
-*Last updated: 2026-12-22*
+*Last updated: 2026-12-23*
 
 ## Active Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Sheet Surfer Cup #1: a 45-minute Excel challenge](https://unstop.com/competitions/sheet-surfer-cup-1-a-45-minute-excel-challenge-sheet-surfer-1882785) | Sheet Surfer | India | 🏢 Onsite | — | 2027-01-30 | Unstop |
 | [Hackcelerate '27 - National Level 24-Hour Innovation Hackathon](https://unstop.com/hackathons/hackcelerate-27-national-level-24-hour-innovation-hackathon-srm-university-ramapuram-chennai-1876816) | SRM University, Ramapuram, Chennai | India | 🏢 Onsite | — | 2027-01-30 | Unstop |
 | [nVisionX'27 Case Study](https://unstop.com/competitions/nvisionx27-case-study-elan-nvision-2027-elan-nvision-1870224) | Elan & nVision | India | 🏢 Onsite | — | 2027-01-10 | Unstop |
 | [Code Relay](https://unstop.com/hackathons/code-relay-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1882172) | Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai | India | 🏢 Onsite | — | 2027-01-05 | Unstop |
@@ -56,7 +57,6 @@
 | [AWS SBG SVSU Meetup 2027](https://unstop.com/conferences/aws-sbg-svsu-meetup-2027-aws-sbg-svsu-1868364) | AWS SBG SVSU | India | 🏢 Onsite | — | 2027-01-29 | Unstop |
 | [HackNovax'27](https://unstop.com/hackathons/hacknovax27-hacknovax27-saveetha-school-of-engineering-1864049) | SAVEETHA SCHOOL OF ENGINEERING | India | 🏢 Onsite | — | 2027-01-24 | Unstop |
 | [Quackathon - 24-Hour Coding Agent Hackathon by Produck](https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011) | Produck | India | 🏢 Onsite | — | 2027-01-06 | Unstop |
-| [HackTheData](https://unstop.com/hackathons/hackthedata-neta-ji-shuabsh-university-of-technology-1864183) | Neta ji shuabsh university of technology | India | 🏢 Onsite | — | 2026-12-22 | Unstop |
 | [𝐔𝐋𝐓𝐈𝐌𝐀𝐓𝐄 𝐗:-𝐈𝐃𝐄𝐀𝐓𝐇𝐎𝐍 [𝐃𝐄𝐋𝐇𝐈 𝐄𝐃𝐈𝐓𝐈𝐎𝐍]](https://unstop.com/hackathons/-swastik-community-1863433) | Swastik Community | India | 🏢 Onsite | — | 2027-05-15 | Unstop |
 | [Maharashtra Student Innovation Hackathon 2027](https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838) | Acharya Shrimannarayan Polytechnic, Pipri meghe ,Wardha | India | 🏢 Onsite | — | 2027-01-20 | Unstop |
 | [AI Agent Innovation Challenge 2026](https://unstop.com/hackathons/ai-agent-innovation-challenge-2026-hp-tech-board-1860307) | Hp Tech Board | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
@@ -113,6 +113,7 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [HackTheData](https://unstop.com/hackathons/hackthedata-neta-ji-shuabsh-university-of-technology-1864183) | Neta ji shuabsh university of technology | India | 🏢 Onsite | — | 2026-12-22 | Unstop |
 | [Realms 2.0 – National XR Hackathon](https://unstop.com/hackathons/realms-20-national-xr-hackathon-kj-somaiya-college-of-science-commerce-mumbai-maharashtra-1844916) | KJ Somaiya College Of Science & Commerce, Mumbai, Maharashtra | India | 🏢 Onsite | — | 2026-12-21 | Unstop |
 | [MIND-MATRIX](https://unstop.com/events/mind-matrix-gravity-2k26-jaipuria-institute-of-management-noida-1847868) | Jaipuria Institute of Management (JIM), Noida | India | 🏢 Onsite | — | 2026-12-21 | Unstop |
 | [ECLORE 2K26](https://unstop.com/events/eclore-2k26-jntuk-dms-1872122) | JNTUK - DMS | India | 🏢 Onsite | — | 2026-12-21 | Unstop |
@@ -132,4 +133,3 @@
 | [Gita Gauntlet - A Bhagavad Gita Quiz](https://unstop.com/quiz/gita-gauntlet-a-bahgavad-gita-quiz-vrindavan-chandrodaya-mandir-vrindavan-1860417) | Vrindavan Chandrodaya Mandir, Vrindavan | India | 🏢 Onsite | — | 2026-12-19 | Unstop |
 | [CodeNeuraX: AlgoRush](https://unstop.com/hackathons/codeneurax-algorush-codeneurax-1737089) | CodeNeuraX | India | 🏢 Onsite | — | 2026-12-18 | Unstop |
 | [Infinity'26](https://unstop.com/competitions/infinity26-codevirus-security-1813374) | Codevirus Security | India | 🏢 Onsite | — | 2026-12-18 | Unstop |
-| [Robosoccer](https://unstop.com/competitions/robosoccer-techfest-iit-bombay-2026-27-techfest-iit-bombay-1819653) | Techfest IIT Bombay | India | 🏢 Onsite | — | 2026-12-18 | Unstop |

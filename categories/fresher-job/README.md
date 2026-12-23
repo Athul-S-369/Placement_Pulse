@@ -1,13 +1,14 @@
 # 💼 Fresher Job
 
-**1543 active** | **0 expired** | **1543 total**
+**1544 active** | **0 expired** | **1544 total**
 
-*Last updated: 2026-12-22*
+*Last updated: 2026-12-23*
 
 ## Active Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Data Analyst 1 Healthcare Analytics](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-FL/Data-Analyst-I-Healthcare-Analytics_1676622-1) | Centene | Florida, Remote in USA, North Carolina, Missouri | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [AI Tutor - Irish](https://job-boards.greenhouse.io/spacexglobal/jobs/8991293002) | SpaceX | Remote in UK | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Data Annotator / Reviewer - Aerial Drone Imagery](https://jobs.lever.co/mindy/34875584-7581-4c2a-9232-899f798dd452/apply) | Mindy Support | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Associate Data Engineer](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237) | Elliott Davis | Nashville, TN, Remote in USA, Raleigh, NC, Greenville, SC, Charlotte, NC, Charleston, SC, Chattanooga, TN, Columbia, SC | 🌐 Remote | — | — | SimplifyJobs New Grad |
@@ -107,4 +108,3 @@
 | [Carbon Analysis Engineer](https://apply.workable.com/neutreeno-1/j/FD929624D0/apply) | Neutreeno | Cambridge, UK, Remote in UK | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Research Engineer - AI](https://job-boards.greenhouse.io/orbisoperations/jobs/4436220009) | Orbis Operations | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Forensic Regulatory Data Analyst](https://apply.workable.com/utilisave-llc-1/j/9ED27658CC/apply) | UtiliSave | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
-| [Data Annotator - AI Training](https://apply.workable.com/nogigiddy/j/EEFA76F1E9/apply) | NoGigiddy | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |

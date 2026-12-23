@@ -1,11 +1,11 @@
 # 🏢 Innodata
 
-**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-22*
+**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-23*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** South Carolina, New Mexico, Ohio, Utah, Mississippi
+- **Locations:** Wisconsin, West Virginia, New Mexico, Ohio, Wyoming
 
 ## Current Opportunities
 

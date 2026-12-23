@@ -1,11 +1,11 @@
 # 🏢 USM Business Systems
 
-**21 active opportunities** | **21 total tracked** | *Last updated: 2026-12-22*
+**21 active opportunities** | **21 total tracked** | *Last updated: 2026-12-23*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Rochester, MI, San Antonio, TX, Columbus, OH, Southfield, MI, Bloomington, MN
+- **Categories:** Internship, Fresher Job
+- **Locations:** California City, CA, Manassas, VA, Traverse City, MI, Southfield, MI, Jefferson City, MO
 
 ## Current Opportunities
 

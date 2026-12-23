@@ -1,11 +1,11 @@
 # 🏢 Leidos
 
-**9 active opportunities** | **9 total tracked** | *Last updated: 2026-12-22*
+**9 active opportunities** | **9 total tracked** | *Last updated: 2026-12-23*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Indianapolis, IN, Columbia, MD, Remote in USA, Shiloh, IL, Odenton, MD, Huntsville, AL, Annapolis Junction, MD
+- **Locations:** Columbia, MD, Aurora, CO, Annapolis Junction, MD, Alexandria, VA, San Diego, CA, Indianapolis, IN, Chesapeake, VA, Remote in USA
 
 ## Current Opportunities
 

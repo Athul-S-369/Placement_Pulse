@@ -1,11 +1,11 @@
 # 🏢 Pennsylvania State University
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-22*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-23*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Remote / Various, State College, PA
+- **Locations:** State College, PA, Remote / Various
 
 ## Current Opportunities
 

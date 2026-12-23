@@ -1,11 +1,11 @@
 # 🏢 Seagate Technology
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-22*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-23*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Bloomington, MN, Fremont, CA, Shakopee, MN, Remote in USA, Longmont, CO, Edina, MN, Bloomington, MN
+- **Locations:** Bloomington, MN, Bloomington, MN, Fremont, CA, Shakopee, MN, Remote in USA, Longmont, CO, Edina, MN
 
 ## Current Opportunities
 
