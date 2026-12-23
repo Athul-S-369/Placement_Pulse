@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** San Antonio, TX, Traverse City, MI, Bloomington, MN, Southfield, MI, Augusta, ME
+- **Categories:** Fresher Job, Internship
+- **Locations:** Bloomington, MN, Baltimore, MD, El Segundo, CA, California City, CA, Traverse City, MI
 
 ## Current Opportunities
 

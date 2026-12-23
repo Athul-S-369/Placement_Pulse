@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Thousand Oaks, CA, Alpharetta, GA, Broomfield, CO, San Jose, CA, Dallas, TX
+- **Categories:** Fresher Job, Internship
+- **Locations:** San Jose, CA, Plainview, NY, Broomfield, CO, Jacksonville, FL, St. Louis, MO
 
 ## Current Opportunities
 

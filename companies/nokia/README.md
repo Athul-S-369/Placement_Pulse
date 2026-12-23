@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Vancouver, BC, Canada, San Jose, CA, Naperville, IL, Jackson Township, NJ, Canada
+- **Categories:** Fresher Job, Internship
+- **Locations:** Naperville, IL, San Jose, CA, Canada, Allentown, PA, Naperville, IL, Dallas, TX
 
 ## Current Opportunities
 

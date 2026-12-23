@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** St. Louis, MO, Hazelwood, MO, Bristol, UK, Fleet, UK, Camberley, UK, Huntsville, AL, Hazelwood, MO, Seal Beach, CA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Mesa, AZ, Hazelwood, MO, Seal Beach, CA, Huntsville, AL, St. Louis, MO, Hazelwood, MO
 
 ## Current Opportunities
 

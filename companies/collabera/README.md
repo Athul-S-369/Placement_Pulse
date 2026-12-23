@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Salt Lake City, UT, Eagan, MN, Radcliff, KY, Oakland, CA, Princeton, NJ
+- **Locations:** Calgary, AB, Canada, Eagan, MN, Madison, WI, Waukegan, IL, Radcliff, KY
 
 ## Current Opportunities
 

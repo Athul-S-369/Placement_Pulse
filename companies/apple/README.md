@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** London, UK, Seattle, WA, Waltham, MA, Beaverton, OR, Cupertino, CA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Morrisville, NC, San Jose, CA, Waltham, MA, London, UK, Cambridge, UK, Welwyn Garden City, UK, London, UK
 
 ## Current Opportunities
 

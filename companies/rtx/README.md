@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Remote in USA, Andover, MA, Barrie, ON, Canada, Huntsville, AL, Cedar Rapids, IA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Goleta, CA, Remote in USA, Richardson, TX, McKinney, TX, Longueuil, QC, Canada, Huntsville, AL
 
 ## Current Opportunities
 

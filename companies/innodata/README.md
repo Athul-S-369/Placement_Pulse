@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** West Virginia, Wisconsin, Wyoming, Remote in USA, Mississippi
+- **Locations:** South Carolina, West Virginia, Wyoming, New Mexico, Mississippi
 
 ## Current Opportunities
 
