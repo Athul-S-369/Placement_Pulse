@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Bakersfield, CA, Cambridge, UK, Manchester, UK, Whiteley, UK, Cardiff, UK, Atlanta, GA
+- **Locations:** Philadelphia, PA, Bakersfield, CA, Manchester, UK, Kansas City, MO, Whiteley, UK, Cardiff, UK
 
 ## Current Opportunities
 

@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Stoke-on-Trent, UK, Santa Rosa, CA, Remote in USA, Santa Rosa, CA, Fleet, UK, Milan, Metropolitan City of Milan, Italy
+- **Locations:** Santa Rosa, CA, Fleet, UK, Milan, Metropolitan City of Milan, Italy, Stoke-on-Trent, UK, Santa Rosa, CA, Remote in USA
 
 ## Current Opportunities
 

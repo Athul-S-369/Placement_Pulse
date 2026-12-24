@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Westborough, MA, Cherry Hills Village, CO, Hickory, NC, North Haven, CT, Elmira, NY
+- **Locations:** Birmingham, AL, Exton, PA, Westborough, MA, Boston, MA, Cambridge, MA
 
 ## Current Opportunities
 

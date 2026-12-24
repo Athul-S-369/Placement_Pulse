@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Bloomington, MN, Augusta, ME, Rochester, MI, Bluemont, VA, Baltimore, MD
+- **Locations:** Jefferson City, MO, Southfield, MI, San Antonio, TX, California City, CA, Baltimore, MD
 
 ## Current Opportunities
 

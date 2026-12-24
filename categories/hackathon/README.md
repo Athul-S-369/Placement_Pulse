@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**167 active** | **795 expired** | **962 total**
+**169 active** | **795 expired** | **964 total**
 
 *Last updated: 2026-12-24*
 
@@ -11,6 +11,8 @@
 | [Beyond Tomorrow Summit Chapter 2](https://unstop.com/hackathons/beyond-tomorrow-summit-chapter-2-datanovathon-1874525) | DataNovathon | India | 🏢 Onsite | — | 2027-01-08 | Unstop |
 | [Frontend Debugging Quiz: Find the Cause of 3 UI Bugs](https://unstop.com/quiz/frontend-debugging-quiz-find-the-cause-of-3-ui-bugs-frontendatlas-1886480) | FrontendAtlas | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
 | [My 2027: Make It Happen Night | Google Gemini Workshop](https://unstop.com/workshops-webinars/my-2027-make-it-happen-night-google-gemini-workshop-c-k-pithawala-college-of-engineering-and-technolo-1885923) | C. K. Pithawala College of Engineering and Technology, Surat | India | 🏢 Onsite | — | 2026-12-25 | Unstop |
+| [Nritya](https://unstop.com/events/nritya-iim-sambalpur-1888215) | Indian Institute of Management (IIM), Sambalpur | India | 🏢 Onsite | — | 2027-01-23 | Unstop |
+| [Thesis: The National Finance Quiz - Capital, Code, and Conviction](https://unstop.com/competitions/thesis-the-national-finance-quiz-capital-code-and-conviction-school-of-business-iit-guwahati-1888370) | School of Business, IIT Guwahati | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
 | [Sheet Surfer Cup #1: a 45-minute Excel challenge](https://unstop.com/competitions/sheet-surfer-cup-1-a-45-minute-excel-challenge-sheet-surfer-1882785) | Sheet Surfer | India | 🏢 Onsite | — | 2027-01-30 | Unstop |
 | [FINNOVATE 2027](https://unstop.com/workshops-webinars/finnovate-2027-finnovate-2027-iit-madras-1884669) | IIT Madras | India | 🏢 Onsite | — | 2027-01-04 | Unstop |
 | [ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends](https://unstop.com/hackathons/zeckathon-mega-hackathon-2027-win-to-get-hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-1877958) | Zetheta Algorithms Pvt. Ltd | India | 🏢 Onsite | — | 2027-02-17 | Unstop |
@@ -106,8 +108,6 @@
 | [CloudQuest - Dr. Bapuji Salunkhe Institute Of Engineering and Technology (Quiz)](https://unstop.com/quiz/cloudquest-dr-bapuji-salunkhe-institute-of-engineering-and-technology-quiz-dr-bapuji-salunkhe-institute-of-engineer-1845324) | Dr. Bapuji Salunkhe Institute of Engineering & Technology, Kolhapur, Maharashtra | India | 🏢 Onsite | — | 2027-01-03 | Unstop |
 | [CloudQuest - PVGCET (Quiz)](https://unstop.com/quiz/cloudquest-pvgcet-quiz-pune-vidyarthi-grihas-college-of-engineering-and-technology-pvgcet-nashik-1844723) | Pune Vidyarthi Griha's College of Engineering and Technology (PVGCET), Nashik | India | 🏢 Onsite | — | 2027-01-05 | Unstop |
 | [CloudQuest - Priyadarshini Bhagwati College of Engineering (Quiz)](https://unstop.com/quiz/cloudquest-priyadarshini-bhagwati-college-of-engineering-quiz-priyadarshini-bhagwati-college-of-engineering-pbce-na-1845333) | Priyadarshini Bhagwati College Of Engineering (PBCE), Nagpur | India | 🏢 Onsite | — | 2027-01-03 | Unstop |
-| [CloudQuest - Saraswati College of Engineering (Quiz)](https://unstop.com/quiz/cloudquest-saraswati-college-of-engineering-saraswati-college-of-engineering-kharghar-1845330) | Saraswati College of Engineering, Kharghar | India | 🏢 Onsite | — | 2027-01-03 | Unstop |
-| [.NET Conf 2026 – LiftUp Syndicate](https://unstop.com/workshops-webinars/net-conf-2026-liftup-syndicate-ignou-1846519) | IGNOU | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
 
 ## Recently Expired
 

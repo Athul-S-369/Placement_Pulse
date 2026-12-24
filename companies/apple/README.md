@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** SF, California, Austin, TX, Lafayette, KS, San Diego, CA
+- **Locations:** San Diego, CA, SF, Gloucester, UK, London, UK, Cambridge, MA
 
 ## Current Opportunities
 
