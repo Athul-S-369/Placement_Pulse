@@ -1,11 +1,11 @@
 # 🏢 mthree
 
-**4 active opportunities** | **4 total tracked** | *Last updated: 2026-12-23*
+**4 active opportunities** | **4 total tracked** | *Last updated: 2026-12-24*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** United States, Letchworth Garden City, UK, Montreal, QC, Canada, United Kingdom
+- **Locations:** Letchworth Garden City, UK, Montreal, QC, Canada, United States, United Kingdom
 
 ## Current Opportunities
 

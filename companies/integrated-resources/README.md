@@ -1,11 +1,11 @@
 # 🏢 Integrated Resources
 
-**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-23*
+**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-24*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Milwaukee, WI, Elmira, NY, Cherry Hills Village, CO, Hickory, NC, Ambler, PA
+- **Locations:** Westborough, MA, Cherry Hills Village, CO, Hickory, NC, North Haven, CT, Elmira, NY
 
 ## Current Opportunities
 

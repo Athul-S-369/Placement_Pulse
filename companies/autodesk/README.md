@@ -1,11 +1,11 @@
 # 🏢 Autodesk
 
-**4 active opportunities** | **4 total tracked** | *Last updated: 2026-12-23*
+**4 active opportunities** | **4 total tracked** | *Last updated: 2026-12-24*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Vancouver, BC, Canada, Remote in Canada, Remote in UK, Toronto, ON, Canada, Remote in Canada
+- **Locations:** Vancouver, BC, Canada, Remote in UK, Toronto, ON, Canada, Remote in Canada, Remote in Canada
 
 ## Current Opportunities
 

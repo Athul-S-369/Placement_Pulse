@@ -1,6 +1,6 @@
 # 🏢 Sri Venkateswara College of Engineering
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-23*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-24*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Cyberspark 2026 – Innovation & Project Presentation](https://unstop.com/competitions/cyberspark-2026-innovation-project-presentation-sri-venkateswara-college-of-engineering-1872300) | Sri Venkateswara College of Engineering | India | 🏢 Onsite | — | 2026-12-23 | Unstop |
 
 ## 📖 Interview Preparation
 

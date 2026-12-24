@@ -1,6 +1,6 @@
 # 🏢 Aditya university surampalam
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-23*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-24*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Cloud Essentials & Digital Transformation](https://unstop.com/quiz/cloud-essentials-digital-transformation-aditya-university-surampalam-1830335) | Aditya university surampalam | India | 🏢 Onsite | — | 2026-12-23 | Unstop |
 
 ## 📖 Interview Preparation
 

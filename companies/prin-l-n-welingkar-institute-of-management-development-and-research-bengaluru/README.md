@@ -1,6 +1,6 @@
 # 🏢 Prin. L.N. Welingkar Institute of Management Development and Research, Bengaluru
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-23*
+**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-24*
 
 ## Overview
 
