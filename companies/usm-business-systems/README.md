@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Jefferson City, MO, Southfield, MI, San Antonio, TX, California City, CA, Baltimore, MD
+- **Locations:** NYC, Southfield, MI, Rochester, MI, Bloomington, MN, St. Louis, MO
 
 ## Current Opportunities
 

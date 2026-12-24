@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Austin, TX, Santa Clara, CA, Boston, MA, Toronto, ON, Canada, Remote / Various, Santa Clara, CA
+- **Locations:** Remote in USA, Remote in Canada, Austin, TX, Toronto, ON, Canada, Austin, TX, Santa Clara, CA, Remote / Various
 
 ## Current Opportunities
 

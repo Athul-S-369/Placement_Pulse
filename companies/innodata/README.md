@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Wyoming, Idaho, Louisiana, Mississippi, Utah
+- **Locations:** Mississippi, South Carolina, Wyoming, Remote in USA, Wisconsin
 
 ## Current Opportunities
 

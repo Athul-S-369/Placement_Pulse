@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Fort Wayne, IN, Arlington, VA, Huntsville, AL, Longueuil, QC, Canada, Indianapolis, IN
+- **Locations:** Longueuil, QC, Canada, Goleta, CA, Arlington, VA, McKinney, TX, Remote in USA
 
 ## Current Opportunities
 

@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** San Diego, CA, SF, Gloucester, UK, London, UK, Cambridge, MA
+- **Locations:** SF, Morrisville, NC, Austin, TX, Gloucester, UK, Cupertino, CA
 
 ## Current Opportunities
 

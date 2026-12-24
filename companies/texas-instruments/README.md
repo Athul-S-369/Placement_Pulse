@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Dallas, TX, Richardson, TX, Toronto, ON, Canada, Dallas, TX, Tucson, AZ, Knoxville, TN
+- **Locations:** Dallas, TX, Tucson, AZ, Dallas, TX, Richardson, TX, Toronto, ON, Canada, Knoxville, TN
 
 ## Current Opportunities
 
