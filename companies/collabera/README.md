@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Alameda, CA, Waukegan, IL, Salt Lake City, UT, Oakland, CA, Radcliff, KY
+- **Locations:** Radcliff, KY, Madison, WI, Waukegan, IL, Calgary, AB, Canada, Oakland, CA
 
 ## Current Opportunities
 

@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Hackathon, Internship, Fresher Job
-- **Locations:** Seattle, WA, SF, Indianapolis, IN, Hyderabad, Telangana, India, Tennessee, Chennai, Tamil Nadu, India, Indiana, Bellevue, WA, NYC
+- **Categories:** Fresher Job, Internship, Hackathon
+- **Locations:** Seattle, WA, London, UK, Seattle, WA, SF, NYC, Tempe, AZ
 
 ## Current Opportunities
 

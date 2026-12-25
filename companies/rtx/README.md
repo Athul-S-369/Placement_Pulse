@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Arlington, VA, McKinney, TX, Andover, MA, Goleta, CA, Cedar Rapids, IA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Goleta, CA, Huntsville, AL, Fort Wayne, IN, Arlington, VA, McKinney, TX
 
 ## Current Opportunities
 

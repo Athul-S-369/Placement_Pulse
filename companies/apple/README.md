@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Gloucester, UK, Cupertino, CA, Austin, TX, Lafayette, KS, United States
+- **Categories:** Fresher Job, Internship
+- **Locations:** Santa Clara, CA, London, UK, San Diego, CA, Austin, TX, Morrisville, NC
 
 ## Current Opportunities
 

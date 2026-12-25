@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** St. Louis, MO, Alexandria, VA, NYC, Columbus, OH, Chicago, IL
+- **Categories:** Fresher Job, Internship
+- **Locations:** NYC, Alexandria, VA, Westminster, CO, Chicago, IL, Manassas, VA
 
 ## Current Opportunities
 

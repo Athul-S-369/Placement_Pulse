@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Davenport, IA, Grimes, IA, Davenport, IA, Sioux Falls, SD, Waterloo, IA, Urbana, IL
+- **Categories:** Fresher Job, Internship
+- **Locations:** Davenport, IA, Urbana, IL, Grimes, IA, Waterloo, IA, Ames, IA
 
 ## Current Opportunities
 

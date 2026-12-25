@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Jacksonville, FL, Dallas, TX, St. Louis, MO, San Jose, CA, Plainview, NY
+- **Categories:** Fresher Job, Internship
+- **Locations:** Jacksonville, FL, Alpharetta, GA, Plainview, NY, NYC, Dallas, TX
 
 ## Current Opportunities
 
