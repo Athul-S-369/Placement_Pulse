@@ -1,6 +1,6 @@
 # 🏢 Malla Reddy Engineering College for Women
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-24*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-25*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [MY 2027: MAKE IT HAPPEN NIGHT](https://unstop.com/competitions/my-2027-make-it-happen-night-malla-reddy-engineering-college-for-women-1854778) | Malla Reddy Engineering College for Women | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
 
 ## 📖 Interview Preparation
 

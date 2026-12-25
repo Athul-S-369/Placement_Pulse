@@ -1,6 +1,6 @@
 # 🏢 LNCT Group of Colleges, Bhopal, Madhya Pradesh
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-24*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-25*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Beyond the Frame - Reel Making Competition](https://unstop.com/events/beyond-the-frame-reel-making-competition-e-summit26-lnct-group-of-colleges-bhopal-madhya-pradesh-1823833) | LNCT Group of Colleges, Bhopal, Madhya Pradesh | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
 
 ## 📖 Interview Preparation
 

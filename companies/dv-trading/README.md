@@ -1,11 +1,11 @@
 # 🏢 DV Trading
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-24*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-25*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** NYC, Chicago, IL, London, UK
+- **Locations:** London, UK, NYC, Chicago, IL
 
 ## Current Opportunities
 

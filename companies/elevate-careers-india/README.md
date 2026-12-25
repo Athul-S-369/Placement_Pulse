@@ -1,6 +1,6 @@
 # 🏢 Elevate Careers India
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-24*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-25*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [The Great Indian Job Hunt 2027](https://unstop.com/quiz/the-great-indian-job-hunt-2027-elevate-careers-india-1852808) | Elevate Careers India | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
 
 ## 📖 Interview Preparation
 

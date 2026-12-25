@@ -1,10 +1,10 @@
 # 🏢 GitHub
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-24*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-25*
 
 ## Overview
 
-- **Categories:** Student Ambassador, Internship
+- **Categories:** Internship, Student Ambassador
 - **Locations:** Remote / Various, India (Campus)
 
 ## Current Opportunities

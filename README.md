@@ -7,10 +7,10 @@
 **India's open-source aggregator for software internships, fresher jobs,<br>hackathons, fellowships, and placement opportunities.**
 
 [![Opportunities](https://img.shields.io/badge/Opportunities-3498-0d1117?style=flat-square&labelColor=0d1117&color=c9a84c)](#active-opportunities)
-[![Active](https://img.shields.io/badge/Active-2702-0d1117?style=flat-square&labelColor=0d1117&color=10b981)](#active-opportunities)
+[![Active](https://img.shields.io/badge/Active-2697-0d1117?style=flat-square&labelColor=0d1117&color=10b981)](#active-opportunities)
 [![Companies](https://img.shields.io/badge/Companies-2702-0d1117?style=flat-square&labelColor=0d1117&color=3b82f6)](#companies)
 [![India Only](https://img.shields.io/badge/India-Only-0d1117?style=flat-square&labelColor=FF9933&color=138808)](#)
-[![Updated](https://img.shields.io/badge/Updated-Dec%2024%202026-0d1117?style=flat-square&labelColor=0d1117&color=64748b)](#)
+[![Updated](https://img.shields.io/badge/Updated-Dec%2025%202026-0d1117?style=flat-square&labelColor=0d1117&color=64748b)](#)
 
 [Latest Run](#latest-run) &nbsp;·&nbsp;
 [Active Opportunities](#active-opportunities) &nbsp;·&nbsp;
@@ -37,9 +37,9 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 
 ## Latest Run
 
-**December 24, 2026** &nbsp;—&nbsp; **92** Fresher Job &nbsp;·&nbsp; **86** Internship &nbsp;·&nbsp; **6** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
+**December 25, 2026** &nbsp;—&nbsp; **92** Fresher Job &nbsp;·&nbsp; **85** Internship &nbsp;·&nbsp; **5** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
 
-**190 opportunities** added or updated in the latest run (December 24, 2026).
+**188 opportunities** added or updated in the latest run (December 25, 2026).
 
 | Role | Company | Location | Category | Mode | Deadline |
 |------|---------|----------|----------|------|----------|
@@ -137,12 +137,11 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Data Analyst](https://apply.workable.com/neurohire-dot-a-i/j/EFA503D5EE/apply) | neurohire.ai | Remote in USA | Fresher Job | Remote | — |
 | [Data Engineer](https://apply.workable.com/neurohire-dot-a-i/j/C81E83EEFA/apply) | neurohire.ai | Remote in Canada | Fresher Job | Remote | — |
 | [C++ Developer](https://job-boards.eu.greenhouse.io/thinkcellsoftware/jobs/4844280101) | think-cell | Remote in UK | Fresher Job | Remote | — |
-| [CTF – Capture The Flag](https://unstop.com/hackathons/ctf-capture-the-flag-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-nav-1888814) | Bharati Vidyapeeth Deemed Un | India | Hackathon | Onsite | 2027-01-10 |
+| [CineSynth (🎬 AI Wizarding Film Challenge)](https://unstop.com/hackathons/cinesynth-ai-wizarding-film-challenge-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-a-1888850) | Bharati Vidyapeeth Deemed Un | India | Hackathon | Onsite | 2027-01-10 |
 | [Scavenger Hunt](https://unstop.com/events/scavenger-hunt-iim-sambalpur-1888209) | Indian Institute of Manageme | India | Hackathon | Onsite | 2027-01-21 |
 | [FloraQuest: The Ultimate Botany Challenge](https://unstop.com/quiz/floraquest-the-ultimate-botany-challenge-johnson-grammar-school-secunderabad-hyderabad-telangana-1888336) | Johnson Grammar School, Secu | India | Hackathon | Onsite | 2026-12-31 |
 | [CodeOrCope Hackathon](https://unstop.com/hackathons/codeorcope-hackathon-justcode-1887116) | JustCode | India | Hackathon | Onsite | 2027-01-30 |
-| [CHEM-HACK ’27](https://unstop.com/hackathons/chem-hack-27-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888478) | Rajalakshmi Engineering Coll | India | Hackathon | Onsite | 2027-01-07 |
-| [Gita Gauntlet - A Bhagavad Gita Quiz Module 2](https://unstop.com/quiz/gita-gauntlet-a-bhagavad-gita-quiz-module-2-vrindavan-chandrodaya-mandir-vrindavan-1888330) | Vrindavan Chandrodaya Mandir | India | Hackathon | Onsite | 2027-01-03 |
+| [0xTi 2.0](https://unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373) | Rajalakshmi Engineering Coll | India | Hackathon | Onsite | 2027-01-31 |
 | [Software Engineer Intern](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217) | Acuity Insurance | Remote in USA, Sheboygan, | Internship | Remote | — |
 | [Careers at Adobe](https://careers.adobe.com/us/en/) | Adobe | India | Internship | Onsite | — |
 | [Product Management Intern](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) | Akamai Technologies | Remote in USA | Internship | Remote | — |
@@ -216,7 +215,6 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Research Intern - Autonomy](https://job-boards.greenhouse.io/stackav/jobs/5287594007) | StackAV | Remote in USA, Pittsburgh | Internship | Remote | — |
 | [Software Engineer Intern](https://jobs.ashbyhq.com/subtotal/3891929c-0ee6-46ea-a833-4efba2862801/application?embed=true) | Subtotal | Remote in USA | Internship | Remote | — |
 | [Agentic AI Engineer Co-op](https://campbellsoup.wd5.myworkdayjobs.com/externalcareers_globalsite/job/USA---Remote/Agentic-AI-Engineer-Co-Op_Req-66015) | The Campbell's Company | Remote in USA | Internship | Remote | — |
-| [Research Scientist Intern - Nextgen LLM](https://lifeattiktok.com/search/7633668061979543813) | TikTok | Remote / Various | Internship | Remote | — |
 | [Research Engineer Intern - Core Platform](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true) | Twin Labs | Remote in Finland, Remote | Internship | Remote | — |
 | [Data Science Intern](https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1) | Underwriters Laboratories | Remote in USA | Internship | Remote | — |
 | [Student Intern](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1) | University Corporation for A | Remote in USA, Boulder, C | Internship | Remote | — |
@@ -327,13 +325,13 @@ The 50 most recently added active opportunities across all categories.
 
 ## Archive
 
-- [December 24, 2026 — Today](daily/2026/December/2026-12-24.md)
+- [December 25, 2026 — Today](daily/2026/December/2026-12-25.md)
+- [December 24, 2026](daily/2026/December/2026-12-24.md)
 - [December 23, 2026](daily/2026/December/2026-12-23.md)
 - [December 22, 2026](daily/2026/December/2026-12-22.md)
 - [December 21, 2026](daily/2026/December/2026-12-21.md)
 - [December 20, 2026](daily/2026/December/2026-12-20.md)
 - [December 19, 2026](daily/2026/December/2026-12-19.md)
-- [December 18, 2026](daily/2026/December/2026-12-18.md)
 
 [Full archive](daily/)
 
@@ -352,6 +350,6 @@ The 50 most recently added active opportunities across all categories.
 
 <sub>Open-source &nbsp;·&nbsp; No paid APIs &nbsp;·&nbsp; 100% free &nbsp;·&nbsp; Built for Indian students</sub>
 
-<sub>Last generated: 2026-12-24 21:26 UTC</sub>
+<sub>Last generated: 2026-12-25 06:49 UTC</sub>
 
 </div>

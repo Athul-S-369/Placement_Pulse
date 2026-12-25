@@ -1,11 +1,11 @@
 # 🏢 Barnes & Thornburg
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-24*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-25*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Indianapolis, IN, Indianapolis, IN, Nashville, TN, Dallas, TX, Columbus, OH, Atlanta, GA
+- **Locations:** Indianapolis, IN, Nashville, TN, Dallas, TX, Columbus, OH, Atlanta, GA, Indianapolis, IN
 
 ## Current Opportunities
 

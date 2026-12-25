@@ -1,11 +1,11 @@
 # 🏢 Etched
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-24*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-25*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Remote / Various, San Jose, CA
+- **Locations:** San Jose, CA, Remote / Various
 
 ## Current Opportunities
 

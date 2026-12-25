@@ -1,6 +1,6 @@
 # 🏢 The New College(TNC), Chennai
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-24*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-25*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [My 2027 Plan: Make it Happen Night](https://unstop.com/workshops-webinars/my-2027-plan-make-it-happen-night-my-2027-plan-make-it-happen-night-the-new-collegetnc-chennai-1853027) | The New College(TNC), Chennai | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
 
 ## 📖 Interview Preparation
 

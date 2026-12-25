@@ -1,6 +1,6 @@
 # 🏢 Surrogate Entrepreneur
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-24*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-25*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Surrogate Entrepreneur National Quiz 2026](https://unstop.com/quiz/surrogate-entrepreneur-national-quiz-2026-national-entrepreneurship-series-2026-think-compete-lead-surrogate-entrep-1842560) | Surrogate Entrepreneur | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
 
 ## 📖 Interview Preparation
 
