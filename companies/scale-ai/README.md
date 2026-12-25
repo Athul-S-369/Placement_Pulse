@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** SF, SF, NYC, Remote in USA
+- **Locations:** SF, NYC, Remote in USA, SF
 
 ## Current Opportunities
 

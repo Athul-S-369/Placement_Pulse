@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** San Jose, CA, Santa Clara, CA, Cambridge, MA, Lafayette, KS, Beaverton, OR
+- **Categories:** Internship, Fresher Job
+- **Locations:** Gloucester, UK, Cupertino, CA, Austin, TX, Lafayette, KS, United States
 
 ## Current Opportunities
 

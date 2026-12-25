@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Remote / Various, Pine Bluff, AR, Fayetteville, AR, Little Rock, AR
+- **Categories:** Internship, Fresher Job
+- **Locations:** Fayetteville, AR, Pine Bluff, AR, Little Rock, AR, Remote / Various
 
 ## Current Opportunities
 

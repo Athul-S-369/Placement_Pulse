@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** NYC, Rochester, MI, Chantilly, VA, Bluemont, VA, California City, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** St. Louis, MO, Alexandria, VA, NYC, Columbus, OH, Chicago, IL
 
 ## Current Opportunities
 

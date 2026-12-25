@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Vancouver, BC, Canada, Long Island City, Queens, NY, San Jose, CA, Allentown, PA, Naperville, IL, Dallas, TX
+- **Categories:** Internship, Fresher Job
+- **Locations:** Canada, Allentown, PA, Vancouver, BC, Canada, California, San Jose, CA
 
 ## Current Opportunities
 

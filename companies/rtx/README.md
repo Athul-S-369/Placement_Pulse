@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Fort Wayne, IN, Remote in USA, Richardson, TX, Longueuil, QC, Canada, Barrie, ON, Canada, Indianapolis, IN
+- **Categories:** Internship, Fresher Job
+- **Locations:** Arlington, VA, McKinney, TX, Andover, MA, Goleta, CA, Cedar Rapids, IA
 
 ## Current Opportunities
 
