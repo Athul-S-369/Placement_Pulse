@@ -1,10 +1,10 @@
 # 🏢 Danaher
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-25*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-26*
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
+- **Categories:** Internship, Fresher Job
 - **Locations:** Indiana, Indianapolis, IN
 
 ## Current Opportunities

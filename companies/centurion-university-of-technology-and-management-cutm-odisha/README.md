@@ -1,6 +1,6 @@
 # 🏢 Centurion University of Technology and Management (CUTM), Odisha
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-25*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-26*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Coding Contest](https://unstop.com/quiz/coding-contest-centurion-university-of-technology-and-management-cutm-odisha-1873894) | Centurion University of Technology and Management (CUTM), Odisha | India | 🏢 Onsite | — | 2026-12-25 | Unstop |
 
 ## 📖 Interview Preparation
 

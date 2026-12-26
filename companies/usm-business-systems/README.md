@@ -1,11 +1,11 @@
 # 🏢 USM Business Systems
 
-**21 active opportunities** | **21 total tracked** | *Last updated: 2026-12-25*
+**21 active opportunities** | **21 total tracked** | *Last updated: 2026-12-26*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** NYC, Alexandria, VA, Westminster, CO, Chicago, IL, Manassas, VA
+- **Locations:** Baltimore, MD, Southfield, MI, Chicago, IL, California City, CA, Manassas, VA
 
 ## Current Opportunities
 

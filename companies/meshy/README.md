@@ -1,11 +1,11 @@
 # 🏢 Meshy
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-25*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-26*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** California, San Francisco, CA
+- **Locations:** San Francisco, CA, California
 
 ## Current Opportunities
 

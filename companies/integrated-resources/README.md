@@ -1,11 +1,11 @@
 # 🏢 Integrated Resources
 
-**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-25*
+**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-26*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Santa Clara, CA, Elmira, NY, North Haven, CT, Milwaukee, WI, Birmingham, AL
+- **Locations:** Birmingham, AL, Boston, MA, Hickory, NC, North Haven, CT, Santa Clara, CA
 
 ## Current Opportunities
 

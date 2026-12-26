@@ -1,11 +1,11 @@
 # 🏢 Generac
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-25*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-26*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Reno, NV, Waukesha, WI
+- **Locations:** Waukesha, WI, Reno, NV
 
 ## Current Opportunities
 

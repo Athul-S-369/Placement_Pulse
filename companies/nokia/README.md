@@ -1,11 +1,11 @@
 # 🏢 Nokia
 
-**13 active opportunities** | **13 total tracked** | *Last updated: 2026-12-25*
+**13 active opportunities** | **13 total tracked** | *Last updated: 2026-12-26*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** NYC, Sunnyvale, CA, Long Island City, Queens, NY, Allentown, PA, Ottawa, ON, Canada, Naperville, IL, Dallas, TX
+- **Locations:** Long Island City, Queens, NY, United States, Naperville, IL, Dallas, TX, NYC, Sunnyvale, CA, San Jose, CA
 
 ## Current Opportunities
 
