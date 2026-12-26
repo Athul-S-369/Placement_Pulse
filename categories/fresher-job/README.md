@@ -1,6 +1,6 @@
 # 💼 Fresher Job
 
-**1552 active** | **0 expired** | **1552 total**
+**1554 active** | **0 expired** | **1554 total**
 
 *Last updated: 2026-12-26*
 
@@ -14,6 +14,8 @@
 | [Software Engineer 1 New Grad](https://collegeboard.wd1.myworkdayjobs.com/CBCareers/job/Remote---USA/Software-Engineer-I--New-Grad-_REQ002974-1) | College Board | Remote in USA, United States | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Simulation Software Engineer](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Simulation-Software-Engineer_R24263) | Lanteris Space Systems | San Jose, CA, Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [PT Professional](https://careers.southwire.com/job/RemoteOther-PT-Professional-Remo-RemoteOth/1460855400/?ats=successfactors) | Southwire | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
+| [Product Manager - Recruiting & Commercial Strategy](https://www.governmentjobs.com/careers/neogovpe/jobs/5565629-0) | NEOGOV | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
+| [Software Engineer 2 - AI-Native Development & Rapid Prototyping](https://lumen.eightfold.ai/careers/job/1133917583857) | Lumen Technologies | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Early Career Business Analyst](https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-Business-Analyst-NY-99999/1455777800/?ats=successfactors) | Gainwell Technologies | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Data Analyst 1 Healthcare Analytics](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-FL/Data-Analyst-I-Healthcare-Analytics_1676622-1) | Centene | Florida, Remote in USA, North Carolina, Missouri | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [IT Data Engineer 1 - AI/LLM](https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors) | Aflac | Remote in USA, United States | 🌐 Remote | — | — | SimplifyJobs New Grad |
@@ -106,5 +108,3 @@
 | [Data Validation Specialist](https://amerch.wd1.myworkdayjobs.com/amerchcareers/job/AMERCH-Remote-Workers/Data-Validation-Specialist_R0078210-1) | Anderson Merchandisers | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Junior AI and Automation Engineer](https://boards.greenhouse.io/myriad360/jobs/8930382002) | Myriad360 | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Business Intelligence Specialist - Business Intelligence](https://careers-navitus.icims.com/jobs/6924/job?mobile=true&needsRedirect=false) | Navitus Health Solutions | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
-| [Junior AI/Machine Learning Engineer](https://ats.rippling.com/shadowdragon/jobs/69df1efd-5f05-4a79-9432-30925eb6db3c) | ShadowDragon | Remote in USA, Hoover, AL | 🌐 Remote | — | — | SimplifyJobs New Grad |
-| [Associate Report Developer](https://onelineage.wd1.myworkdayjobs.com/external/job/Novi-MI-Humboldt-Drive/Associate-Report-Developer_R0111033) | Lineage Logistics | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |

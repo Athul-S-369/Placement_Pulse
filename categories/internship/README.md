@@ -1,6 +1,6 @@
 # 🎓 Internship
 
-**988 active** | **0 expired** | **988 total**
+**990 active** | **0 expired** | **990 total**
 
 *Last updated: 2026-12-26*
 
@@ -13,6 +13,8 @@
 | [Engineering/Program Management Intern](https://careers.modine.com/job/Remote-EngineeringProgram-Management-Intern/1440080900/?ats=successfactors) | Modine | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Automation Specialist Intern](https://ats.rippling.com/veracityinsurance-careers/jobs/e0e9d2a0-6877-4e2b-a8be-cc0f79ceaf7f) | Veracity Insurance Solutions | Remote in USA, Pleasant Grove, UT | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Software Development Intern](https://job-boards.greenhouse.io/eginterns/jobs/8770427002) | E-gineering | Indianapolis, IN | 🏢 Onsite | — | — | SimplifyJobs / PittCSC |
+| [Engineer Intern](https://brim.clearcompany.com/careers/jobs/f0d50b5e-c9ac-6ea3-a8f6-d55672ec547c/apply) | Brim Financial | Remote in Canada | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
+| [IT Intern - Software Development](https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470) | Publishers Circulation Fulfillment | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Infrastructure & Security Software Engineer Intern - Electronic Board Systems](https://siemens.avature.net/en_US/externaljobs/JobDetail/532871) | Siemens | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Scientific ML for Fluid Dynamics Simulations Intern](https://siemens.avature.net/en_US/externaljobs/JobDetail/531764) | Siemens | Remote in USA, Princeton, NJ | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Brands Student Program Intern - Jeep](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500) | Stellantis | Auburn Hills, MI, Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
@@ -106,5 +108,3 @@
 | [Software Engineer Intern](https://jobs.ashbyhq.com/subtotal/3891929c-0ee6-46ea-a833-4efba2862801/application?embed=true) | Subtotal | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Research and Development Intern](https://job-boards.greenhouse.io/oneethos/jobs/4459193009) | OneEthos | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Gameplay Engineer Intern](https://job-boards.greenhouse.io/crystaldynamics/jobs/4746848005) | Crystal Dynamics | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
-| [Data Associate Intern](https://lumerate.breezy.hr/p/baf2283496ad/apply) | Lumerate | Canada, Remote in Canada | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
-| [Software Engineer Intern](https://vsp.wd1.myworkdayjobs.com/vspvisioncareers/job/Remote-US/Internship--Software-Engineer_R-10068) | VSP Vision | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |

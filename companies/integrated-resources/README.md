@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Cherry Hills Village, CO, Hickory, NC, Westborough, MA, North Haven, CT, Santa Clara, CA
+- **Locations:** Hickory, NC, Boston, MA, Exton, PA, Cherry Hills Village, CO, North Haven, CT
 
 ## Current Opportunities
 

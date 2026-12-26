@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** McKinney, TX, Andover, MA, Indianapolis, IN, Longueuil, QC, Canada, Arlington, VA
+- **Locations:** Remote in USA, Richardson, TX, Barrie, ON, Canada, Andover, MA, Indianapolis, IN, Arlington, VA
 
 ## Current Opportunities
 

@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**176 active** | **803 expired** | **979 total**
+**180 active** | **803 expired** | **983 total**
 
 *Last updated: 2026-12-26*
 
@@ -14,6 +14,10 @@
 | [BRAIN RUSH](https://unstop.com/quiz/brain-rush-ergons-community-1892699) | Ergons community | India | 🏢 Onsite | — | 2027-01-04 | Unstop |
 | [CodeQuest](https://unstop.com/hackathons/codequest-anil-neerukonda-institute-of-technology-and-sciences-1892385) | Anil Neerukonda Institute of Technology and Sciences | India | 🏢 Onsite | — | 2027-01-30 | Unstop |
 | [YUVA Parliament](https://unstop.com/competitions/yuva-parliament-fore-pitchers-club-fore-school-of-management-fsm-new-delhi-1892652) | Fore Pitchers Club, FORE School of Management (FSM), New Delhi | India | 🏢 Onsite | — | 2027-01-09 | Unstop |
+| [Coorg GI Conference 2027: From Forest to Festival (National Conference)](https://unstop.com/conferences/coorg-gi-conference-2027-from-forest-to-festival-national-conference-college-of-forestry-ponnampet-universit-1891480) | College of Forestry, Ponnampet (University of Agricultural Sciences, Mandya) in collaboration with Dharakoot | India | 🏢 Onsite | — | 2027-01-15 | Unstop |
+| [QUESTCON CTF 27](https://unstop.com/hackathons/questcon-ctf-27-owasp-student-chapter-pccoe-1879484) | OWASP Student Chapter PCCoE | India | 🏢 Onsite | — | 2027-01-16 | Unstop |
+| [Walchand Imagine Cup 2027](https://unstop.com/competitions/walchand-imagine-cup-2027-wic-walchand-imagine-cup-wce-mlscmicrosoft-learn-students-club-1872848) | WCE MLSC(Microsoft Learn Students' Club) | India | 🏢 Onsite | — | 2027-01-28 | Unstop |
+| [Chaos Captain - Campus Ambassador Program 2027](https://unstop.com/competitions/chaos-captain-campus-ambassador-program-2027-iim-bangalore-1893683) | IIM Bangalore | India | 🏢 Onsite | — | 2027-01-02 | Unstop |
 | [AWS Student Community Day : Dehradun](https://unstop.com/conferences/aws-student-community-day-dehradun-jb-institute-of-technology-jbit-dehradun-1889624) | JB Institute of Technology - [JBIT], Dehradun | India | 🏢 Onsite | — | 2027-03-20 | Unstop |
 | [SSOJet Hackathon India 2027: Build a B2B SaaS App](https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873) | SSOJET | India | 🏢 Onsite | — | 2027-02-28 | Unstop |
 | [Wellness Vault – National Health-Tech Hackathon | ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity](https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657) | VNIT Ventures Vault Foundation (V3F) | India | 🏢 Onsite | — | 2027-01-01 | Unstop |
@@ -104,10 +108,6 @@
 | [FLAME MUN’27](https://unstop.com/competitions/flame-mun27-flame-kurukshetra-2027-flame-university-pune-1841045) | FLAME University, Pune | India | 🏢 Onsite | — | 2027-01-11 | Unstop |
 | [AARAMBH -The HR Hackathon](https://unstop.com/hackathons/aarambh-the-hr-hackathon-mishuk-labs-1853268) | Mishuk Labs | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
 | [AIforce League by Salesforce](https://unstop.com/workshops-webinars/crp-aiforce-league-by-salesforce-salesforce-1846866) | Salesforce | India | 🏢 Onsite | — | 2027-01-29 | Unstop |
-| [CloudQuest - GH Raisoni College of Engineering](https://unstop.com/quiz/cloudquest-gh-raisoni-college-of-engineering-gh-raisoni-college-of-engineering-nagpur-1852071) | GH Raisoni College of Engineering Nagpur | India | 🏢 Onsite | — | 2027-01-03 | Unstop |
-| [Monumentum Case Challenge 2027](https://unstop.com/competitions/monumentum-case-challenge-2027-monumentum-by-c4e-1851107) | Monumentum (by C4E) | India | 🏢 Onsite | — | 2027-03-19 | Unstop |
-| [TECHNIKA ’27](https://unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793) | Birla Institute of Technology (BIT), Mesra, Patna Campus | India | 🏢 Onsite | — | 2027-01-15 | Unstop |
-| [Startup Smackdown | Business Pitching Competition | Elevate 3.0](https://unstop.com/competitions/startup-smackdown-business-pitching-competition-elevate-30-elevate-30-vijaybhoomi-university-1848794) | Vijaybhoomi University | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 
 ## Recently Expired
 

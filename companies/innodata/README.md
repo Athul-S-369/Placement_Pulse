@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Utah, Louisiana, South Carolina, Remote in USA, Idaho
+- **Locations:** South Carolina, Remote in USA, Louisiana, Idaho, West Virginia
 
 ## Current Opportunities
 

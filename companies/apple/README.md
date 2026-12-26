@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Lafayette, KS, Santa Clara, CA, Cupertino, CA, Austin, TX, Seattle, WA
+- **Locations:** Gloucester, UK, Morrisville, NC, London, UK, Cambridge, UK, Welwyn Garden City, UK, London, UK, Lafayette, KS
 
 ## Current Opportunities
 

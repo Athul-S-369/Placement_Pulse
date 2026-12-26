@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Baltimore, MD, El Segundo, CA, Manassas, VA, Dublin, OH, Bluemont, VA
+- **Locations:** St. Louis, MO, Augusta, ME, Bloomington, MN, Manassas, VA, Alexandria, VA
 
 ## Current Opportunities
 
