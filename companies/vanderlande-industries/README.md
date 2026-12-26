@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Remote in USA, Marietta, GA, Remote in USA
+- **Locations:** Remote in USA, Remote in USA, Marietta, GA
 
 ## Current Opportunities
 

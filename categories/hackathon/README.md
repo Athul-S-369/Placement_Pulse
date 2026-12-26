@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**171 active** | **803 expired** | **974 total**
+**176 active** | **803 expired** | **979 total**
 
 *Last updated: 2026-12-26*
 
@@ -9,6 +9,11 @@
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
 | [PROMPT TO PROFIT – Turn Waste into Worth with AI](https://unstop.com/competitions/prompt-to-profit-turn-waste-into-worth-with-ai-pragati-engineering-college-pec-surampalem-1890631) | Pragati Engineering College (PEC), Surampalem | India | 🏢 Onsite | — | 2027-01-08 | Unstop |
+| [Groove Gala – Group Dance](https://unstop.com/events/groove-gala-group-dance-yukti-27-thiagarajar-school-of-management-tsm-tamil-nadu-1893368) | Thiagarajar School of Management (TSM), Tamil Nadu | India | 🏢 Onsite | — | 2027-01-21 | Unstop |
+| [Beat the Clock: AI Basics Challenge](https://unstop.com/quiz/beat-the-clock-ai-basics-challenge-mangalmay-institute-of-management-and-technology-1892700) | Mangalmay Institute of Management and Technology | India | 🏢 Onsite | — | 2027-01-30 | Unstop |
+| [BRAIN RUSH](https://unstop.com/quiz/brain-rush-ergons-community-1892699) | Ergons community | India | 🏢 Onsite | — | 2027-01-04 | Unstop |
+| [CodeQuest](https://unstop.com/hackathons/codequest-anil-neerukonda-institute-of-technology-and-sciences-1892385) | Anil Neerukonda Institute of Technology and Sciences | India | 🏢 Onsite | — | 2027-01-30 | Unstop |
+| [YUVA Parliament](https://unstop.com/competitions/yuva-parliament-fore-pitchers-club-fore-school-of-management-fsm-new-delhi-1892652) | Fore Pitchers Club, FORE School of Management (FSM), New Delhi | India | 🏢 Onsite | — | 2027-01-09 | Unstop |
 | [AWS Student Community Day : Dehradun](https://unstop.com/conferences/aws-student-community-day-dehradun-jb-institute-of-technology-jbit-dehradun-1889624) | JB Institute of Technology - [JBIT], Dehradun | India | 🏢 Onsite | — | 2027-03-20 | Unstop |
 | [SSOJet Hackathon India 2027: Build a B2B SaaS App](https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873) | SSOJET | India | 🏢 Onsite | — | 2027-02-28 | Unstop |
 | [Wellness Vault – National Health-Tech Hackathon | ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity](https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657) | VNIT Ventures Vault Foundation (V3F) | India | 🏢 Onsite | — | 2027-01-01 | Unstop |
@@ -103,11 +108,6 @@
 | [Monumentum Case Challenge 2027](https://unstop.com/competitions/monumentum-case-challenge-2027-monumentum-by-c4e-1851107) | Monumentum (by C4E) | India | 🏢 Onsite | — | 2027-03-19 | Unstop |
 | [TECHNIKA ’27](https://unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793) | Birla Institute of Technology (BIT), Mesra, Patna Campus | India | 🏢 Onsite | — | 2027-01-15 | Unstop |
 | [Startup Smackdown | Business Pitching Competition | Elevate 3.0](https://unstop.com/competitions/startup-smackdown-business-pitching-competition-elevate-30-elevate-30-vijaybhoomi-university-1848794) | Vijaybhoomi University | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
-| [Ideathon 2026 Competition](https://unstop.com/competitions/ideathon-2026-competition-national-institute-of-securities-markets-nism-1828032) | National Institute of Securities Markets (NISM) | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
-| [Quant Quiz](https://unstop.com/quiz/quant-quiz-indian-institute-of-technology-iit-jodhpur-1850390) | Indian Institute of Technology (IIT), Jodhpur | India | 🏢 Onsite | — | 2027-02-21 | Unstop |
-| [CODEX Buildathon 2026](https://unstop.com/hackathons/codex-buildathon-2026-xerox-1839978) | XEROX | India | 🏢 Onsite | — | 2027-12-01 | Unstop |
-| [Cloud Quest - Central University of Karnataka (Quiz)](https://unstop.com/quiz/cloud-quest-central-university-of-karnataka-quiz-central-university-of-karnataka-1845328) | Central University of Karnataka | India | 🏢 Onsite | — | 2027-01-03 | Unstop |
-| [CloudQuest - SRM University AP (Quiz)](https://unstop.com/quiz/cloudquest-srm-university-ap-quiz-srm-university-srmap-andhra-pradesh-1845327) | SRM University (SRMAP), Andhra Pradesh | India | 🏢 Onsite | — | 2027-01-03 | Unstop |
 
 ## Recently Expired
 

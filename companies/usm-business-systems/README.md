@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Baltimore, MD, Southfield, MI, Chicago, IL, California City, CA, Manassas, VA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Baltimore, MD, El Segundo, CA, Manassas, VA, Dublin, OH, Bluemont, VA
 
 ## Current Opportunities
 

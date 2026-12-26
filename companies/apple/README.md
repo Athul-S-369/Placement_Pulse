@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Lafayette, KS, Waltham, MA, United States, San Diego, CA, Seattle, WA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Lafayette, KS, Santa Clara, CA, Cupertino, CA, Austin, TX, Seattle, WA
 
 ## Current Opportunities
 

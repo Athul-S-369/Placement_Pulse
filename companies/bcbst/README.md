@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Remote in USA, Chattanooga, TN
+- **Categories:** Internship, Fresher Job
+- **Locations:** Chattanooga, TN, Remote in USA
 
 ## Current Opportunities
 

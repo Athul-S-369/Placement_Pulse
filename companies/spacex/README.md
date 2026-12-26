@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Brownsville, TX, Remote in USA, Remote in UK, Remote in Australia, Remote in Canada, Remote in USA, Remote in UK, West Athens, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Sunnyvale, CA, Texas, Bothell, WA, Remote in UK, Remote in USA, Remote in UK, Remote in Australia, Remote in Canada
 
 ## Current Opportunities
 

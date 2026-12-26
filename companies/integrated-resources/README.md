@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Birmingham, AL, Boston, MA, Hickory, NC, North Haven, CT, Santa Clara, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Cherry Hills Village, CO, Hickory, NC, Westborough, MA, North Haven, CT, Santa Clara, CA
 
 ## Current Opportunities
 

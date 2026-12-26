@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Longueuil, QC, Canada, Goleta, CA, McKinney, TX, Remote in USA, Richardson, TX, Remote in USA
+- **Categories:** Internship, Fresher Job
+- **Locations:** McKinney, TX, Andover, MA, Indianapolis, IN, Longueuil, QC, Canada, Arlington, VA
 
 ## Current Opportunities
 

@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Waukegan, IL, Calgary, AB, Canada, Oakland, CA, Radcliff, KY, Eagan, MN
+- **Locations:** Radcliff, KY, Eagan, MN, Waukegan, IL, Oakland, CA, Salt Lake City, UT
 
 ## Current Opportunities
 

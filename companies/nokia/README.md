@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Long Island City, Queens, NY, United States, Naperville, IL, Dallas, TX, NYC, Sunnyvale, CA, San Jose, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** NYC, Sunnyvale, CA, Sunnyvale, CA, United States, Vancouver, BC, Canada, Allentown, PA
 
 ## Current Opportunities
 
