@@ -1,6 +1,6 @@
 # 🏢 Rajiv academy for technology and management
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-26*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-27*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [HWM Esports Tournament](https://unstop.com/events/hwm-esports-tournament-rajiv-academy-for-technology-and-management-1814147) | Rajiv academy for technology and management | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
 
 ## 📖 Interview Preparation
 

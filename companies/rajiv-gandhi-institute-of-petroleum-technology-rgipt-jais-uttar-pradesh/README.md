@@ -1,6 +1,6 @@
 # 🏢 Rajiv Gandhi Institute of Petroleum Technology (RGIPT), Jais, Uttar Pradesh
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-26*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-27*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Kho-Kho](https://unstop.com/events/kho-kho-energia-27-annual-sports-fest-of-rgipt-rajiv-gandhi-institute-of-petroleum-technology-rgipt-jais-uttar-pr-1858757) | Rajiv Gandhi Institute of Petroleum Technology (RGIPT), Jais, Uttar Pradesh | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
 
 ## 📖 Interview Preparation
 

@@ -1,6 +1,6 @@
 # 🏢 ECHO ENGINEERS
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-26*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-27*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [EchoVerse 2026](https://unstop.com/hackathons/echoverse-2026-echo-engineers-1841591) | ECHO ENGINEERS | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
 
 ## 📖 Interview Preparation
 

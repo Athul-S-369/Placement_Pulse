@@ -1,11 +1,11 @@
 # 🏢 EXL
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-26*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-27*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Remote in USA, United States
+- **Categories:** Fresher Job, Internship
+- **Locations:** United States, Remote in USA
 
 ## Current Opportunities
 

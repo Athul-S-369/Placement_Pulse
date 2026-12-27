@@ -1,11 +1,11 @@
 # 🏢 Atria Group
 
-**13 active opportunities** | **13 total tracked** | *Last updated: 2026-12-26*
+**13 active opportunities** | **13 total tracked** | *Last updated: 2026-12-27*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Broomfield, CO, Chicago, IL, St. Louis, MO, Alpharetta, GA, Jacksonville, FL
+- **Categories:** Fresher Job, Internship
+- **Locations:** Alpharetta, GA, Sunnyvale, CA, Dallas, TX, Novato, CA, Thousand Oaks, CA
 
 ## Current Opportunities
 
