@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Boston, MA, Hickory, NC, Santa Clara, CA, Birmingham, AL, Cherry Hills Village, CO
+- **Locations:** Westborough, MA, Cherry Hills Village, CO, Santa Clara, CA, Birmingham, AL, Milwaukee, WI
 
 ## Current Opportunities
 

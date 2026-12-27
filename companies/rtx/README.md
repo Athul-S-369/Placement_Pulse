@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Huntsville, AL, Fort Wayne, IN, Andover, MA, Indianapolis, IN, McKinney, TX
+- **Locations:** McKinney, TX, Indianapolis, IN, Barrie, ON, Canada, Fort Wayne, IN, Remote in USA
 
 ## Current Opportunities
 

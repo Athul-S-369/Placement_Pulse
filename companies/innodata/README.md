@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** West Virginia, Idaho, Minnesota, Ohio, Wyoming
+- **Locations:** Ohio, Remote in USA, Wyoming, Minnesota, West Virginia
 
 ## Current Opportunities
 

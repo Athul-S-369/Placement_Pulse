@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Jacksonville, FL, Hartford, CT, Dallas, TX, Plainview, NY, NYC
+- **Locations:** Alpharetta, GA, Chicago, IL, St. Louis, MO, NYC, Hartford, CT
 
 ## Current Opportunities
 

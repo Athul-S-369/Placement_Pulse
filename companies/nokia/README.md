@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Naperville, IL, Ottawa, ON, Canada, NYC, Sunnyvale, CA, California, San Jose, CA
+- **Locations:** Long Island City, Queens, NY, Allentown, PA, Ottawa, ON, Canada, Naperville, IL, Canada
 
 ## Current Opportunities
 

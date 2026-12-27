@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** SF, Morrisville, NC, Austin, TX, Santa Clara, CA, California
+- **Locations:** Gloucester, UK, Seattle, WA, Santa Clara, CA, Waltham, MA, Morrisville, NC
 
 ## Current Opportunities
 
