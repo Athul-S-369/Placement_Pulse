@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Beaverton, OR, United States, Lafayette, KS, SF, Seattle, WA
+- **Categories:** Internship, Fresher Job
+- **Locations:** SF, Morrisville, NC, Austin, TX, Santa Clara, CA, California
 
 ## Current Opportunities
 

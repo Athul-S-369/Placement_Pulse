@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** McKinney, TX, Cedar Rapids, IA, Barrie, ON, Canada, Andover, MA, Indianapolis, IN
+- **Categories:** Internship, Fresher Job
+- **Locations:** Huntsville, AL, Fort Wayne, IN, Andover, MA, Indianapolis, IN, McKinney, TX
 
 ## Current Opportunities
 

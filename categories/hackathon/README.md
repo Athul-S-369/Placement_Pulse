@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**177 active** | **809 expired** | **986 total**
+**182 active** | **809 expired** | **991 total**
 
 *Last updated: 2026-12-27*
 
@@ -11,6 +11,11 @@
 | [DevSprint India Hackathon](https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905) | DevHarbour | India | 🏢 Onsite | — | 2027-02-07 | Unstop |
 | [Cyber Threat Intelligence Challenge 2027 – Doomsday Edition](https://unstop.com/quiz/cyber-threat-intelligence-challenge-2027-doomsday-edition-upleague-1893951) | UpLeague | India | 🏢 Onsite | — | 2027-01-17 | Unstop |
 | [Vision 2.0](https://unstop.com/competitions/vision-20-vision20-government-engineering-college-vaishali-bihar-1894109) | Government Engineering college vaishali, Bihar | India | 🏢 Onsite | — | 2027-01-08 | Unstop |
+| [XPLOITX 2.0 – International Cybersecurity Capture The Flag (CTF) 2027](https://unstop.com/competitions/xploitx-20-international-cybersecurity-capture-the-flag-ctf-2027-xploitx-20-international-ctf-2027-prathyus-1843499) | PRATHYUSHA ENGINEERING COLLEGE | India | 🏢 Onsite | — | 2027-02-05 | Unstop |
+| [DRONICS - Drone Hackathon](https://unstop.com/hackathons/dronics-drone-hackathon-national-forensic-science-university-goa-1881319) | National Forensic science University, Goa | India | 🏢 Onsite | — | 2027-02-19 | Unstop |
+| [SUPERBRAIN – The Ultimate Intelligence & Innovation Challenge](https://unstop.com/hackathons/superbrain-the-ultimate-intelligence-innovation-challenge-admiezo-solutions-pvt-lmtd-1895289) | Admiezo Solutions Pvt Lmtd | India | 🏢 Onsite | — | 2027-03-16 | Unstop |
+| [Castestrat : Ultimate Case Competition](https://unstop.com/competitions/castestrat-ultimate-case-competition--1886699) | Symbiosis Centre for Management and Human Resource Development (SCMHRD) | India | 🏢 Onsite | — | 2027-01-09 | Unstop |
+| [Pawstar'27](https://unstop.com/competitions/pawstar27-pawstar27-haven-tails-1891304) | Haven Tails | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
 | [PROMPT TO PROFIT – Turn Waste into Worth with AI](https://unstop.com/competitions/prompt-to-profit-turn-waste-into-worth-with-ai-pragati-engineering-college-pec-surampalem-1890631) | Pragati Engineering College (PEC), Surampalem | India | 🏢 Onsite | — | 2027-01-08 | Unstop |
 | [Groove Gala – Group Dance](https://unstop.com/events/groove-gala-group-dance-yukti-27-thiagarajar-school-of-management-tsm-tamil-nadu-1893368) | Thiagarajar School of Management (TSM), Tamil Nadu | India | 🏢 Onsite | — | 2027-01-21 | Unstop |
 | [Beat the Clock: AI Basics Challenge](https://unstop.com/quiz/beat-the-clock-ai-basics-challenge-mangalmay-institute-of-management-and-technology-1892700) | Mangalmay Institute of Management and Technology | India | 🏢 Onsite | — | 2027-01-30 | Unstop |
@@ -103,11 +108,6 @@
 | [First Orbit — Build using Kepler](https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637) | AI Charge labs | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
 | [Earn Your First Income Challenge Wave 02](https://unstop.com/competitions/earn-your-first-income-challenge-wave-02-polygnan-foundation-1856255) | Polygnan Foundation | India | 🏢 Onsite | — | 2027-01-20 | Unstop |
 | [Northbound](https://unstop.com/events/northbound-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1843018) | Loyola Institute of Business Administration (LIBA), Chennai | India | 🏢 Onsite | — | 2027-02-13 | Unstop |
-| [CloudQuest - MIT Ujjain](https://unstop.com/quiz/cloudquest-mit-ujjain-mahakal-institute-of-technology-ujjain-1853902) | Mahakal Institute of Technology, Ujjain | India | 🏢 Onsite | — | 2027-01-03 | Unstop |
-| [FLAME MUN’27](https://unstop.com/competitions/flame-mun27-flame-kurukshetra-2027-flame-university-pune-1841045) | FLAME University, Pune | India | 🏢 Onsite | — | 2027-01-11 | Unstop |
-| [AARAMBH -The HR Hackathon](https://unstop.com/hackathons/aarambh-the-hr-hackathon-mishuk-labs-1853268) | Mishuk Labs | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
-| [AIforce League by Salesforce](https://unstop.com/workshops-webinars/crp-aiforce-league-by-salesforce-salesforce-1846866) | Salesforce | India | 🏢 Onsite | — | 2027-01-29 | Unstop |
-| [CloudQuest - GH Raisoni College of Engineering](https://unstop.com/quiz/cloudquest-gh-raisoni-college-of-engineering-gh-raisoni-college-of-engineering-nagpur-1852071) | GH Raisoni College of Engineering Nagpur | India | 🏢 Onsite | — | 2027-01-03 | Unstop |
 
 ## Recently Expired
 

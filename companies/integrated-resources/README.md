@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Hickory, NC, Boston, MA, Elmira, NY, Milwaukee, WI, Birmingham, AL
+- **Categories:** Internship, Fresher Job
+- **Locations:** Boston, MA, Hickory, NC, Santa Clara, CA, Birmingham, AL, Cherry Hills Village, CO
 
 ## Current Opportunities
 

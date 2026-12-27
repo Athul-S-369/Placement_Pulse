@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-27T06:22:33.392482Z",
+  "generated_at": "2026-12-27T15:35:57.988975Z",
   "date": "2026-12-27",
-  "total": 3536,
-  "active": 2726,
-  "new_today": 213,
-  "companies": 2739,
+  "total": 3541,
+  "active": 2731,
+  "new_today": 210,
+  "companies": 2744,
   "categories": {
     "fresher-job": 1554,
     "internship": 990,
-    "hackathon": 986,
+    "hackathon": 991,
     "open-source-program": 2,
     "fellowship": 2,
     "student-ambassador": 2
@@ -101,7 +101,7 @@
     "software-engineering": 510,
     "backend": 26,
     "embedded": 51,
-    "cybersecurity": 30,
+    "cybersecurity": 31,
     "frontend": 27,
     "mobile": 12,
     "design": 2,
@@ -110,6 +110,6 @@
   },
   "work_modes": {
     "remote": 753,
-    "onsite": 2783
+    "onsite": 2788
   }
 }

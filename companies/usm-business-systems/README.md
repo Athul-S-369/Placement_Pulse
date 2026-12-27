@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Bloomington, MN, Jefferson City, MO, Columbus, OH, St. Louis, MO, Southfield, MI
+- **Categories:** Internship, Fresher Job
+- **Locations:** Southfield, MI, Jefferson City, MO, Chicago, IL, Alexandria, VA, Baltimore, MD
 
 ## Current Opportunities
 
