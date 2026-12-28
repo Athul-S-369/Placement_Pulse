@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Ambler, PA, Boston, MA, Birmingham, AL, Santa Clara, CA, Hickory, NC
+- **Locations:** Cambridge, MA, Birmingham, AL, North Haven, CT, Cherry Hills Village, CO, Santa Clara, CA
 
 ## Current Opportunities
 

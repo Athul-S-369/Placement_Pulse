@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** NYC, Chicago, IL, Traverse City, MI, St. Louis, MO, El Segundo, CA
+- **Locations:** Traverse City, MI, Dublin, OH, Southfield, MI, Baltimore, MD, San Antonio, TX
 
 ## Current Opportunities
 

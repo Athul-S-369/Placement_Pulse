@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** New Mexico, Mississippi, Ohio, Minnesota, Wisconsin
+- **Locations:** West Virginia, Wisconsin, Wyoming, Idaho, Utah
 
 ## Current Opportunities
 

@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Blaine, MN, Remote in UK
+- **Locations:** Remote in UK, Blaine, MN
 
 ## Current Opportunities
 
