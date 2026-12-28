@@ -1,11 +1,11 @@
 # 🏢 University of Arkansas
 
-**4 active opportunities** | **4 total tracked** | *Last updated: 2026-12-27*
+**4 active opportunities** | **4 total tracked** | *Last updated: 2026-12-28*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Little Rock, AR, Remote / Various, Pine Bluff, AR, Fayetteville, AR
+- **Locations:** Little Rock, AR, Remote / Various, Fayetteville, AR, Pine Bluff, AR
 
 ## Current Opportunities
 

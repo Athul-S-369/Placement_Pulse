@@ -1,11 +1,11 @@
 # 🏢 onsemi
 
-**5 active opportunities** | **5 total tracked** | *Last updated: 2026-12-27*
+**5 active opportunities** | **5 total tracked** | *Last updated: 2026-12-28*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Fairview, OR, San Jose, CA, Allen, TX, Scottsdale, AZ, Wappingers Falls, NY
+- **Locations:** Allen, TX, Wappingers Falls, NY, San Jose, CA, Scottsdale, AZ, Fairview, OR
 
 ## Current Opportunities
 

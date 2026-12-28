@@ -1,6 +1,6 @@
 # 🏢 Kinaxis
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-27*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-28*
 
 ## Overview
 

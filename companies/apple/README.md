@@ -1,11 +1,11 @@
 # 🏢 Apple
 
-**17 active opportunities** | **17 total tracked** | *Last updated: 2026-12-27*
+**17 active opportunities** | **17 total tracked** | *Last updated: 2026-12-28*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Gloucester, UK, Seattle, WA, Santa Clara, CA, Waltham, MA, Morrisville, NC
+- **Locations:** Lafayette, KS, United States, SF, Waltham, MA, Santa Clara, CA
 
 ## Current Opportunities
 

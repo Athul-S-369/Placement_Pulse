@@ -1,6 +1,6 @@
 # 🏢 CyberEthic
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-27*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-28*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [CyberQuest](https://unstop.com/quiz/cyberquest-cyberethic-1772916) | CyberEthic | India | 🏢 Onsite | — | 2026-12-27 | Unstop |
 
 ## 📖 Interview Preparation
 

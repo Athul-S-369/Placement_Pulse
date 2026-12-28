@@ -1,13 +1,14 @@
 # 🏆 Hackathon
 
-**184 active** | **809 expired** | **993 total**
+**183 active** | **811 expired** | **994 total**
 
-*Last updated: 2026-12-27*
+*Last updated: 2026-12-28*
 
 ## Active Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Cyber Security with AI – Free Demo | Ethical Hacking & Security Training](https://unstop.com/workshops-webinars/cyber-security-with-ai-free-demo-ethical-hacking-security-training-quality-thought-infosystem-1897039) | Quality Thought infosystem | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
 | [DevSprint India Hackathon](https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905) | DevHarbour | India | 🏢 Onsite | — | 2027-02-07 | Unstop |
 | [Cyber Threat Intelligence Challenge 2027 – Doomsday Edition](https://unstop.com/quiz/cyber-threat-intelligence-challenge-2027-doomsday-edition-upleague-1893951) | UpLeague | India | 🏢 Onsite | — | 2027-01-17 | Unstop |
 | [Vision 2.0](https://unstop.com/competitions/vision-20-vision20-government-engineering-college-vaishali-bihar-1894109) | Government Engineering college vaishali, Bihar | India | 🏢 Onsite | — | 2027-01-08 | Unstop |
@@ -98,7 +99,6 @@
 | [IGNITE CASE](https://unstop.com/competitions/ignite-case-government-college-of-engineering-amravati-maharshtra-1865497) | Government College Of Engineering Amravati, Maharshtra | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
 | [LOOP 2.0 - National Level Hackathon](https://unstop.com/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859) | Bharati Vidyapeeth College of Engineering (BVCOE), Navi Mumbai | India | 🏢 Onsite | — | 2027-03-13 | Unstop |
 | [Showdownn](https://unstop.com/hackathons/showdownn-mukti-nit-durgapur-1865347) | National Institute of Technology (NIT), Durgapur | India | 🏢 Onsite | — | 2027-01-21 | Unstop |
-| [Case Quest](https://unstop.com/competitions/case-quest-cracknontech-1861184) | CracknonTech | India | 🏢 Onsite | — | 2026-12-27 | Unstop |
 | [AI QuizStorm - India’s Biggest Quiz Event](https://unstop.com/quiz/ai-quizstorm-origin-point-1861257) | Origin Point | India | 🏢 Onsite | — | 2027-01-06 | Unstop |
 | [cHRackdown - Challenge the Norm. Crack the Code](https://unstop.com/competitions/crp-chrackdown-challenge-the-norm-crack-the-code-webiz-2027-prin-ln-welingkar-institute-of-management-developme-1851733) | Prin. L.N. Welingkar Institute of Management Development and Research, Bengaluru | India | 🏢 Onsite | — | 2027-02-12 | Unstop |
 | [Call for Research Papers | National Seminar on Viksit Bharat 2047](https://unstop.com/conferences/call-for-research-papers-national-seminar-on-viksit-bharat-2047-viksit-bharat-committee-cvs-1861521) | Viksit Bharat Committee, CVS | India | 🏢 Onsite | — | 2027-01-28 | Unstop |
@@ -113,6 +113,8 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [CyberQuest](https://unstop.com/quiz/cyberquest-cyberethic-1772916) | CyberEthic | India | 🏢 Onsite | — | 2026-12-27 | Unstop |
+| [Case Quest](https://unstop.com/competitions/case-quest-cracknontech-1861184) | CracknonTech | India | 🏢 Onsite | — | 2026-12-27 | Unstop |
 | [Mobile App Club Powered By ISTE - Neural Drift '26](https://unstop.com/quiz/mobile-app-club-powered-by-iste-neural-drift-26-mkumarasamy-college-of-engineering-mkce-karur-tamil-nadu-1828461) | M.Kumarasamy College of Engineering (MKCE), Karur, Tamil Nadu | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
 | [EchoVerse 2026](https://unstop.com/hackathons/echoverse-2026-echo-engineers-1841591) | ECHO ENGINEERS | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
 | [DevSprint 2027 - National Online Hackathon](https://unstop.com/hackathons/devsprint-2027-national-online-hackathon-ibm-user-group-jalandhar-1854634) | IBM User Group Jalandhar | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
@@ -131,5 +133,3 @@
 | [Hackathon/Codechallenges](https://unstop.com/hackathons/hackathoncodechallenges-axis-institute-of-technology-and-management-1850693) | Axis Institute of Technology and Management | India | 🏢 Onsite | — | 2026-12-23 | Unstop |
 | [Cyberspark 2026 – Innovation & Project Presentation](https://unstop.com/competitions/cyberspark-2026-innovation-project-presentation-sri-venkateswara-college-of-engineering-1872300) | Sri Venkateswara College of Engineering | India | 🏢 Onsite | — | 2026-12-23 | Unstop |
 | [HackTheData](https://unstop.com/hackathons/hackthedata-neta-ji-shuabsh-university-of-technology-1864183) | Neta ji shuabsh university of technology | India | 🏢 Onsite | — | 2026-12-22 | Unstop |
-| [Realms 2.0 – National XR Hackathon](https://unstop.com/hackathons/realms-20-national-xr-hackathon-kj-somaiya-college-of-science-commerce-mumbai-maharashtra-1844916) | KJ Somaiya College Of Science & Commerce, Mumbai, Maharashtra | India | 🏢 Onsite | — | 2026-12-21 | Unstop |
-| [MIND-MATRIX](https://unstop.com/events/mind-matrix-gravity-2k26-jaipuria-institute-of-management-noida-1847868) | Jaipuria Institute of Management (JIM), Noida | India | 🏢 Onsite | — | 2026-12-21 | Unstop |

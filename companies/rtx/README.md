@@ -1,11 +1,11 @@
 # 🏢 RTX
 
-**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-27*
+**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-28*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** McKinney, TX, Indianapolis, IN, Barrie, ON, Canada, Fort Wayne, IN, Remote in USA
+- **Locations:** McKinney, TX, Arlington, VA, Huntsville, AL, Remote in USA, Richardson, TX, Indianapolis, IN
 
 ## Current Opportunities
 

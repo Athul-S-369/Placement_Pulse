@@ -1,11 +1,11 @@
 # 🏢 Centific
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-27*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-28*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Remote in USA, Redmond, WA, Remote in USA, Remote / Various
+- **Locations:** Remote / Various, Remote in USA, Remote in USA, Redmond, WA
 
 ## Current Opportunities
 

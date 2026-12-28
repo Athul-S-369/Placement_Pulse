@@ -1,6 +1,6 @@
 # 🏢 CracknonTech
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-27*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-28*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Case Quest](https://unstop.com/competitions/case-quest-cracknontech-1861184) | CracknonTech | India | 🏢 Onsite | — | 2026-12-27 | Unstop |
 
 ## 📖 Interview Preparation
 

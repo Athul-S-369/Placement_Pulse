@@ -1,11 +1,11 @@
 # 🏢 Microsoft
 
-**16 active opportunities** | **16 total tracked** | *Last updated: 2026-12-27*
+**16 active opportunities** | **16 total tracked** | *Last updated: 2026-12-28*
 
 ## Overview
 
-- **Categories:** Internship, Student Ambassador, Fresher Job
-- **Locations:** Kitsap County, WA, Redmond, WA, Redmond, WA, Mountain View, CA, Berkeley, CA, Burlington, MA, Remote in USA, United States, Remote in USA
+- **Categories:** Student Ambassador, Internship, Fresher Job
+- **Locations:** Annapolis Junction, MD, Reston, VA, Cambridge, MA, Kitsap County, WA, Redmond, WA, India (Campus), NYC, Kitsap County, WA, Redmond, WA
 
 ## Current Opportunities
 
