@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Columbus, OH, Traverse City, MI, NYC, San Antonio, TX, Chantilly, VA
+- **Locations:** Dublin, OH, St. Louis, MO, Southfield, MI, Jefferson City, MO, Chantilly, VA
 
 ## Current Opportunities
 

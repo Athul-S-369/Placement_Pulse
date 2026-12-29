@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Westborough, MA, Milwaukee, WI, Cherry Hills Village, CO, Ambler, PA, Boston, MA
+- **Locations:** Exton, PA, Boston, MA, Elmira, NY, Cherry Hills Village, CO, Ambler, PA
 
 ## Current Opportunities
 

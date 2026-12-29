@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Sunnyvale, CA, Alpharetta, GA, Thousand Oaks, CA, Plainview, NY, Novato, CA
+- **Locations:** San Jose, CA, Sunnyvale, CA, Thousand Oaks, CA, Dallas, TX, St. Louis, MO
 
 ## Current Opportunities
 
