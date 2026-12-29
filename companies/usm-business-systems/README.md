@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Alexandria, VA, Baltimore, MD, El Segundo, CA, San Antonio, TX, Chicago, IL
+- **Locations:** Columbus, OH, Traverse City, MI, NYC, San Antonio, TX, Chantilly, VA
 
 ## Current Opportunities
 

@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**185 active** | **812 expired** | **997 total**
+**190 active** | **812 expired** | **1002 total**
 
 *Last updated: 2026-12-29*
 
@@ -11,6 +11,11 @@
 | [Free GenAI Masterclass 2027 – Explore Generative AI & AI Tools](https://unstop.com/workshops-webinars/free-genai-masterclass-2027-explore-generative-ai-ai-tools-netcradus-private-limited-1900914) | Netcradus Private Limited | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [DEVWARS](https://unstop.com/hackathons/devwars-google-developer-groups-sui-1899284) | Google Developer Groups - SUI | India | 🏢 Onsite | — | 2027-01-18 | Unstop |
 | [Finance Research & Capital Markets](https://unstop.com/workshops-webinars/finance-research-capital-markets-the-capital-school-1900600) | The Capital School | India | 🏢 Onsite | — | 2027-01-12 | Unstop |
+| [TECHVYOM 2027 – Inter-College Software & Hardware Hackathon](https://unstop.com/events/techvyom-2027-inter-college-software-hardware-hackathon-rajasthan-college-of-engineering-for-women-rcew-rtu-jaipu-1902795) | Rajasthan College of Engineering for Women (RCEW) (RTU), Jaipur, Rajasthan | India | 🏢 Onsite | — | 2027-01-25 | Unstop |
+| [HackSync 2027 -24 hour hackathon](https://unstop.com/hackathons/hacksync-2027-24-hour-hackathon-thadomal-sahani-engineering-college-1899209) | Thadomal Sahani Engineering college | India | 🏢 Onsite | — | 2027-01-15 | Unstop |
+| [Hack Your Campus 2027 | Startup Grind KIIT](https://unstop.com/competitions/hack-your-campus-2027-startup-grind-kiit-kalinga-institute-of-industrial-technology-kiit-bhubaneswar-1902796) | Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar | India | 🏢 Onsite | — | 2027-01-12 | Unstop |
+| [Due Diligence - Mergers & Acquisition | PERPLEXD 2027 | Symbiosis School of Economics](https://unstop.com/competitions/due-diligence-mergers-acquisition-perplexd-2027-symbiosis-school-of-economics-perplexd-2027-symbiosis-schoo-1883277) | Symbiosis School Of Economics | India | 🏢 Onsite | — | 2027-01-14 | Unstop |
+| [ARONEX 1.0 – 24 Hours National Level Hackathon](https://unstop.com/hackathons/aronex-10-24-hours-national-level-hackathon-sharadchandra-pawar-colloge-of-engineering-dumbareadi-1876231) | Sharadchandra Pawar Colloge of Engineering Dumbareadi | India | 🏢 Onsite | — | 2027-01-15 | Unstop |
 | [Cyber Security with AI – Free Demo | Ethical Hacking & Security Training](https://unstop.com/workshops-webinars/cyber-security-with-ai-free-demo-ethical-hacking-security-training-quality-thought-infosystem-1897039) | Quality Thought infosystem | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
 | [DevSprint India Hackathon](https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905) | DevHarbour | India | 🏢 Onsite | — | 2027-02-07 | Unstop |
 | [Cyber Threat Intelligence Challenge 2027 – Doomsday Edition](https://unstop.com/quiz/cyber-threat-intelligence-challenge-2027-doomsday-edition-upleague-1893951) | UpLeague | India | 🏢 Onsite | — | 2027-01-17 | Unstop |
@@ -103,11 +108,6 @@
 | [LOOP 2.0 - National Level Hackathon](https://unstop.com/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859) | Bharati Vidyapeeth College of Engineering (BVCOE), Navi Mumbai | India | 🏢 Onsite | — | 2027-03-13 | Unstop |
 | [Showdownn](https://unstop.com/hackathons/showdownn-mukti-nit-durgapur-1865347) | National Institute of Technology (NIT), Durgapur | India | 🏢 Onsite | — | 2027-01-21 | Unstop |
 | [AI QuizStorm - India’s Biggest Quiz Event](https://unstop.com/quiz/ai-quizstorm-origin-point-1861257) | Origin Point | India | 🏢 Onsite | — | 2027-01-06 | Unstop |
-| [cHRackdown - Challenge the Norm. Crack the Code](https://unstop.com/competitions/crp-chrackdown-challenge-the-norm-crack-the-code-webiz-2027-prin-ln-welingkar-institute-of-management-developme-1851733) | Prin. L.N. Welingkar Institute of Management Development and Research, Bengaluru | India | 🏢 Onsite | — | 2027-02-12 | Unstop |
-| [Call for Research Papers | National Seminar on Viksit Bharat 2047](https://unstop.com/conferences/call-for-research-papers-national-seminar-on-viksit-bharat-2047-viksit-bharat-committee-cvs-1861521) | Viksit Bharat Committee, CVS | India | 🏢 Onsite | — | 2027-01-28 | Unstop |
-| [Stratagem 2026 - 27](https://unstop.com/competitions/stratagem-2026-27-fore-school-of-management-new-delhi-1851396) | FORE School of Management (FSM), New Delhi | India | 🏢 Onsite | — | 2027-01-01 | Unstop |
-| [Autonomous Control through Reinforcement Learning Workshop](https://unstop.com/workshops-webinars/autonomous-control-through-reinforcement-learning-workshop-indian-institute-of-space-science-and-tech-1826278) | Indian Institute of Space Science and Technology (IIST), Kerala | India | 🏢 Onsite | — | 2027-01-09 | Unstop |
-| [Hack On-Line](https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718) | Hack On-Line | India | 🏢 Onsite | — | 2027-02-28 | Unstop |
 
 ## Recently Expired
 

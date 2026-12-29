@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Barrie, ON, Canada, Remote in USA, McKinney, TX, Indianapolis, IN, Arlington, VA
+- **Locations:** Andover, MA, Indianapolis, IN, Huntsville, AL, Goleta, CA, Remote in USA
 
 ## Current Opportunities
 

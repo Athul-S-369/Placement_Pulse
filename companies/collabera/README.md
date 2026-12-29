@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Madison, WI, Waukegan, IL, Calgary, AB, Canada, Salt Lake City, UT, Princeton, NJ
+- **Locations:** Salt Lake City, UT, Waukegan, IL, Alameda, CA, Radcliff, KY, Princeton, NJ
 
 ## Current Opportunities
 

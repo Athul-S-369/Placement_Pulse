@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** London, UK, Bellevue, WA, Palo Alto, CA, Remote / Various, LA
+- **Locations:** Remote / Various, LA, London, UK, Palo Alto, CA, Bellevue, WA
 
 ## Current Opportunities
 
