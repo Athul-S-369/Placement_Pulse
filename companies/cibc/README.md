@@ -1,11 +1,11 @@
 # 🏢 CIBC
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-28*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-29*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Toronto, ON, Canada, Montreal, QC, Canada, London, UK
+- **Categories:** Fresher Job, Internship
+- **Locations:** Montreal, QC, Canada, Toronto, ON, Canada, London, UK
 
 ## Current Opportunities
 

@@ -1,8 +1,8 @@
 # 🏆 Hackathon
 
-**183 active** | **811 expired** | **994 total**
+**182 active** | **812 expired** | **994 total**
 
-*Last updated: 2026-12-28*
+*Last updated: 2026-12-29*
 
 ## Active Opportunities
 
@@ -104,15 +104,16 @@
 | [Call for Research Papers | National Seminar on Viksit Bharat 2047](https://unstop.com/conferences/call-for-research-papers-national-seminar-on-viksit-bharat-2047-viksit-bharat-committee-cvs-1861521) | Viksit Bharat Committee, CVS | India | 🏢 Onsite | — | 2027-01-28 | Unstop |
 | [Stratagem 2026 - 27](https://unstop.com/competitions/stratagem-2026-27-fore-school-of-management-new-delhi-1851396) | FORE School of Management (FSM), New Delhi | India | 🏢 Onsite | — | 2027-01-01 | Unstop |
 | [Autonomous Control through Reinforcement Learning Workshop](https://unstop.com/workshops-webinars/autonomous-control-through-reinforcement-learning-workshop-indian-institute-of-space-science-and-tech-1826278) | Indian Institute of Space Science and Technology (IIST), Kerala | India | 🏢 Onsite | — | 2027-01-09 | Unstop |
-| [Baloon National Hackathon 2.0](https://unstop.com/hackathons/baloon-national-hackathon-20-baloon-1859127) | Baloon | India | 🏢 Onsite | — | 2026-12-28 | Unstop |
 | [Hack On-Line](https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718) | Hack On-Line | India | 🏢 Onsite | — | 2027-02-28 | Unstop |
 | [International Seminar - Dr. Shyama Prasad Mukherjee: Life, Social Philosophy, and Linguistic Thought](https://unstop.com/conferences/international-seminar-dr-shyama-prasad-mukherjee-life-social-philosophy-and-linguistic-thought-jesus-and-mar-1858991) | Jesus and Mary College | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [First Orbit — Build using Kepler](https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637) | AI Charge labs | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
+| [Earn Your First Income Challenge Wave 02](https://unstop.com/competitions/earn-your-first-income-challenge-wave-02-polygnan-foundation-1856255) | Polygnan Foundation | India | 🏢 Onsite | — | 2027-01-20 | Unstop |
 
 ## Recently Expired
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Baloon National Hackathon 2.0](https://unstop.com/hackathons/baloon-national-hackathon-20-baloon-1859127) | Baloon | India | 🏢 Onsite | — | 2026-12-28 | Unstop |
 | [CyberQuest](https://unstop.com/quiz/cyberquest-cyberethic-1772916) | CyberEthic | India | 🏢 Onsite | — | 2026-12-27 | Unstop |
 | [Case Quest](https://unstop.com/competitions/case-quest-cracknontech-1861184) | CracknonTech | India | 🏢 Onsite | — | 2026-12-27 | Unstop |
 | [Mobile App Club Powered By ISTE - Neural Drift '26](https://unstop.com/quiz/mobile-app-club-powered-by-iste-neural-drift-26-mkumarasamy-college-of-engineering-mkce-karur-tamil-nadu-1828461) | M.Kumarasamy College of Engineering (MKCE), Karur, Tamil Nadu | India | 🏢 Onsite | — | 2026-12-26 | Unstop |
@@ -132,4 +133,3 @@
 | [Cloud Essentials & Digital Transformation](https://unstop.com/quiz/cloud-essentials-digital-transformation-aditya-university-surampalam-1830335) | Aditya university surampalam | India | 🏢 Onsite | — | 2026-12-23 | Unstop |
 | [Hackathon/Codechallenges](https://unstop.com/hackathons/hackathoncodechallenges-axis-institute-of-technology-and-management-1850693) | Axis Institute of Technology and Management | India | 🏢 Onsite | — | 2026-12-23 | Unstop |
 | [Cyberspark 2026 – Innovation & Project Presentation](https://unstop.com/competitions/cyberspark-2026-innovation-project-presentation-sri-venkateswara-college-of-engineering-1872300) | Sri Venkateswara College of Engineering | India | 🏢 Onsite | — | 2026-12-23 | Unstop |
-| [HackTheData](https://unstop.com/hackathons/hackthedata-neta-ji-shuabsh-university-of-technology-1864183) | Neta ji shuabsh university of technology | India | 🏢 Onsite | — | 2026-12-22 | Unstop |

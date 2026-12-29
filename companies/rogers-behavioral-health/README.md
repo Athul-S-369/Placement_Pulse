@@ -1,11 +1,11 @@
 # 🏢 Rogers Behavioral Health
 
-**5 active opportunities** | **5 total tracked** | *Last updated: 2026-12-28*
+**5 active opportunities** | **5 total tracked** | *Last updated: 2026-12-29*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** St Paul, MN, Woodbury, MN, Madison, WI, Atlanta, GA, Morton Grove, IL, Brown Deer, WI
+- **Locations:** Brown Deer, WI, Madison, WI, Atlanta, GA, Morton Grove, IL, St Paul, MN, Woodbury, MN
 
 ## Current Opportunities
 

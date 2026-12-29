@@ -1,11 +1,11 @@
 # 🏢 John Deere
 
-**7 active opportunities** | **7 total tracked** | *Last updated: 2026-12-28*
+**7 active opportunities** | **7 total tracked** | *Last updated: 2026-12-29*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Waterloo, IA, Davenport, IA, Urbana, IL, Sioux Falls, SD, Grimes, IA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Waterloo, IA, Grimes, IA, Urbana, IL, Grimes, IA, Davenport, IA, Davenport, IA
 
 ## Current Opportunities
 

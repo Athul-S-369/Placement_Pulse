@@ -1,11 +1,11 @@
 # 🏢 Tencent
 
-**5 active opportunities** | **5 total tracked** | *Last updated: 2026-12-28*
+**5 active opportunities** | **5 total tracked** | *Last updated: 2026-12-29*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Remote / Various, London, UK, Bellevue, WA, LA, Palo Alto, CA
+- **Locations:** London, UK, Palo Alto, CA, Bellevue, WA, Remote / Various, LA
 
 ## Current Opportunities
 
