@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Remote in USA, Remote in USA, Fort Worth, TX
+- **Locations:** Remote in USA, Fort Worth, TX, Remote in USA
 
 ## Current Opportunities
 

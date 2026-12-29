@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Hickory, NC, Boston, MA, Elmira, NY, Santa Clara, CA, Exton, PA
+- **Locations:** Hickory, NC, Milwaukee, WI, Westborough, MA, Cherry Hills Village, CO, North Haven, CT
 
 ## Current Opportunities
 

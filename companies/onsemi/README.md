@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Fairview, OR, Wappingers Falls, NY, Scottsdale, AZ, Allen, TX, San Jose, CA
+- **Locations:** San Jose, CA, Scottsdale, AZ, Wappingers Falls, NY, Fairview, OR, Allen, TX
 
 ## Current Opportunities
 

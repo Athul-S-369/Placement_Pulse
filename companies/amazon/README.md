@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Hackathon, Internship
-- **Locations:** London, UK, Seattle, WA, London, UK, Edinburgh, UK, Cambridge, UK, Bellevue, WA, Indianapolis, IN, Hyderabad, Telangana, India
+- **Categories:** Hackathon, Fresher Job, Internship
+- **Locations:** Palo Alto, CA, Boston, MA, Seattle, WA, Santa Clara, CA, Arlington, VA, NYC, Bellevue, WA, San Diego, CA, Seattle, WA, Wakefield, MA, Westborough, MA, Sunnyvale, CA, India, London, UK, Edinburgh, UK, Cambridge, UK
 
 ## Current Opportunities
 

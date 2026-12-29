@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Remote / Various, London, UK, Ardmore, PA
+- **Locations:** Ardmore, PA, London, UK, Remote / Various
 
 ## Current Opportunities
 

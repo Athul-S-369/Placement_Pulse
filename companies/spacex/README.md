@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Remote in UK, Bothell, WA, Palo Alto, CA, Texas, Sunnyvale, CA
+- **Locations:** Remote in USA, Sunnyvale, CA, Bothell, WA, Palo Alto, CA, Bastrop, TX
 
 ## Current Opportunities
 

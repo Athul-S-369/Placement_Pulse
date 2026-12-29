@@ -1,6 +1,6 @@
 # 🎓 Internship
 
-**993 active** | **0 expired** | **993 total**
+**994 active** | **0 expired** | **994 total**
 
 *Last updated: 2026-12-29*
 
@@ -10,6 +10,7 @@
 |------|---------|----------|------|----------------|----------|--------|
 | [Software Application Developer Intern](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002570) | Trinzic | Remote in USA, Silver Spring, MD | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Computational Research & Autonomous Systems Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845) | Mobius Logic | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
+| [Upstream Intern - Impact](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Upstream--IMPACT-_333563-1) | S&P Global | Houston, TX, Washington, DC, Gurugram, Haryana, India, Spain, United Kingdom, Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia | 🏢 Onsite | — | — | SimplifyJobs / PittCSC |
 | [Software Engineer Intern](https://www.mechanize.work/apply/software-engineer/?role=intern) | Mechanize | Remote / Various | 🌐 Remote | — | — | SimplifyJobs GitHub |
 | [AI Engineering Intern](https://myjobs.adp.com/constelliscareers/cx/job-details?reqId=5001225003506) | Constellis | Remote in USA, Herndon, VA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [BIM & VDC AI Automation Intern](https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009) | Endeavour | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
@@ -107,4 +108,3 @@
 | [Aerodynamics AI Industrial Placement Intern](https://apply.workable.com/cadillacf1team/j/7995A5E448/apply) | Cadillac Formula 1 Team | Indianapolis, IN | 🏢 Onsite | — | — | SimplifyJobs / PittCSC |
 | [Mixed Signal Designer Intern](https://ciena.wd5.myworkdayjobs.com/Careers/job/Remote-Canada/Mixed-Signal-Designer-Intern_R031989) | Ciena | Remote in Canada | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
 | [Customer Experience & Analytics Intern - Undergraduate](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040169) | Molina Healthcare | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |
-| [Data Analytics Research Assistant Intern - Data Analytics and Reporting - Spring Research Assistant](https://job-boards.greenhouse.io/tpgcareers/jobs/8034245003) | TPG | Remote in USA | 🌐 Remote | — | — | SimplifyJobs / PittCSC |

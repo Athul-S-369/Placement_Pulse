@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**182 active** | **812 expired** | **994 total**
+**185 active** | **812 expired** | **997 total**
 
 *Last updated: 2026-12-29*
 
@@ -8,6 +8,9 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Free GenAI Masterclass 2027 – Explore Generative AI & AI Tools](https://unstop.com/workshops-webinars/free-genai-masterclass-2027-explore-generative-ai-ai-tools-netcradus-private-limited-1900914) | Netcradus Private Limited | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
+| [DEVWARS](https://unstop.com/hackathons/devwars-google-developer-groups-sui-1899284) | Google Developer Groups - SUI | India | 🏢 Onsite | — | 2027-01-18 | Unstop |
+| [Finance Research & Capital Markets](https://unstop.com/workshops-webinars/finance-research-capital-markets-the-capital-school-1900600) | The Capital School | India | 🏢 Onsite | — | 2027-01-12 | Unstop |
 | [Cyber Security with AI – Free Demo | Ethical Hacking & Security Training](https://unstop.com/workshops-webinars/cyber-security-with-ai-free-demo-ethical-hacking-security-training-quality-thought-infosystem-1897039) | Quality Thought infosystem | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
 | [DevSprint India Hackathon](https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905) | DevHarbour | India | 🏢 Onsite | — | 2027-02-07 | Unstop |
 | [Cyber Threat Intelligence Challenge 2027 – Doomsday Edition](https://unstop.com/quiz/cyber-threat-intelligence-challenge-2027-doomsday-edition-upleague-1893951) | UpLeague | India | 🏢 Onsite | — | 2027-01-17 | Unstop |
@@ -105,9 +108,6 @@
 | [Stratagem 2026 - 27](https://unstop.com/competitions/stratagem-2026-27-fore-school-of-management-new-delhi-1851396) | FORE School of Management (FSM), New Delhi | India | 🏢 Onsite | — | 2027-01-01 | Unstop |
 | [Autonomous Control through Reinforcement Learning Workshop](https://unstop.com/workshops-webinars/autonomous-control-through-reinforcement-learning-workshop-indian-institute-of-space-science-and-tech-1826278) | Indian Institute of Space Science and Technology (IIST), Kerala | India | 🏢 Onsite | — | 2027-01-09 | Unstop |
 | [Hack On-Line](https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718) | Hack On-Line | India | 🏢 Onsite | — | 2027-02-28 | Unstop |
-| [International Seminar - Dr. Shyama Prasad Mukherjee: Life, Social Philosophy, and Linguistic Thought](https://unstop.com/conferences/international-seminar-dr-shyama-prasad-mukherjee-life-social-philosophy-and-linguistic-thought-jesus-and-mar-1858991) | Jesus and Mary College | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
-| [First Orbit — Build using Kepler](https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637) | AI Charge labs | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
-| [Earn Your First Income Challenge Wave 02](https://unstop.com/competitions/earn-your-first-income-challenge-wave-02-polygnan-foundation-1856255) | Polygnan Foundation | India | 🏢 Onsite | — | 2027-01-20 | Unstop |
 
 ## Recently Expired
 

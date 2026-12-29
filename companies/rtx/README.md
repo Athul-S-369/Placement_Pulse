@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Longueuil, QC, Canada, Fort Wayne, IN, Goleta, CA, Cedar Rapids, IA, Barrie, ON, Canada
+- **Locations:** Barrie, ON, Canada, Remote in USA, McKinney, TX, Indianapolis, IN, Arlington, VA
 
 ## Current Opportunities
 

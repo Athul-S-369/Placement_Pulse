@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** NYC, Remote / Various
+- **Locations:** Remote / Various, NYC
 
 ## Current Opportunities
 

@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** San Antonio, TX, Jefferson City, MO, Traverse City, MI, El Segundo, CA, Southfield, MI
+- **Locations:** Alexandria, VA, Baltimore, MD, El Segundo, CA, San Antonio, TX, Chicago, IL
 
 ## Current Opportunities
 

@@ -1,6 +1,6 @@
 # 💼 Fresher Job
 
-**1556 active** | **0 expired** | **1556 total**
+**1557 active** | **0 expired** | **1557 total**
 
 *Last updated: 2026-12-29*
 
@@ -9,6 +9,7 @@
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
 | [Postdoctoral Research Fellow - Applied Biostatistics, Clinical Trial Simulation](https://jobs.boehringer-ingelheim.com/job/Ridgefield,-CT-Post-Doctoral-Medical-Fellow-Applied-Biostatistics,-Clinical-Trial-Simulation-Unit/1372307233/?ats=successfactors) | Boehringer Ingelheim | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
+| [Associate Application Developer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=58714) | Infinite Computer Solutions | Indiana | 🏢 Onsite | — | — | SimplifyJobs New Grad |
 | [Audio Preference Evaluation Annotator - Swedish](https://e2finc.clearcompany.com/careers/jobs/155f1a02-a6fd-959d-fb17-002d9bf22737/apply) | e2f | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Business Intelligence Analyst - Real Estate](https://jobs.dayforcehcm.com/en-US/ccertified/CANDIDATEPORTAL/jobs/1210) | Career Certified | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Egocentric Video Data Contributor](https://ats.rippling.com/perle/jobs/52a3f5ca-3d2e-41ef-b407-9fdd16015f2c) | Perle | Remote in USA, Remote in Peru, Remote in Colombia, Remote in Argentina, Remote in Canada, Remote in Brazil | 🌐 Remote | — | — | SimplifyJobs New Grad |
@@ -107,4 +108,3 @@
 | [AI Product Associate Analyst - Early Talent](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/Illinois---Chicago/AI-Product-Associate-Analyst--Early-Talent_JR367622-1) | Salesforce | Indianapolis, IN, Chicago, IL | 🏢 Onsite | — | — | SimplifyJobs New Grad |
 | [Data Science Extern](https://job-boards.greenhouse.io/betterhelpcom/jobs/5439919008) | BetterHelp | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Research Staff - Adversarial Intelligence](https://jobs.ashbyhq.com/horizon3ai/6134d6f9-4b78-47e9-a57a-93636bc4b666/application?embed=true) | Horizon3.ai | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
-| [Data Validation Specialist](https://amerch.wd1.myworkdayjobs.com/amerchcareers/job/AMERCH-Remote-Workers/Data-Validation-Specialist_R0078210-1) | Anderson Merchandisers | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |

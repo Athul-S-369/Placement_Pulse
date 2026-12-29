@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** California, London, UK, SF, Seattle, WA, Cupertino, CA
+- **Locations:** San Jose, CA, SF, London, UK, Seattle, WA, San Diego, CA
 
 ## Current Opportunities
 
