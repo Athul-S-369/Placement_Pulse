@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Remote / Various, Remote in USA, Remote in USA, Redmond, WA
+- **Locations:** Remote in USA, Remote in USA, Redmond, WA, Remote / Various
 
 ## Current Opportunities
 

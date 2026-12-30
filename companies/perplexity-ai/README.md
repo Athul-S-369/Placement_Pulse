@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Remote / Various, Washington, DC, SF, London, UK
+- **Locations:** Washington, DC, SF, Remote / Various, London, UK
 
 ## Current Opportunities
 

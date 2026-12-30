@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Student Ambassador, Internship, Fresher Job
-- **Locations:** Redmond, WA, NYC, Kitsap County, WA, Redmond, WA, Cambridge, MA, NYC, Vancouver, BC, Canada, India (Campus)
+- **Categories:** Internship, Student Ambassador, Fresher Job
+- **Locations:** NYC, Cambridge, MA, Kitsap County, WA, Redmond, WA, Redmond, WA, Cambridge, MA, NYC, Kitsap County, WA, Redmond, WA
 
 ## Current Opportunities
 

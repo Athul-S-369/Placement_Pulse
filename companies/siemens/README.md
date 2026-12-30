@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Remote in USA, Remote in USA, Princeton, NJ
+- **Locations:** Remote in USA, Princeton, NJ, Remote in USA
 
 ## Current Opportunities
 

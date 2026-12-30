@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Goleta, CA, Longueuil, QC, Canada, Fort Wayne, IN, Huntsville, AL, McKinney, TX
+- **Locations:** McKinney, TX, Remote in USA, Richardson, TX, Fort Wayne, IN, Andover, MA, Remote in USA
 
 ## Current Opportunities
 

@@ -106812,5 +106812,36 @@
     "verification_status": "unverified",
     "is_duplicate": false,
     "duplicate_of": ""
+  },
+  {
+    "id": "319649b31bf2f07f",
+    "title": "AWT Pitch & Build 2027: Free Online Startup Pitch Competition",
+    "company": "Angadi World Technologies Private Limited",
+    "company_slug": "angadi-world-technologies-private-limited",
+    "category": "hackathon",
+    "domain_tags": [],
+    "tags": [],
+    "location": "India",
+    "work_mode": "onsite",
+    "is_india": true,
+    "apply_link": "https://unstop.com/competitions/awt-pitch-build-2027-free-online-startup-pitch-competition-angadi-world-technologies-private-limited-1903930",
+    "source_url": "https://unstop.com",
+    "source_name": "Unstop",
+    "date_found": "2026-12-30",
+    "date_posted": "",
+    "deadline": "2027-01-15",
+    "last_checked": "2026-12-30",
+    "batch_eligible": [
+      "2027"
+    ],
+    "experience_required": "0",
+    "skills_required": [],
+    "salary": "",
+    "stipend": "",
+    "description": "",
+    "responsibilities": [],
+    "verification_status": "unverified",
+    "is_duplicate": false,
+    "duplicate_of": ""
   }
 ]

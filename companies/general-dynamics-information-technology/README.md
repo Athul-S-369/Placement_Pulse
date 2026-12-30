@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Seattle, WA, Florida, Shreveport, LA, Annapolis Junction, MD, Remote in USA
+- **Locations:** Remote in USA, Florida, Annapolis Junction, MD, Shreveport, LA, Seattle, WA
 
 ## Current Opportunities
 

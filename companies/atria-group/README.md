@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Alpharetta, GA, Thousand Oaks, CA, Broomfield, CO, Hartford, CT, Chicago, IL
+- **Locations:** NYC, Plainview, NY, Novato, CA, St. Louis, MO, Dallas, TX
 
 ## Current Opportunities
 

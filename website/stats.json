@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30T16:27:47.084057Z",
+  "generated_at": "2026-12-30T22:23:26.900466Z",
   "date": "2026-12-30",
-  "total": 3566,
-  "active": 2746,
-  "new_today": 213,
-  "companies": 2768,
+  "total": 3567,
+  "active": 2747,
+  "new_today": 210,
+  "companies": 2769,
   "categories": {
     "fresher-job": 1557,
     "internship": 995,
-    "hackathon": 1008,
+    "hackathon": 1009,
     "open-source-program": 2,
     "fellowship": 2,
     "student-ambassador": 2
@@ -110,6 +110,6 @@
   },
   "work_modes": {
     "remote": 759,
-    "onsite": 2807
+    "onsite": 2808
   }
 }

@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** California City, CA, Chicago, IL, El Segundo, CA, St. Louis, MO, Dublin, OH
+- **Locations:** California City, CA, Rochester, MI, Baltimore, MD, Chicago, IL, Manassas, VA
 
 ## Current Opportunities
 

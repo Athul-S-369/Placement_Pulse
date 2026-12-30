@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Morrisville, NC, San Diego, CA, London, UK, Cambridge, MA, Cupertino, CA
+- **Locations:** Lafayette, KS, United States, London, UK, Cambridge, UK, Welwyn Garden City, UK, San Diego, CA, California
 
 ## Current Opportunities
 

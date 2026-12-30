@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Elmira, NY, Milwaukee, WI, Cambridge, MA, Ambler, PA, Boston, MA
+- **Locations:** Hickory, NC, Milwaukee, WI, Ambler, PA, Westborough, MA, Boston, MA
 
 ## Current Opportunities
 
