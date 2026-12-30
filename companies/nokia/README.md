@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Jackson Township, NJ, Sunnyvale, CA, Naperville, IL, Vancouver, BC, Canada, NYC, Sunnyvale, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** NYC, Sunnyvale, CA, Naperville, IL, Long Island City, Queens, NY, Vancouver, BC, Canada, Naperville, IL, Dallas, TX
 
 ## Current Opportunities
 

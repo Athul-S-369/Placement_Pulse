@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Thousand Oaks, CA, St. Louis, MO, Broomfield, CO, Sunnyvale, CA, Novato, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Alpharetta, GA, Thousand Oaks, CA, Broomfield, CO, Hartford, CT, Chicago, IL
 
 ## Current Opportunities
 

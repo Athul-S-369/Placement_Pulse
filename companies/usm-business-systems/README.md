@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** St. Louis, MO, Chantilly, VA, Bloomington, MN, San Antonio, TX, Chicago, IL
+- **Categories:** Internship, Fresher Job
+- **Locations:** California City, CA, Chicago, IL, El Segundo, CA, St. Louis, MO, Dublin, OH
 
 ## Current Opportunities
 

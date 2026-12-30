@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Santa Clara, CA, Gloucester, UK, Beaverton, OR, SF, San Diego, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Morrisville, NC, San Diego, CA, London, UK, Cambridge, MA, Cupertino, CA
 
 ## Current Opportunities
 

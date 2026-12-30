@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**186 active** | **819 expired** | **1005 total**
+**189 active** | **819 expired** | **1008 total**
 
 *Last updated: 2026-12-30*
 
@@ -9,6 +9,9 @@
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
 | [Fiesta'27 - International Project Presentation Event](https://unstop.com/competitions/fiesta27-international-project-presentation-event-kongu-engineering-college-1846165) | Kongu Engineering college | India | 🏢 Onsite | — | 2027-01-19 | Unstop |
+| [AndroForge '27](https://unstop.com/hackathons/androforge-27-andropedia-community-srmistrmp-1882664) | Andropedia Community - SRMIST.RMP | India | 🏢 Onsite | — | 2027-01-09 | Unstop |
+| [Conclave: The Economics Debate Competition](https://unstop.com/competitions/conclave-the-economics-debate-competition-evoke-2027-nmims-bangalore-1883723) | NMIMS Bangalore | India | 🏢 Onsite | — | 2027-01-09 | Unstop |
+| [Campus Nation – National AI & Tech Quiz 2027](https://unstop.com/quiz/campus-nation-national-ai-tech-quiz-2027-ies-college-of-technology-iesct-bhopal-1903578) | IES College of Technology (IESCT), Bhopal | India | 🏢 Onsite | — | 2027-01-15 | Unstop |
 | [Free GenAI Masterclass 2027 – Explore Generative AI & AI Tools](https://unstop.com/workshops-webinars/free-genai-masterclass-2027-explore-generative-ai-ai-tools-netcradus-private-limited-1900914) | Netcradus Private Limited | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [DEVWARS](https://unstop.com/hackathons/devwars-google-developer-groups-sui-1899284) | Google Developer Groups - SUI | India | 🏢 Onsite | — | 2027-01-18 | Unstop |
 | [Finance Research & Capital Markets](https://unstop.com/workshops-webinars/finance-research-capital-markets-the-capital-school-1900600) | The Capital School | India | 🏢 Onsite | — | 2027-01-12 | Unstop |
@@ -105,9 +108,6 @@
 | [𝐔𝐋𝐓𝐈𝐌𝐀𝐓𝐄 𝐗:-𝐈𝐃𝐄𝐀𝐓𝐇𝐎𝐍 [𝐃𝐄𝐋𝐇𝐈 𝐄𝐃𝐈𝐓𝐈𝐎𝐍]](https://unstop.com/hackathons/-swastik-community-1863433) | Swastik Community | India | 🏢 Onsite | — | 2027-05-15 | Unstop |
 | [Maharashtra Student Innovation Hackathon 2027](https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838) | Acharya Shrimannarayan Polytechnic, Pipri meghe ,Wardha | India | 🏢 Onsite | — | 2027-01-20 | Unstop |
 | [LOOP 2.0 - National Level Hackathon](https://unstop.com/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859) | Bharati Vidyapeeth College of Engineering (BVCOE), Navi Mumbai | India | 🏢 Onsite | — | 2027-03-13 | Unstop |
-| [Showdownn](https://unstop.com/hackathons/showdownn-mukti-nit-durgapur-1865347) | National Institute of Technology (NIT), Durgapur | India | 🏢 Onsite | — | 2027-01-21 | Unstop |
-| [AI QuizStorm - India’s Biggest Quiz Event](https://unstop.com/quiz/ai-quizstorm-origin-point-1861257) | Origin Point | India | 🏢 Onsite | — | 2027-01-06 | Unstop |
-| [cHRackdown - Challenge the Norm. Crack the Code](https://unstop.com/competitions/crp-chrackdown-challenge-the-norm-crack-the-code-webiz-2027-prin-ln-welingkar-institute-of-management-developme-1851733) | Prin. L.N. Welingkar Institute of Management Development and Research, Bengaluru | India | 🏢 Onsite | — | 2027-02-12 | Unstop |
 
 ## Recently Expired
 

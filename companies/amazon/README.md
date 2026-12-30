@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship, Hackathon
-- **Locations:** Seattle, WA, Wakefield, MA, Westborough, MA, Bellevue, WA, Sunnyvale, CA, London, UK, Edinburgh, UK, Cambridge, UK, Seattle, WA
+- **Categories:** Internship, Fresher Job, Hackathon
+- **Locations:** Seattle, WA, SF, Tempe, AZ, London, UK, Winnipeg, MB, Canada, Toronto, ON, Canada, Victoria, BC, Canada, Calgary, AB, Canada, Ottawa, ON, Canada, Vancouver, BC, Canada, Seattle, WA
 
 ## Current Opportunities
 

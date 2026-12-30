@@ -6,9 +6,9 @@
 
 **India's open-source aggregator for software internships, fresher jobs,<br>hackathons, fellowships, and placement opportunities.**
 
-[![Opportunities](https://img.shields.io/badge/Opportunities-3563-0d1117?style=flat-square&labelColor=0d1117&color=c9a84c)](#active-opportunities)
-[![Active](https://img.shields.io/badge/Active-2743-0d1117?style=flat-square&labelColor=0d1117&color=10b981)](#active-opportunities)
-[![Companies](https://img.shields.io/badge/Companies-2765-0d1117?style=flat-square&labelColor=0d1117&color=3b82f6)](#companies)
+[![Opportunities](https://img.shields.io/badge/Opportunities-3566-0d1117?style=flat-square&labelColor=0d1117&color=c9a84c)](#active-opportunities)
+[![Active](https://img.shields.io/badge/Active-2746-0d1117?style=flat-square&labelColor=0d1117&color=10b981)](#active-opportunities)
+[![Companies](https://img.shields.io/badge/Companies-2768-0d1117?style=flat-square&labelColor=0d1117&color=3b82f6)](#companies)
 [![India Only](https://img.shields.io/badge/India-Only-0d1117?style=flat-square&labelColor=FF9933&color=138808)](#)
 [![Updated](https://img.shields.io/badge/Updated-Dec%2030%202026-0d1117?style=flat-square&labelColor=0d1117&color=64748b)](#)
 
@@ -37,15 +37,16 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 
 ## Latest Run
 
-**December 30, 2026** &nbsp;—&nbsp; **101** Fresher Job &nbsp;·&nbsp; **96** Internship &nbsp;·&nbsp; **9** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
+**December 30, 2026** &nbsp;—&nbsp; **102** Fresher Job &nbsp;·&nbsp; **96** Internship &nbsp;·&nbsp; **9** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
 
-**212 opportunities** added or updated in the latest run (December 30, 2026).
+**213 opportunities** added or updated in the latest run (December 30, 2026).
 
 | Role | Company | Location | Category | Mode | Deadline |
 |------|---------|----------|----------|------|----------|
 | [MLH Fellowship](https://fellowship.mlh.io/) | MLH | Remote | Fellowship | Remote | — |
 | [Outreachy Internship](https://www.outreachy.org/apply/) | Outreachy | Remote | Fellowship | Remote | — |
 | [Data Conversion Analyst](https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Remote-United-States/Data-Conversion-Analyst_REQ-1696) | ABC Fitness | Remote in USA | Fresher Job | Remote | — |
+| [Business Insights Assistant – Entry Level - Start Your Caree...](https://aoglobelifebrittmarieyarian.applytojob.com/apply/3xbEH2HrCY/---------------------------------Remote-Business-Insights-Assistant-Entry-Level-Start-Your-Career) | AO Globe Life | Remote in USA | Fresher Job | Remote | — |
 | [Java Developer – Intermediate & Senior - Junior](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4562092) | AVUM | Remote in USA | Fresher Job | Remote | — |
 | [Analyst – Early Career - Full Stack](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | Affirm | SF, Remote in USA, NYC | Fresher Job | Remote | — |
 | [Software Engineer 1 - Backend](https://job-boards.greenhouse.io/affirm/jobs/8222697003) | Affirm | Remote in USA | Fresher Job | Remote | — |
@@ -135,6 +136,7 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Web Developer 1 or 2](https://recruiting.ultipro.com/USA1002USAL/JobBoard/003df104-d0d0-4233-8068-07ba35aacc79/OpportunityDetail?opportunityId=1699a66a-9f61-40ed-9973-aa7b91dd0306) | USAble Life | Remote in USA | Fresher Job | Remote | — |
 | [Applications Development Associate](https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/IN---TDC-1-IN110/Applications-Devt-Associate_R25029948) | United Parcel Service (UPS) | Indiana | Fresher Job | Onsite | — |
 | [Embedded Firmware Engineer](https://karman.applytojob.com/apply/ZATv9CJjd9/Embedded-Firmware-Engineer) | Utilidata | Remote in USA | Fresher Job | Remote | — |
+| [Flexport (YC W14) Is Hiring in Indonesia, India, and Thailan...](https://www.flexport.com/company/careers/) | Various | India | Fresher Job | Onsite | — |
 | [Full Stack Developer](https://varsitybrands.wd503.myworkdayjobs.com/externalcareersite/job/Full-Stack-Developer_JR114516) | Varsity Brands | Farmers Branch, TX, India | Fresher Job | Onsite | — |
 | [IT Software Engineer](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659) | Vermeer | Remote in USA | Fresher Job | Remote | — |
 | [Development Engineer - Software Engineering/AI Track](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Indianapolis-IN-USA/Early-Careers-Rotational-Program-Development-Engineer---Software-Engineering-AI-Track_260004983-1) | Viavi Solutions | Indianapolis, IN | Fresher Job | Onsite | — |
@@ -142,19 +144,18 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Generalist](https://apply.workable.com/weekday-1/j/8D6DC42757/apply) | Weekday AI | Remote in USA | Fresher Job | Remote | — |
 | [Maps Personalization Relevance Rater - English](https://jobs.lever.co/weloglobal/7b07afde-d586-4945-9ef8-b41ca36a739b/apply) | Welo Global | Remote in Canada | Fresher Job | Remote | — |
 | [AI Field Developer](https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae) | WhiteMatter | Remote in USA | Fresher Job | Remote | — |
-| [Audio Preference Evaluation Annotator - Swedish](https://e2finc.clearcompany.com/careers/jobs/155f1a02-a6fd-959d-fb17-002d9bf22737/apply) | e2f | Remote in USA | Fresher Job | Remote | — |
 | [Data Analyst](https://apply.workable.com/neurohire-dot-a-i/j/EFA503D5EE/apply) | neurohire.ai | Remote in USA | Fresher Job | Remote | — |
 | [Data Engineer](https://apply.workable.com/neurohire-dot-a-i/j/C81E83EEFA/apply) | neurohire.ai | Remote in Canada | Fresher Job | Remote | — |
 | [C++ Developer](https://job-boards.eu.greenhouse.io/thinkcellsoftware/jobs/4844280101) | think-cell | Remote in UK | Fresher Job | Remote | — |
+| [AndroForge '27](https://unstop.com/hackathons/androforge-27-andropedia-community-srmistrmp-1882664) | Andropedia Community - SRMIS | India | Hackathon | Onsite | 2027-01-09 |
 | [TECHNOVATION 2027 - Bug Hunt & Code Auditor](https://unstop.com/hackathons/technovation-2027-bug-hunt-code-auditor-career-point-cp-university-kota-1903120) | Career Point (CP) University | India | Hackathon | Onsite | 2027-01-08 |
 | [Hands-On Workshop with OpenAI Codex](https://unstop.com/workshops-webinars/hands-on-workshop-with-openai-codex-chandigarh-university-cu-ajitgarh-punjab-1903121) | Chandigarh University (CU),  | India | Hackathon | Onsite | 2027-01-07 |
-| [The Global Operator:Get your passport stamped](https://unstop.com/competitions/the-global-operatorget-your-passport-stamped-iim-sambalpur-1888406) | Indian Institute of Manageme | India | Hackathon | Onsite | 2027-01-22 |
+| [3-Day Experiential Learning](https://unstop.com/workshops-webinars/3-day-experiential-learning-e-summit27-dtu-new-delhi-1899431) | Delhi Technological Universi | India | Hackathon | Onsite | 2027-02-02 |
+| [Campus Nation – National AI & Tech Quiz 2027](https://unstop.com/quiz/campus-nation-national-ai-tech-quiz-2027-ies-college-of-technology-iesct-bhopal-1903578) | IES College of Technology (I | India | Hackathon | Onsite | 2027-01-15 |
 | [Waste to Wonders](https://unstop.com/competitions/waste-to-wonders-kaizen27-iit-delhi-1903042) | Indian Institute of Technolo | India | Hackathon | Onsite | 2027-01-17 |
 | [Greenko Firm Power Challenge](https://unstop.com/competitions/greenko-firm-power-challenge-elan-nvision-2027-iit-hyderabad-1895324) | Indian Institute of Technolo | India | Hackathon | Onsite | 2027-01-06 |
-| [DataVerse 2.0](https://unstop.com/hackathons/dataverse-20-kiet-deemed-to-univeristy-1875905) | KIET deemed to Univeristy | India | Hackathon | Onsite | 2027-01-24 |
-| [Fiesta'27 - International Project Presentation Event](https://unstop.com/competitions/fiesta27-international-project-presentation-event-kongu-engineering-college-1846165) | Kongu Engineering college | India | Hackathon | Onsite | 2027-01-19 |
 | [Beyond Boosting: Mastering Meta Ads for Lead Generation](https://unstop.com/workshops-webinars/beyond-boosting-mastering-meta-ads-for-lead-generation-markhub24-1903339) | MarkHub24 | India | Hackathon | Onsite | 2027-01-02 |
-| [TECHVYOM 2027 – Inter-College Software & Hardware Hackathon](https://unstop.com/events/techvyom-2027-inter-college-software-hardware-hackathon-rajasthan-college-of-engineering-for-women-rcew-rtu-jaipu-1902795) | Rajasthan College of Enginee | India | Hackathon | Onsite | 2027-01-31 |
+| [Conclave: The Economics Debate Competition](https://unstop.com/competitions/conclave-the-economics-debate-competition-evoke-2027-nmims-bangalore-1883723) | NMIMS Bangalore | India | Hackathon | Onsite | 2027-01-09 |
 | [Software Engineer Intern](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217) | Acuity Insurance | Remote in USA, Sheboygan, | Internship | Remote | — |
 | [Modelling Resident](https://jobs.ashbyhq.com/adaption/3acd56ba-3085-441e-ba75-e6252ce3d566/application) | Adaption Labs | Remote in USA | Internship | Remote | — |
 | [Careers at Adobe](https://careers.adobe.com/us/en/) | Adobe | India | Internship | Onsite | — |
@@ -261,12 +262,15 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 ## Active Opportunities
 
 The 50 most recently added active opportunities across all categories.
-[View all 3563 on the website.](https://athul-s-369.github.io/Placement_Pulse)
+[View all 3566 on the website.](https://athul-s-369.github.io/Placement_Pulse)
 
 | Role | Company | Location | Category | Mode | Deadline |
 |------|---------|----------|----------|------|----------|
 | [Enablement/Center of Excellence Intern](https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(DE-CoE)-CA-95054/62724844/?ats=successfactors) | Qualitest | Remote in USA | Internship | Remote | Open |
 | [Fiesta'27 - International Project Presentation Event](https://unstop.com/competitions/fiesta27-international-project-presentation-event-kongu-engineering-college-1846165) | Kongu Engineering college | India | Hackathon | Onsite | 2027-01-19 |
+| [AndroForge '27](https://unstop.com/hackathons/androforge-27-andropedia-community-srmistrmp-1882664) | Andropedia Community - SRMIS | India | Hackathon | Onsite | 2027-01-09 |
+| [Conclave: The Economics Debate Competition](https://unstop.com/competitions/conclave-the-economics-debate-competition-evoke-2027-nmims-bangalore-1883723) | NMIMS Bangalore | India | Hackathon | Onsite | 2027-01-09 |
+| [Campus Nation – National AI & Tech Quiz 2027](https://unstop.com/quiz/campus-nation-national-ai-tech-quiz-2027-ies-college-of-technology-iesct-bhopal-1903578) | IES College of Technology (I | India | Hackathon | Onsite | 2027-01-15 |
 | [Software Application Developer Intern](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002570) | Trinzic | Remote in USA, Silver Spr | Internship | Remote | Open |
 | [Computational Research & Autonomous Systems Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845) | Mobius Logic | Remote in USA | Internship | Remote | Open |
 | [Postdoctoral Research Fellow - Applied Biostatistics, Clinic...](https://jobs.boehringer-ingelheim.com/job/Ridgefield,-CT-Post-Doctoral-Medical-Fellow-Applied-Biostatistics,-Clinical-Trial-Simulation-Unit/1372307233/?ats=successfactors) | Boehringer Ingelheim | Remote in USA | Fresher Job | Remote | Open |
@@ -312,9 +316,6 @@ The 50 most recently added active opportunities across all categories.
 | [BRAIN RUSH](https://unstop.com/quiz/brain-rush-ergons-community-1892699) | Ergons community | India | Hackathon | Onsite | 2027-01-04 |
 | [CodeQuest](https://unstop.com/hackathons/codequest-anil-neerukonda-institute-of-technology-and-sciences-1892385) | Anil Neerukonda Institute of | India | Hackathon | Onsite | 2027-01-30 |
 | [YUVA Parliament](https://unstop.com/competitions/yuva-parliament-fore-pitchers-club-fore-school-of-management-fsm-new-delhi-1892652) | Fore Pitchers Club, FORE Sch | India | Hackathon | Onsite | 2027-01-09 |
-| [Engineer Intern](https://brim.clearcompany.com/careers/jobs/f0d50b5e-c9ac-6ea3-a8f6-d55672ec547c/apply) | Brim Financial | Remote in Canada | Internship | Remote | Open |
-| [IT Intern - Software Development](https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470) | Publishers Circulation Fulfi | Remote in USA | Internship | Remote | Open |
-| [Product Manager - Recruiting & Commercial Strategy](https://www.governmentjobs.com/careers/neogovpe/jobs/5565629-0) | NEOGOV | Remote in USA | Fresher Job | Remote | Open |
 
 ---
 
@@ -323,7 +324,7 @@ The 50 most recently added active opportunities across all categories.
 | Category | Total |
 |----------|-------|
 | [Fresher Job](categories/fresher-job/) | 1557 |
-| [Hackathon](categories/hackathon/) | 1005 |
+| [Hackathon](categories/hackathon/) | 1008 |
 | [Internship](categories/internship/) | 995 |
 | [Open Source Program](categories/open-source-program/) | 2 |
 | [Fellowship](categories/fellowship/) | 2 |
@@ -374,6 +375,6 @@ The 50 most recently added active opportunities across all categories.
 
 <sub>Open-source &nbsp;·&nbsp; No paid APIs &nbsp;·&nbsp; 100% free &nbsp;·&nbsp; Built for Indian students</sub>
 
-<sub>Last generated: 2026-12-30 07:04 UTC</sub>
+<sub>Last generated: 2026-12-30 16:27 UTC</sub>
 
 </div>

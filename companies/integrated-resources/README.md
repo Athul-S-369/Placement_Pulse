@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Santa Clara, CA, Hickory, NC, Birmingham, AL, Boston, MA, Milwaukee, WI
+- **Categories:** Internship, Fresher Job
+- **Locations:** Elmira, NY, Milwaukee, WI, Cambridge, MA, Ambler, PA, Boston, MA
 
 ## Current Opportunities
 
