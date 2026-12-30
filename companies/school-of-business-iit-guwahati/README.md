@@ -1,6 +1,6 @@
 # 🏢 School of Business, IIT Guwahati
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-29*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-30*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Thesis: The National Finance Quiz - Capital, Code, and Conviction](https://unstop.com/competitions/thesis-the-national-finance-quiz-capital-code-and-conviction-school-of-business-iit-guwahati-1888370) | School of Business, IIT Guwahati | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
 
 ## 📖 Interview Preparation
 

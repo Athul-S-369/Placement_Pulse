@@ -1,13 +1,14 @@
 # 🏆 Hackathon
 
-**192 active** | **812 expired** | **1004 total**
+**186 active** | **819 expired** | **1005 total**
 
-*Last updated: 2026-12-29*
+*Last updated: 2026-12-30*
 
 ## Active Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Fiesta'27 - International Project Presentation Event](https://unstop.com/competitions/fiesta27-international-project-presentation-event-kongu-engineering-college-1846165) | Kongu Engineering college | India | 🏢 Onsite | — | 2027-01-19 | Unstop |
 | [Free GenAI Masterclass 2027 – Explore Generative AI & AI Tools](https://unstop.com/workshops-webinars/free-genai-masterclass-2027-explore-generative-ai-ai-tools-netcradus-private-limited-1900914) | Netcradus Private Limited | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [DEVWARS](https://unstop.com/hackathons/devwars-google-developer-groups-sui-1899284) | Google Developer Groups - SUI | India | 🏢 Onsite | — | 2027-01-18 | Unstop |
 | [Finance Research & Capital Markets](https://unstop.com/workshops-webinars/finance-research-capital-markets-the-capital-school-1900600) | The Capital School | India | 🏢 Onsite | — | 2027-01-12 | Unstop |
@@ -49,7 +50,6 @@
 | [Beyond Tomorrow Summit Chapter 2](https://unstop.com/hackathons/beyond-tomorrow-summit-chapter-2-datanovathon-1874525) | DataNovathon | India | 🏢 Onsite | — | 2027-01-08 | Unstop |
 | [Frontend Debugging Quiz: Find the Cause of 3 UI Bugs](https://unstop.com/quiz/frontend-debugging-quiz-find-the-cause-of-3-ui-bugs-frontendatlas-1886480) | FrontendAtlas | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
 | [Nritya](https://unstop.com/events/nritya-iim-sambalpur-1888215) | Indian Institute of Management (IIM), Sambalpur | India | 🏢 Onsite | — | 2027-01-23 | Unstop |
-| [Thesis: The National Finance Quiz - Capital, Code, and Conviction](https://unstop.com/competitions/thesis-the-national-finance-quiz-capital-code-and-conviction-school-of-business-iit-guwahati-1888370) | School of Business, IIT Guwahati | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
 | [CodeOrCope Hackathon](https://unstop.com/hackathons/codeorcope-hackathon-justcode-1887116) | JustCode | India | 🏢 Onsite | — | 2027-01-30 | Unstop |
 | [CHEM-HACK ’27](https://unstop.com/hackathons/chem-hack-27-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888478) | Rajalakshmi Engineering College (REC), Chennai | India | 🏢 Onsite | — | 2027-01-07 | Unstop |
 | [Sheet Surfer Cup #1: a 45-minute Excel challenge](https://unstop.com/competitions/sheet-surfer-cup-1-a-45-minute-excel-challenge-sheet-surfer-1882785) | Sheet Surfer | India | 🏢 Onsite | — | 2027-01-30 | Unstop |
@@ -91,7 +91,6 @@
 | [Riko Labs & Research Quiz -1](https://unstop.com/quiz/riko-labs-research-quiz-1-riko-labs-and-research-private-limited-1870727) | Riko Labs and Research Private Limited | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [Exclusive MBA Event: Accelerate Your Career at Access MBA Bangalore](https://unstop.com/conferences/exclusive-mba-event-accelerate-your-career-at-access-mba-bangalore-advent-group-1870605) | Advent Group | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [Ekam AI Build Sprint: Chatbot Accuracy Challenge](https://unstop.com/hackathons/ekam-ai-build-sprint-chatbot-accuracy-challenge-ekamapps-1870094) | EkamApps | India | 🏢 Onsite | — | 2027-01-04 | Unstop |
-| [BuildOff 2026: Autonomous Garbage-Collecting Robot Challenge](https://unstop.com/hackathons/buildoff-2026-autonomous-garbage-collecting-robot-challenge-centre-of-excellence-on-biologically-inspired-rob-1869836) | Centre of Excellence on Biologically inspired Robots and Drones (CoE-BIRD), IIT Delhi | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
 | [The Next Mile Challenge](https://unstop.com/competitions/the-next-mile-challenge-e-cell-iit-madras-x-iitm-fedex-smart-center-1868699) | E Cell IIT Madras X IITM FedEx SMART Center | India | 🏢 Onsite | — | 2027-02-07 | Unstop |
 | [Call for Papers: 12th Global Leadership Research Conference (GLRC 2027)| HR TRACK](https://unstop.com/conferences/call-for-papers-12th-global-leadership-research-conference-glrc-2027-hr-track-abs-noida-1867368) | Amity School of Business, Noida | India | 🏢 Onsite | — | 2027-01-25 | Unstop |
 | [Open Terminal Season 1](https://unstop.com/hackathons/open-terminal-season-1-eleccio-1867333) | eleccio | India | 🏢 Onsite | — | 2027-03-31 | Unstop |
@@ -105,14 +104,22 @@
 | [Quackathon - 24-Hour Coding Agent Hackathon by Produck](https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011) | Produck | India | 🏢 Onsite | — | 2027-01-06 | Unstop |
 | [𝐔𝐋𝐓𝐈𝐌𝐀𝐓𝐄 𝐗:-𝐈𝐃𝐄𝐀𝐓𝐇𝐎𝐍 [𝐃𝐄𝐋𝐇𝐈 𝐄𝐃𝐈𝐓𝐈𝐎𝐍]](https://unstop.com/hackathons/-swastik-community-1863433) | Swastik Community | India | 🏢 Onsite | — | 2027-05-15 | Unstop |
 | [Maharashtra Student Innovation Hackathon 2027](https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838) | Acharya Shrimannarayan Polytechnic, Pipri meghe ,Wardha | India | 🏢 Onsite | — | 2027-01-20 | Unstop |
-| [AI Agent Innovation Challenge 2026](https://unstop.com/hackathons/ai-agent-innovation-challenge-2026-hp-tech-board-1860307) | Hp Tech Board | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
-| [IGNITE CASE](https://unstop.com/competitions/ignite-case-government-college-of-engineering-amravati-maharshtra-1865497) | Government College Of Engineering Amravati, Maharshtra | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
 | [LOOP 2.0 - National Level Hackathon](https://unstop.com/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859) | Bharati Vidyapeeth College of Engineering (BVCOE), Navi Mumbai | India | 🏢 Onsite | — | 2027-03-13 | Unstop |
+| [Showdownn](https://unstop.com/hackathons/showdownn-mukti-nit-durgapur-1865347) | National Institute of Technology (NIT), Durgapur | India | 🏢 Onsite | — | 2027-01-21 | Unstop |
+| [AI QuizStorm - India’s Biggest Quiz Event](https://unstop.com/quiz/ai-quizstorm-origin-point-1861257) | Origin Point | India | 🏢 Onsite | — | 2027-01-06 | Unstop |
+| [cHRackdown - Challenge the Norm. Crack the Code](https://unstop.com/competitions/crp-chrackdown-challenge-the-norm-crack-the-code-webiz-2027-prin-ln-welingkar-institute-of-management-developme-1851733) | Prin. L.N. Welingkar Institute of Management Development and Research, Bengaluru | India | 🏢 Onsite | — | 2027-02-12 | Unstop |
 
 ## Recently Expired
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [CODERED'26](https://unstop.com/hackathons/codered26-bms-insitute-of-technology-and-management-1810268) | BMS Insitute of Technology and Management | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
+| [Rajasthan Police Hackathon 2026](https://unstop.com/hackathons/rajasthan-police-hackathon-2026-rajasthan-police-rajasathana-palsa-1818639) | Rajasthan Police (राजस्थान पुलिस) | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
+| [First Orbit — Build using Kepler](https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637) | AI Charge labs | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
+| [AI Agent Innovation Challenge 2026](https://unstop.com/hackathons/ai-agent-innovation-challenge-2026-hp-tech-board-1860307) | Hp Tech Board | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
+| [IGNITE CASE](https://unstop.com/competitions/ignite-case-government-college-of-engineering-amravati-maharshtra-1865497) | Government College Of Engineering Amravati, Maharshtra | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
+| [BuildOff 2026: Autonomous Garbage-Collecting Robot Challenge](https://unstop.com/hackathons/buildoff-2026-autonomous-garbage-collecting-robot-challenge-centre-of-excellence-on-biologically-inspired-rob-1869836) | Centre of Excellence on Biologically inspired Robots and Drones (CoE-BIRD), IIT Delhi | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
+| [Thesis: The National Finance Quiz - Capital, Code, and Conviction](https://unstop.com/competitions/thesis-the-national-finance-quiz-capital-code-and-conviction-school-of-business-iit-guwahati-1888370) | School of Business, IIT Guwahati | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
 | [Baloon National Hackathon 2.0](https://unstop.com/hackathons/baloon-national-hackathon-20-baloon-1859127) | Baloon | India | 🏢 Onsite | — | 2026-12-28 | Unstop |
 | [CyberQuest](https://unstop.com/quiz/cyberquest-cyberethic-1772916) | CyberEthic | India | 🏢 Onsite | — | 2026-12-27 | Unstop |
 | [Case Quest](https://unstop.com/competitions/case-quest-cracknontech-1861184) | CracknonTech | India | 🏢 Onsite | — | 2026-12-27 | Unstop |
@@ -126,10 +133,3 @@
 | [Coding Contest](https://unstop.com/quiz/coding-contest-centurion-university-of-technology-and-management-cutm-odisha-1873894) | Centurion University of Technology and Management (CUTM), Odisha | India | 🏢 Onsite | — | 2026-12-25 | Unstop |
 | [My 2027: Make It Happen Night | Google Gemini Workshop](https://unstop.com/workshops-webinars/my-2027-make-it-happen-night-google-gemini-workshop-c-k-pithawala-college-of-engineering-and-technolo-1885923) | C. K. Pithawala College of Engineering and Technology, Surat | India | 🏢 Onsite | — | 2026-12-25 | Unstop |
 | [Beyond the Frame - Reel Making Competition](https://unstop.com/events/beyond-the-frame-reel-making-competition-e-summit26-lnct-group-of-colleges-bhopal-madhya-pradesh-1823833) | LNCT Group of Colleges, Bhopal, Madhya Pradesh | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
-| [Surrogate Entrepreneur National Quiz 2026](https://unstop.com/quiz/surrogate-entrepreneur-national-quiz-2026-national-entrepreneurship-series-2026-think-compete-lead-surrogate-entrep-1842560) | Surrogate Entrepreneur | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
-| [The Great Indian Job Hunt 2027](https://unstop.com/quiz/the-great-indian-job-hunt-2027-elevate-careers-india-1852808) | Elevate Careers India | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
-| [My 2027 Plan: Make it Happen Night](https://unstop.com/workshops-webinars/my-2027-plan-make-it-happen-night-my-2027-plan-make-it-happen-night-the-new-collegetnc-chennai-1853027) | The New College(TNC), Chennai | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
-| [MY 2027: MAKE IT HAPPEN NIGHT](https://unstop.com/competitions/my-2027-make-it-happen-night-malla-reddy-engineering-college-for-women-1854778) | Malla Reddy Engineering College for Women | India | 🏢 Onsite | — | 2026-12-24 | Unstop |
-| [Cloud Essentials & Digital Transformation](https://unstop.com/quiz/cloud-essentials-digital-transformation-aditya-university-surampalam-1830335) | Aditya university surampalam | India | 🏢 Onsite | — | 2026-12-23 | Unstop |
-| [Hackathon/Codechallenges](https://unstop.com/hackathons/hackathoncodechallenges-axis-institute-of-technology-and-management-1850693) | Axis Institute of Technology and Management | India | 🏢 Onsite | — | 2026-12-23 | Unstop |
-| [Cyberspark 2026 – Innovation & Project Presentation](https://unstop.com/competitions/cyberspark-2026-innovation-project-presentation-sri-venkateswara-college-of-engineering-1872300) | Sri Venkateswara College of Engineering | India | 🏢 Onsite | — | 2026-12-23 | Unstop |

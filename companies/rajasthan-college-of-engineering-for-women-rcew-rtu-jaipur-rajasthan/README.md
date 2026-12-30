@@ -1,6 +1,6 @@
 # 🏢 Rajasthan College of Engineering for Women (RCEW) (RTU), Jaipur, Rajasthan
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-29*
+**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-30*
 
 ## Overview
 

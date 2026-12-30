@@ -1,11 +1,11 @@
 # 🏢 Mercor
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-29*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-30*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** SF, Remote / Various, San Francisco, CA
+- **Locations:** San Francisco, CA, SF, Remote / Various
 
 ## Current Opportunities
 

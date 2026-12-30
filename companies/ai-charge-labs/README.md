@@ -1,6 +1,6 @@
 # 🏢 AI Charge labs
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-29*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-30*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [First Orbit — Build using Kepler](https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637) | AI Charge labs | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
 
 ## 📖 Interview Preparation
 

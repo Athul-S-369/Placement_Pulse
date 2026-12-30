@@ -1,11 +1,11 @@
 # 🏢 USM Business Systems
 
-**21 active opportunities** | **21 total tracked** | *Last updated: 2026-12-29*
+**21 active opportunities** | **21 total tracked** | *Last updated: 2026-12-30*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Dublin, OH, St. Louis, MO, Southfield, MI, Jefferson City, MO, Chantilly, VA
+- **Locations:** St. Louis, MO, Chantilly, VA, Bloomington, MN, San Antonio, TX, Chicago, IL
 
 ## Current Opportunities
 

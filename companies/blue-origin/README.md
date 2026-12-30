@@ -1,11 +1,11 @@
 # 🏢 Blue Origin
 
-**5 active opportunities** | **5 total tracked** | *Last updated: 2026-12-29*
+**5 active opportunities** | **5 total tracked** | *Last updated: 2026-12-30*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Huntsville, AL, Kent, WA, Washington, LA, Kent, WA, Seattle, WA, LA, Denver, CO
+- **Locations:** Washington, Huntsville, AL, LA, Kent, WA, Kent, WA, Seattle, WA, LA, Denver, CO
 
 ## Current Opportunities
 

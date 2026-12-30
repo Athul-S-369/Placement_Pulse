@@ -1,11 +1,11 @@
 # 🏢 JP Morgan Chase
 
-**11 active opportunities** | **11 total tracked** | *Last updated: 2026-12-29*
+**11 active opportunities** | **11 total tracked** | *Last updated: 2026-12-30*
 
 ## Overview
 
 - **Categories:** Fresher Job, Internship
-- **Locations:** Plano, TX, Columbus, OH, Wilmington, DE, Columbus, OH, Wilmington, DE, Houston, TX, Newark, DE, Columbus, OH, Chicago, IL
+- **Locations:** NYC, Newark, DE, Christchurch, UK, Columbus, OH, Wilmington, DE, Chicago, IL
 
 ## Current Opportunities
 

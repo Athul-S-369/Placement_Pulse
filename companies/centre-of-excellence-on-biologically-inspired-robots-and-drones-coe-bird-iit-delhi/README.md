@@ -1,6 +1,6 @@
 # 🏢 Centre of Excellence on Biologically inspired Robots and Drones (CoE-BIRD), IIT Delhi
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-29*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-30*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [BuildOff 2026: Autonomous Garbage-Collecting Robot Challenge](https://unstop.com/hackathons/buildoff-2026-autonomous-garbage-collecting-robot-challenge-centre-of-excellence-on-biologically-inspired-rob-1869836) | Centre of Excellence on Biologically inspired Robots and Drones (CoE-BIRD), IIT Delhi | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
 
 ## 📖 Interview Preparation
 

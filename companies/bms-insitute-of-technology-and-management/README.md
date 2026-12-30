@@ -1,6 +1,6 @@
 # 🏢 BMS Insitute of Technology and Management
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-29*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-30*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [CODERED'26](https://unstop.com/hackathons/codered26-bms-insitute-of-technology-and-management-1810268) | BMS Insitute of Technology and Management | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
 
 ## 📖 Interview Preparation
 

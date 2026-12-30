@@ -1,6 +1,6 @@
 # 🏢 Rajasthan Police (राजस्थान पुलिस)
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-29*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-30*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Rajasthan Police Hackathon 2026](https://unstop.com/hackathons/rajasthan-police-hackathon-2026-rajasthan-police-rajasathana-palsa-1818639) | Rajasthan Police (राजस्थान पुलिस) | India | 🏢 Onsite | — | 2026-12-29 | Unstop |
 
 ## 📖 Interview Preparation
 
