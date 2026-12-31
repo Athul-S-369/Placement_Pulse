@@ -1,6 +1,6 @@
 # 🏢 Quality Thought infosystem
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-30*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-31*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Cyber Security with AI – Free Demo | Ethical Hacking & Security Training](https://unstop.com/workshops-webinars/cyber-security-with-ai-free-demo-ethical-hacking-security-training-quality-thought-infosystem-1897039) | Quality Thought infosystem | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
 
 ## 📖 Interview Preparation
 

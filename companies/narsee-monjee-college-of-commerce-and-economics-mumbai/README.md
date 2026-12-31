@@ -1,6 +1,6 @@
 # 🏢 Narsee Monjee College of Commerce and Economics, Mumbai
 
-**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-30*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-31*
 
 ## Overview
 

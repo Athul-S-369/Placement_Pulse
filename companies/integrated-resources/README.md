@@ -1,11 +1,11 @@
 # 🏢 Integrated Resources
 
-**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-30*
+**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-31*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Hickory, NC, Milwaukee, WI, Ambler, PA, Westborough, MA, Boston, MA
+- **Locations:** Exton, PA, Milwaukee, WI, Ambler, PA, Santa Clara, CA, Cambridge, MA
 
 ## Current Opportunities
 

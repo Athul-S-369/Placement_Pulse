@@ -1,16 +1,17 @@
 # 🏢 Innodata
 
-**12 active opportunities** | **12 total tracked** | *Last updated: 2026-12-30*
+**13 active opportunities** | **13 total tracked** | *Last updated: 2026-12-31*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Ohio, Utah, Mississippi, South Carolina, Remote in USA
+- **Locations:** South Carolina, West Virginia, Wyoming, Idaho, Utah
 
 ## Current Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [AI Voice Evaluation Specialist](https://job-boards.greenhouse.io/innodatainc/jobs/4508284009) | Innodata | Remote in Canada | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Content Evaluator - Bilingual, Vietnamese and English](https://job-boards.greenhouse.io/innodatainc/jobs/4384507009) | Innodata | Remote in USA | 🌐 Remote | — | — | SimplifyJobs New Grad |
 | [Generative AI Associate](https://job-boards.greenhouse.io/innodatainc/jobs/4266660009) | Innodata | Louisiana | 🏢 Onsite | — | — | SimplifyJobs New Grad |
 | [Data Annotation](https://job-boards.greenhouse.io/innodatainc/jobs/4235831009) | Innodata | New Mexico | 🏢 Onsite | — | — | SimplifyJobs New Grad |

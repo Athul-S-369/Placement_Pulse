@@ -1,6 +1,6 @@
 # 🏢 Biforgence Private Limited
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-30*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-31*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [AIML QUIZ COMPETITION](https://unstop.com/quiz/aiml-quiz-competition-biforgence-private-limited-1882101) | Biforgence Private Limited | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
 
 ## 📖 Interview Preparation
 

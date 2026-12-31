@@ -1,6 +1,6 @@
 # 🏢 IGNOU
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-30*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-31*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [.NET Conf 2026 – LiftUp Syndicate](https://unstop.com/workshops-webinars/net-conf-2026-liftup-syndicate-ignou-1846519) | IGNOU | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
 
 ## 📖 Interview Preparation
 

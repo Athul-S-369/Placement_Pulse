@@ -1,11 +1,11 @@
 # 🏢 USM Business Systems
 
-**21 active opportunities** | **21 total tracked** | *Last updated: 2026-12-30*
+**21 active opportunities** | **21 total tracked** | *Last updated: 2026-12-31*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** California City, CA, Rochester, MI, Baltimore, MD, Chicago, IL, Manassas, VA
+- **Locations:** Washington, DC, San Antonio, TX, Traverse City, MI, California City, CA, Jefferson City, MO
 
 ## Current Opportunities
 

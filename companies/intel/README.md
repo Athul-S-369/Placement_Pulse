@@ -1,11 +1,11 @@
 # 🏢 Intel
 
-**8 active opportunities** | **8 total tracked** | *Last updated: 2026-12-30*
+**8 active opportunities** | **8 total tracked** | *Last updated: 2026-12-31*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Remote in Canada, Hillsboro, OR, Santa Clara, CA, Hillsboro, OR, Remote in USA, Santa Clara, CA
+- **Locations:** Santa Clara, CA, Santa Clara, CA, Hillsboro, OR, Phoenix, AZ, Remote in USA, Austin, TX, Santa Clara, CA, Hillsboro, OR, Folsom, CA
 
 ## Current Opportunities
 

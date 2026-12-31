@@ -1,6 +1,6 @@
 # 🏢 Haven Tails
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-30*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2026-12-31*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Pawstar'27](https://unstop.com/competitions/pawstar27-pawstar27-haven-tails-1891304) | Haven Tails | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
 
 ## 📖 Interview Preparation
 

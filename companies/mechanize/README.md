@@ -1,11 +1,11 @@
 # 🏢 Mechanize
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-30*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-31*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Remote / Various, San Francisco, CA, Remote in USA, San Francisco, CA
+- **Locations:** San Francisco, CA, Remote in USA, San Francisco, CA, Remote / Various
 
 ## Current Opportunities
 

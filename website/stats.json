@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T22:23:26.900466Z",
-  "date": "2026-12-30",
-  "total": 3567,
-  "active": 2747,
-  "new_today": 210,
+  "generated_at": "2026-12-31T07:07:41.122807Z",
+  "date": "2026-12-31",
+  "total": 3568,
+  "active": 2738,
+  "new_today": 202,
   "companies": 2769,
   "categories": {
-    "fresher-job": 1557,
+    "fresher-job": 1558,
     "internship": 995,
     "hackathon": 1009,
     "open-source-program": 2,
@@ -39,6 +39,10 @@
       "count": 13
     },
     {
+      "name": "Innodata",
+      "count": 13
+    },
+    {
       "name": "RTX",
       "count": 12
     },
@@ -48,10 +52,6 @@
     },
     {
       "name": "Integrated Resources",
-      "count": 12
-    },
-    {
-      "name": "Innodata",
       "count": 12
     },
     {
@@ -96,7 +96,7 @@
     }
   ],
   "domain_tags": {
-    "ai-ml": 460,
+    "ai-ml": 461,
     "data-science": 239,
     "software-engineering": 511,
     "backend": 26,
@@ -109,7 +109,7 @@
     "cloud": 37
   },
   "work_modes": {
-    "remote": 759,
+    "remote": 760,
     "onsite": 2808
   }
 }

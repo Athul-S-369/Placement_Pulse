@@ -1,11 +1,11 @@
 # 🏢 Siemens
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-30*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-31*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Remote in USA, Princeton, NJ, Remote in USA
+- **Locations:** Remote in USA, Remote in USA, Princeton, NJ
 
 ## Current Opportunities
 
