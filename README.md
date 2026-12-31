@@ -37,9 +37,9 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 
 ## Latest Run
 
-**December 31, 2026** &nbsp;—&nbsp; **100** Fresher Job &nbsp;·&nbsp; **92** Internship &nbsp;·&nbsp; **7** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
+**December 31, 2026** &nbsp;—&nbsp; **99** Fresher Job &nbsp;·&nbsp; **92** Internship &nbsp;·&nbsp; **7** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
 
-**205 opportunities** added or updated in the latest run (December 31, 2026).
+**204 opportunities** added or updated in the latest run (December 31, 2026).
 
 | Role | Company | Location | Category | Mode | Deadline |
 |------|---------|----------|----------|------|----------|
@@ -119,7 +119,6 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Software Engineer New Grad - Machine Learning Platform](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0/application?embed=true) | Quora | Remote in USA, Remote in  | Fresher Job | Remote | — |
 | [AI Data Quality Rater](https://jobs.lever.co/rws/b9b1b466-3df3-4ed8-9c6c-9fd894ce2369/apply) | RWS | Remote in USA | Fresher Job | Remote | — |
 | [Search Engine Evaluator - Chinese Simplified](https://jobs.lever.co/rws/6f52d194-f4ff-4c34-b7b5-02f8648e4291/apply) | RWS | Remote in Canada | Fresher Job | Remote | — |
-| [AI Engineer Entry Level](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level) | Red Hawk Technologies | Remote in USA | Fresher Job | Remote | — |
 | [Unreal Gameplay Developer - Mobile Game](https://jobs.ashbyhq.com/redlygames/c26d3b00-aabc-4d9b-a28a-50085ad303a9/application?embed=true) | Redly Games | Remote in UK | Fresher Job | Remote | — |
 | [Junior Data Engineer - Databricks](https://jobs.smartrecruiters.com/Resultant/744000164646320) | Resultant | Indianapolis, IN | Fresher Job | Onsite | — |
 | [AI Accelerator RTL Microarchitecture/Design Engineer](https://jobs.lever.co/rosaiclabs/261df0f6-b4c6-4711-a5ee-a0bb67bcb840/apply) | RosaicLabs | Remote in India, Austin,  | Fresher Job | Remote | — |
@@ -147,7 +146,7 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [C++ Developer](https://job-boards.eu.greenhouse.io/thinkcellsoftware/jobs/4844280101) | think-cell | Remote in UK | Fresher Job | Remote | — |
 | [Step-Up](https://unstop.com/events/step-up-genesis-2024-25-fore-school-of-management-new-delhi-1226050) | FORE School of Management (F | India | Hackathon | Onsite | 2027-01-14 |
 | [MonkBattle 2](https://unstop.com/competitions/monkbattle-2-government-college-of-engineering-and-ceramic-technology-gcect-kolkata-1907786) | Government College of Engine | India | Hackathon | Onsite | 2027-01-13 |
-| [Robo Drive](https://unstop.com/competitions/robo-drive-meraki-2027-indian-institute-of-information-technology-iiit-una-1906285) | Indian Institute of Informat | India | Hackathon | Onsite | 2027-01-31 |
+| [Robo Drive](https://unstop.com/competitions/robo-drive-meraki-2027-indian-institute-of-information-technology-iiit-una-1906285) | Indian Institute of Informat | India | Hackathon | Onsite | 2027-02-12 |
 | [TERRA NOVA Powered By Starscapes](https://unstop.com/competitions/terra-nova-powered-by-starscapes-manipal-university-mu-jaipur-1907635) | Manipal University (MU), Jai | India | Hackathon | Onsite | 2027-01-09 |
 | [NITAMUN 4.0](https://unstop.com/conferences/nitamun-40-national-institute-of-technology-nit-agartala-1871756) | National Institute of Techno | India | Hackathon | Onsite | 2027-01-21 |
 | [Non Tech Execution Workshop](https://unstop.com/workshops-webinars/non-tech-execution-workshop-xcifus-1892199) | XCIFUS | India | Hackathon | Onsite | 2027-01-10 |
@@ -367,6 +366,6 @@ The 50 most recently added active opportunities across all categories.
 
 <sub>Open-source &nbsp;·&nbsp; No paid APIs &nbsp;·&nbsp; 100% free &nbsp;·&nbsp; Built for Indian students</sub>
 
-<sub>Last generated: 2026-12-31 16:41 UTC</sub>
+<sub>Last generated: 2026-12-31 22:06 UTC</sub>
 
 </div>

@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Remote / Various, San Francisco, CA, San Francisco, CA, Remote in USA
+- **Categories:** Internship, Fresher Job
+- **Locations:** San Francisco, CA, San Francisco, CA, Remote in USA, Remote / Various
 
 ## Current Opportunities
 

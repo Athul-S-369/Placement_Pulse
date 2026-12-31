@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Beaverton, OR, Waltham, MA, Lafayette, KS, Morrisville, NC, Cambridge, MA
+- **Categories:** Internship, Fresher Job
+- **Locations:** London, UK, Gloucester, UK, California, Morrisville, NC, Beaverton, OR
 
 ## Current Opportunities
 

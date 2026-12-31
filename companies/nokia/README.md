@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Vancouver, BC, Canada, NYC, Sunnyvale, CA, United States, Allentown, PA, California
+- **Categories:** Internship, Fresher Job
+- **Locations:** NYC, Sunnyvale, CA, California, Naperville, IL, Dallas, TX, Ottawa, ON, Canada, Allentown, PA
 
 ## Current Opportunities
 

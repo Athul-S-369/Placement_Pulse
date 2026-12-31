@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** North Haven, CT, Mason, OH, Phoenix, AZ, St. Charles, IL, Clearwater, FL, Minneapolis, MN
+- **Locations:** Phoenix, AZ, North Haven, CT, Mason, OH, Clearwater, FL, Minneapolis, MN, St. Charles, IL
 
 ## Current Opportunities
 

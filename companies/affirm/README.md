@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** SF, Remote in USA, NYC, Remote in Canada, San Francisco, CA, Remote in USA
+- **Locations:** San Francisco, CA, Remote in USA, SF, Remote in USA, NYC, Remote in Canada
 
 ## Current Opportunities
 

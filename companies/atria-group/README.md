@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Alpharetta, GA, Dallas, TX, Chicago, IL, Novato, CA, Thousand Oaks, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Jacksonville, FL, Chicago, IL, Dallas, TX, NYC, Novato, CA
 
 ## Current Opportunities
 

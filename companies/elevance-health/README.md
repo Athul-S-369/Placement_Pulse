@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Indianapolis, IN, Richmond, VA, Chicago, IL, Atlanta, GA, Indianapolis, IN
+- **Locations:** Indianapolis, IN, Indianapolis, IN, Richmond, VA, Chicago, IL, Atlanta, GA
 
 ## Current Opportunities
 

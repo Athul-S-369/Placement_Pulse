@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** California City, CA, St. Louis, MO, Bloomington, MN, Rochester, MI, Westminster, CO
+- **Categories:** Internship, Fresher Job
+- **Locations:** Dublin, OH, Chicago, IL, Washington, DC, Augusta, ME, Alexandria, VA
 
 ## Current Opportunities
 
