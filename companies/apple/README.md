@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** San Jose, CA, Morrisville, NC, Beaverton, OR, Gloucester, UK, Santa Clara, CA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Beaverton, OR, Waltham, MA, Lafayette, KS, Morrisville, NC, Cambridge, MA
 
 ## Current Opportunities
 

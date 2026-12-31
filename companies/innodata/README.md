@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** South Carolina, West Virginia, Wyoming, Idaho, Utah
+- **Locations:** Idaho, Utah, South Carolina, West Virginia, Mississippi
 
 ## Current Opportunities
 

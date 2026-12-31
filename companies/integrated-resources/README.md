@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Exton, PA, Milwaukee, WI, Ambler, PA, Santa Clara, CA, Cambridge, MA
+- **Categories:** Fresher Job, Internship
+- **Locations:** North Haven, CT, Cherry Hills Village, CO, Boston, MA, Westborough, MA, Cambridge, MA
 
 ## Current Opportunities
 

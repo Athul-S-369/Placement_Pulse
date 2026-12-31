@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Washington, DC, San Antonio, TX, Traverse City, MI, California City, CA, Jefferson City, MO
+- **Categories:** Fresher Job, Internship
+- **Locations:** California City, CA, St. Louis, MO, Bloomington, MN, Rochester, MI, Westminster, CO
 
 ## Current Opportunities
 

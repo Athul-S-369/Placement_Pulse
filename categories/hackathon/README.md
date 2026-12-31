@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**180 active** | **829 expired** | **1009 total**
+**183 active** | **829 expired** | **1012 total**
 
 *Last updated: 2026-12-31*
 
@@ -8,6 +8,9 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [Robo Drive](https://unstop.com/competitions/robo-drive-meraki-2027-indian-institute-of-information-technology-iiit-una-1906285) | Indian Institute of Information Technology (IIIT), Una | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
+| [Non Tech Execution Workshop](https://unstop.com/workshops-webinars/non-tech-execution-workshop-xcifus-1892199) | XCIFUS | India | 🏢 Onsite | — | 2027-01-10 | Unstop |
+| [MonkBattle 2](https://unstop.com/competitions/monkbattle-2-government-college-of-engineering-and-ceramic-technology-gcect-kolkata-1907786) | Government College of Engineering and Ceramic Technology (GCECT), Kolkata | India | 🏢 Onsite | — | 2027-01-13 | Unstop |
 | [Fiesta'27 - International Project Presentation Event](https://unstop.com/competitions/fiesta27-international-project-presentation-event-kongu-engineering-college-1846165) | Kongu Engineering college | India | 🏢 Onsite | — | 2027-01-19 | Unstop |
 | [AndroForge '27](https://unstop.com/hackathons/androforge-27-andropedia-community-srmistrmp-1882664) | Andropedia Community - SRMIST.RMP | India | 🏢 Onsite | — | 2027-01-09 | Unstop |
 | [Conclave: The Economics Debate Competition](https://unstop.com/competitions/conclave-the-economics-debate-competition-evoke-2027-nmims-bangalore-1883723) | NMIMS Bangalore | India | 🏢 Onsite | — | 2027-01-09 | Unstop |
@@ -105,9 +108,6 @@
 | [𝐔𝐋𝐓𝐈𝐌𝐀𝐓𝐄 𝐗:-𝐈𝐃𝐄𝐀𝐓𝐇𝐎𝐍 [𝐃𝐄𝐋𝐇𝐈 𝐄𝐃𝐈𝐓𝐈𝐎𝐍]](https://unstop.com/hackathons/-swastik-community-1863433) | Swastik Community | India | 🏢 Onsite | — | 2027-05-15 | Unstop |
 | [Maharashtra Student Innovation Hackathon 2027](https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838) | Acharya Shrimannarayan Polytechnic, Pipri meghe ,Wardha | India | 🏢 Onsite | — | 2027-01-20 | Unstop |
 | [LOOP 2.0 - National Level Hackathon](https://unstop.com/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859) | Bharati Vidyapeeth College of Engineering (BVCOE), Navi Mumbai | India | 🏢 Onsite | — | 2027-03-13 | Unstop |
-| [Showdownn](https://unstop.com/hackathons/showdownn-mukti-nit-durgapur-1865347) | National Institute of Technology (NIT), Durgapur | India | 🏢 Onsite | — | 2027-01-21 | Unstop |
-| [AI QuizStorm - India’s Biggest Quiz Event](https://unstop.com/quiz/ai-quizstorm-origin-point-1861257) | Origin Point | India | 🏢 Onsite | — | 2027-01-06 | Unstop |
-| [cHRackdown - Challenge the Norm. Crack the Code](https://unstop.com/competitions/crp-chrackdown-challenge-the-norm-crack-the-code-webiz-2027-prin-ln-welingkar-institute-of-management-developme-1851733) | Prin. L.N. Welingkar Institute of Management Development and Research, Bengaluru | India | 🏢 Onsite | — | 2027-02-12 | Unstop |
 
 ## Recently Expired
 
