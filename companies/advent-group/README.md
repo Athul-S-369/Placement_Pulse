@@ -1,6 +1,6 @@
 # 🏢 Advent Group
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-31*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2027-01-01*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Exclusive MBA Event: Accelerate Your Career at Access MBA Bangalore](https://unstop.com/conferences/exclusive-mba-event-accelerate-your-career-at-access-mba-bangalore-advent-group-1870605) | Advent Group | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 
 ## 📖 Interview Preparation
 

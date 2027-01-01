@@ -1,6 +1,6 @@
 # 🏢 codenprofit Technologies
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-31*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2027-01-01*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Project VICE 2026 | 31-Days Open-World Tech Experience](https://unstop.com/events/project-vice-2026-31-days-open-world-tech-experience-project-vice-2026-codenprofit-technologies-1833217) | codenprofit Technologies | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 
 ## 📖 Interview Preparation
 

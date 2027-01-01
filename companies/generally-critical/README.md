@@ -1,6 +1,6 @@
 # 🏢 Generally Critical
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-31*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2027-01-01*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Can you solve what 4100+ professionals were struggling with?](https://unstop.com/competitions/can-you-solve-what-4100-professionals-were-struggling-with-generally-critical-1710246) | Generally Critical | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 
 ## 📖 Interview Preparation
 

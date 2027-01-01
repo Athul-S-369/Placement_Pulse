@@ -1,6 +1,6 @@
 # 🏢 Netcradus Private Limited
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-31*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2027-01-01*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Free GenAI Masterclass 2027 – Explore Generative AI & AI Tools](https://unstop.com/workshops-webinars/free-genai-masterclass-2027-explore-generative-ai-ai-tools-netcradus-private-limited-1900914) | Netcradus Private Limited | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 
 ## 📖 Interview Preparation
 

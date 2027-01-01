@@ -1,6 +1,6 @@
 # 🏢 Bristol Myers Squibb
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-31*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2027-01-01*
 
 ## Overview
 

@@ -1,6 +1,6 @@
 # 🏢 Symbiosis Institute of Business Management (SIBM), Bangalore
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-31*
+**1 active opportunities** | **1 total tracked** | *Last updated: 2027-01-01*
 
 ## Overview
 

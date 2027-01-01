@@ -1,11 +1,11 @@
 # 🏢 Susquehanna International Group (SIG)
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-31*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2027-01-01*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** London, UK, Remote / Various, Ardmore, PA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Ardmore, PA, Remote / Various, London, UK
 
 ## Current Opportunities
 

@@ -1,11 +1,11 @@
 # 🏢 Adobe
 
-**4 active opportunities** | **4 total tracked** | *Last updated: 2026-12-31*
+**4 active opportunities** | **4 total tracked** | *Last updated: 2027-01-01*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Seattle, WA, San Jose, CA, India, Seattle, WA, SF, San Jose, CA
+- **Categories:** Fresher Job, Internship
+- **Locations:** India, San Jose, CA, Seattle, WA, SF, San Jose, CA, Seattle, WA
 
 ## Current Opportunities
 

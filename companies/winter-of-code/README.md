@@ -1,6 +1,6 @@
 # 🏢 winter of code
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2026-12-31*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2027-01-01*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Winter of Code](https://unstop.com/competitions/winter-of-code-winter-of-code-1840321) | winter of code | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 
 ## 📖 Interview Preparation
 

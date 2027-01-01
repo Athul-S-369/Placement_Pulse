@@ -1,11 +1,11 @@
 # 🏢 Astera Labs
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-31*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-01*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Vancouver, BC, Canada, Toronto, ON, Canada
+- **Locations:** Toronto, ON, Canada, Vancouver, BC, Canada
 
 ## Current Opportunities
 

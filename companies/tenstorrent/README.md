@@ -1,11 +1,11 @@
 # 🏢 Tenstorrent
 
-**7 active opportunities** | **7 total tracked** | *Last updated: 2026-12-31*
+**7 active opportunities** | **7 total tracked** | *Last updated: 2027-01-01*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Toronto, ON, Canada, Remote / Various, Santa Clara, CA, Austin, TX, Santa Clara, CA, Remote in USA, Remote in Canada
+- **Locations:** Remote in USA, Remote in Canada, Boston, MA, Santa Clara, CA, Austin, TX, Santa Clara, CA, Austin, TX
 
 ## Current Opportunities
 

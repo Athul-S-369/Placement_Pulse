@@ -1,11 +1,11 @@
 # 🏢 Allegion
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2026-12-31*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2027-01-01*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Indianapolis, IN, Indianapolis, IN, Denver, CO, Indianapolis, IN, Colorado Springs, CO
+- **Categories:** Fresher Job, Internship
+- **Locations:** Indianapolis, IN, Colorado Springs, CO, Indianapolis, IN, Indianapolis, IN, Denver, CO
 
 ## Current Opportunities
 

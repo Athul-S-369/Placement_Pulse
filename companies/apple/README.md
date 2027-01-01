@@ -1,11 +1,11 @@
 # 🏢 Apple
 
-**17 active opportunities** | **17 total tracked** | *Last updated: 2026-12-31*
+**17 active opportunities** | **17 total tracked** | *Last updated: 2027-01-01*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** London, UK, Gloucester, UK, California, Morrisville, NC, Beaverton, OR
+- **Categories:** Fresher Job, Internship
+- **Locations:** San Jose, CA, Cambridge, MA, SF, London, UK, Cambridge, UK, Welwyn Garden City, UK, Santa Clara, CA
 
 ## Current Opportunities
 

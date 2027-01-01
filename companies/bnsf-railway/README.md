@@ -1,11 +1,11 @@
 # 🏢 BNSF Railway
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2026-12-31*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-01*
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Remote in USA, Remote in USA, Fort Worth, TX
+- **Categories:** Fresher Job, Internship
+- **Locations:** Remote in USA, Fort Worth, TX, Remote in USA
 
 ## Current Opportunities
 
