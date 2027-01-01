@@ -149,7 +149,7 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [PROMPT TO PIXEL | VEKTO ’27 × OSEN Tech Fest](https://unstop.com/hackathons/prompt-to-pixel-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-col-1909299) | Government Polytechnic Colle | India | Hackathon | Onsite | 2027-01-12 |
 | [TIH Aqua Venture](https://unstop.com/competitions/tih-aqua-venture-udgam27-iit-guwahati-1909716) | Indian Institute of Technolo | India | Hackathon | Onsite | 2027-01-24 |
 | [BIZQUIZ: THE BUSINESS QUIZ COMPETITION](https://unstop.com/competitions/bizquiz-the-business-quiz-competition-commxcelsior-2027-kamala-nehru-college-knc-du-delhi-1908011) | Kamala Nehru College (KNC),  | India | Hackathon | Onsite | 2027-01-20 |
-| [AI and Jobs Quiz 2027: 15 questions in 7 minutes](https://unstop.com/quiz/ai-and-jobs-quiz-2027-15-questions-in-7-minutes-stuket-1908983) | Stuket | India | Hackathon | Onsite | 2027-01-24 |
+| [Job Readiness Challenge 2027: 15 questions and your CV](https://unstop.com/quiz/job-readiness-challenge-2027-15-questions-and-your-cv-stuket-1908917) | Stuket | India | Hackathon | Onsite | 2027-01-17 |
 | [AI Is Changing Software Engineering: Are You Ready for What ...](https://unstop.com/workshops-webinars/ai-is-changing-software-engineering-are-you-ready-for-what-the-industry-expects-techbairn-research-1909410) | TechBairn Research | India | Hackathon | Onsite | 2027-01-26 |
 | [Software Engineer Intern](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217) | Acuity Insurance | Remote in USA, Sheboygan, | Internship | Remote | — |
 | [Modelling Resident](https://jobs.ashbyhq.com/adaption/3acd56ba-3085-441e-ba75-e6252ce3d566/application) | Adaption Labs | Remote in USA | Internship | Remote | — |
@@ -367,6 +367,6 @@ The 50 most recently added active opportunities across all categories.
 
 <sub>Open-source &nbsp;·&nbsp; No paid APIs &nbsp;·&nbsp; 100% free &nbsp;·&nbsp; Built for Indian students</sub>
 
-<sub>Last generated: 2027-01-01 16:54 UTC</sub>
+<sub>Last generated: 2027-01-01 22:26 UTC</sub>
 
 </div>

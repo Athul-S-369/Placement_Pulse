@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Augusta, ME, Jefferson City, MO, Columbus, OH, California City, CA, San Antonio, TX
+- **Locations:** Bluemont, VA, Bloomington, MN, St. Louis, MO, Jefferson City, MO, El Segundo, CA
 
 ## Current Opportunities
 

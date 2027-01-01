@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Boston, MA, Bellevue, WA, Chicago, IL, San Antonio, TX, SF, Jackson Township, NJ, San Ramon, CA
+- **Locations:** Boston, MA, San Antonio, TX, Bellevue, WA, SF, Jackson Township, NJ, San Ramon, CA, Roanoke, VA
 
 ## Current Opportunities
 

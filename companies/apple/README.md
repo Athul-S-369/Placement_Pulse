@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Santa Clara, CA, United States, Beaverton, OR, Waltham, MA, San Diego, CA
+- **Locations:** Austin, TX, Santa Clara, CA, Beaverton, OR, San Diego, CA, Lafayette, KS
 
 ## Current Opportunities
 

@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Indianapolis, IN, Indianapolis, IN, Denver, CO, Indianapolis, IN, Colorado Springs, CO
+- **Locations:** Indianapolis, IN, Colorado Springs, CO, Indianapolis, IN, Denver, CO, Indianapolis, IN
 
 ## Current Opportunities
 
