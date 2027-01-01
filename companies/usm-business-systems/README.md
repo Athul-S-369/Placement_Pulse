@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** California City, CA, Traverse City, MI, San Antonio, TX, El Segundo, CA, Columbus, OH
+- **Categories:** Internship, Fresher Job
+- **Locations:** Augusta, ME, Jefferson City, MO, Columbus, OH, California City, CA, San Antonio, TX
 
 ## Current Opportunities
 

@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** San Jose, CA, Allentown, PA, Ottawa, ON, Canada, Naperville, IL, Dallas, TX, Sunnyvale, CA
+- **Categories:** Internship, Fresher Job
+- **Locations:** Long Island City, Queens, NY, Jackson Township, NJ, Canada, Naperville, IL, Dallas, TX, United States
 
 ## Current Opportunities
 

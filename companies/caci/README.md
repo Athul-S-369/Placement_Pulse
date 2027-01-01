@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Remote in USA, Hanover, MD, Bethesda, MD, Fayetteville, NC, Remote in USA, Remote in USA, Sterling, VA, Denver, CO
+- **Categories:** Internship, Fresher Job
+- **Locations:** Bethesda, MD, Hanover, MD, Remote in USA, Sterling, VA, Denver, CO, Riverside, CA, Fayetteville, NC
 
 ## Current Opportunities
 

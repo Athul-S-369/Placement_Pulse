@@ -6,9 +6,9 @@
 
 **India's open-source aggregator for software internships, fresher jobs,<br>hackathons, fellowships, and placement opportunities.**
 
-[![Opportunities](https://img.shields.io/badge/Opportunities-3575-0d1117?style=flat-square&labelColor=0d1117&color=c9a84c)](#active-opportunities)
-[![Active](https://img.shields.io/badge/Active-2730-0d1117?style=flat-square&labelColor=0d1117&color=10b981)](#active-opportunities)
-[![Companies](https://img.shields.io/badge/Companies-2776-0d1117?style=flat-square&labelColor=0d1117&color=3b82f6)](#companies)
+[![Opportunities](https://img.shields.io/badge/Opportunities-3578-0d1117?style=flat-square&labelColor=0d1117&color=c9a84c)](#active-opportunities)
+[![Active](https://img.shields.io/badge/Active-2733-0d1117?style=flat-square&labelColor=0d1117&color=10b981)](#active-opportunities)
+[![Companies](https://img.shields.io/badge/Companies-2779-0d1117?style=flat-square&labelColor=0d1117&color=3b82f6)](#companies)
 [![India Only](https://img.shields.io/badge/India-Only-0d1117?style=flat-square&labelColor=FF9933&color=138808)](#)
 [![Updated](https://img.shields.io/badge/Updated-Jan%2001%202027-0d1117?style=flat-square&labelColor=0d1117&color=64748b)](#)
 
@@ -37,7 +37,7 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 
 ## Latest Run
 
-**January 01, 2027** &nbsp;—&nbsp; **99** Fresher Job &nbsp;·&nbsp; **93** Internship &nbsp;·&nbsp; **7** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
+**January 01, 2027** &nbsp;—&nbsp; **100** Fresher Job &nbsp;·&nbsp; **93** Internship &nbsp;·&nbsp; **6** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
 
 **205 opportunities** added or updated in the latest run (January 01, 2027).
 
@@ -134,6 +134,7 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Web Developer 1 or 2](https://recruiting.ultipro.com/USA1002USAL/JobBoard/003df104-d0d0-4233-8068-07ba35aacc79/OpportunityDetail?opportunityId=1699a66a-9f61-40ed-9973-aa7b91dd0306) | USAble Life | Remote in USA | Fresher Job | Remote | — |
 | [Applications Development Associate](https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/IN---TDC-1-IN110/Applications-Devt-Associate_R25029948) | United Parcel Service (UPS) | Indiana | Fresher Job | Onsite | — |
 | [Embedded Firmware Engineer](https://karman.applytojob.com/apply/ZATv9CJjd9/Embedded-Firmware-Engineer) | Utilidata | Remote in USA | Fresher Job | Remote | — |
+| [Flexport (YC W14) Is Hiring in Indonesia, India, and Thailan...](https://www.flexport.com/company/careers/) | Various | India | Fresher Job | Onsite | — |
 | [Full Stack Developer](https://varsitybrands.wd503.myworkdayjobs.com/externalcareersite/job/Full-Stack-Developer_JR114516) | Varsity Brands | Farmers Branch, TX, India | Fresher Job | Onsite | — |
 | [IT Software Engineer](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659) | Vermeer | Remote in USA | Fresher Job | Remote | — |
 | [Development Engineer - Software Engineering/AI Track](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Indianapolis-IN-USA/Early-Careers-Rotational-Program-Development-Engineer---Software-Engineering-AI-Track_260004983-1) | Viavi Solutions | Indianapolis, IN | Fresher Job | Onsite | — |
@@ -144,13 +145,12 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Data Analyst](https://apply.workable.com/neurohire-dot-a-i/j/EFA503D5EE/apply) | neurohire.ai | Remote in USA | Fresher Job | Remote | — |
 | [Data Engineer](https://apply.workable.com/neurohire-dot-a-i/j/C81E83EEFA/apply) | neurohire.ai | Remote in Canada | Fresher Job | Remote | — |
 | [C++ Developer](https://job-boards.eu.greenhouse.io/thinkcellsoftware/jobs/4844280101) | think-cell | Remote in UK | Fresher Job | Remote | — |
-| [Rangreza || Fashion Showcase](https://unstop.com/events/rangreza-fashion-showcase-kaizen27-iit-dehi-1908489) | IIT Dehi | India | Hackathon | Onsite | 2027-02-07 |
-| [Go-Karting - 10th Jan](https://unstop.com/events/go-karting-10th-jan-iit-hyderabad-1908674) | Indian Institute of Technolo | India | Hackathon | Onsite | 2027-01-10 |
-| [Boeing National Aeromodelling Competition](https://unstop.com/competitions/boeing-national-aeromodelling-competition-kiit-deemed-to-be-university-1908350) | KIIT Deemed to be University | India | Hackathon | Onsite | 2027-02-11 |
-| [MockAgent AI Hackathon 2027 – Build, Test & Innovate AI Agen...](https://unstop.com/hackathons/mockagent-ai-hackathon-2027-build-test-innovate-ai-agents-mockagent-ai-innovation-challenge-2027-mockagent-1908207) | Mockagent | India | Hackathon | Onsite | 2027-01-14 |
-| [The Big Brand Theory](https://unstop.com/competitions/the-big-brand-theory-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861185) | National Institute of Agricu | India | Hackathon | Onsite | 2027-02-15 |
-| [Stuket Growth Challenge 2027: a live marketing project for s...](https://unstop.com/competitions/stuket-growth-challenge-2027-a-live-marketing-project-for-student-teams-stuketin-1908950) | Stuket.in | India | Hackathon | Onsite | 2027-01-31 |
-| [Call for Articles - TJEF Volume 12, Issue 1](https://unstop.com/competitions/call-for-articles-tjef-volume-12-issue-1-t-a-pai-management-institute-tapmi-manipal-1908346) | T. A. Pai Management Institu | India | Hackathon | Onsite | 2027-01-31 |
+| [Echelon 2.0 AIxCyberSecurity Hackathon](https://unstop.com/hackathons/echelon-20-aixcybersecurity-hackathon-acm-nit-surat-1903911) | ACM NIT Surat | India | Hackathon | Onsite | 2027-03-21 |
+| [PROMPT TO PIXEL | VEKTO ’27 × OSEN Tech Fest](https://unstop.com/hackathons/prompt-to-pixel-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-col-1909299) | Government Polytechnic Colle | India | Hackathon | Onsite | 2027-01-12 |
+| [TIH Aqua Venture](https://unstop.com/competitions/tih-aqua-venture-udgam27-iit-guwahati-1909716) | Indian Institute of Technolo | India | Hackathon | Onsite | 2027-01-24 |
+| [BIZQUIZ: THE BUSINESS QUIZ COMPETITION](https://unstop.com/competitions/bizquiz-the-business-quiz-competition-commxcelsior-2027-kamala-nehru-college-knc-du-delhi-1908011) | Kamala Nehru College (KNC),  | India | Hackathon | Onsite | 2027-01-20 |
+| [AI and Jobs Quiz 2027: 15 questions in 7 minutes](https://unstop.com/quiz/ai-and-jobs-quiz-2027-15-questions-in-7-minutes-stuket-1908983) | Stuket | India | Hackathon | Onsite | 2027-01-24 |
+| [AI Is Changing Software Engineering: Are You Ready for What ...](https://unstop.com/workshops-webinars/ai-is-changing-software-engineering-are-you-ready-for-what-the-industry-expects-techbairn-research-1909410) | TechBairn Research | India | Hackathon | Onsite | 2027-01-26 |
 | [Software Engineer Intern](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217) | Acuity Insurance | Remote in USA, Sheboygan, | Internship | Remote | — |
 | [Modelling Resident](https://jobs.ashbyhq.com/adaption/3acd56ba-3085-441e-ba75-e6252ce3d566/application) | Adaption Labs | Remote in USA | Internship | Remote | — |
 | [Careers at Adobe](https://careers.adobe.com/us/en/) | Adobe | India | Internship | Onsite | — |
@@ -214,18 +214,18 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Research Scientist Intern](https://jobs.ashbyhq.com/pluralis-research/c8f78978-a693-4863-bcc0-66af5c3fd0be/application?embed=true) | Pluralis Research | Remote in USA, Remote in  | Internship | Remote | — |
 | [Research Intern](https://jobs.ashbyhq.com/pramaana-labs/83f179da-9bc8-4146-b217-817b79e78fa0/application?embed=true) | Pramaana Labs | Palo Alto, CA, Bengaluru, | Internship | Onsite | — |
 | [System Architecture Intern](https://www.psiquantum.com/apply?gh_jid=7695577003) | PsiQuantum | Palo Alto, CA, Bristol, U | Internship | Remote | — |
-| [IT Intern - Software Development](https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470) | Publishers Circulation Fulfi | Remote in USA | Internship | Remote | — |
 | [Enablement/Center of Excellence Intern](https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(DE-CoE)-CA-95054/62724844/?ats=successfactors) | Qualitest | Remote in USA | Internship | Remote | — |
 | [Agentic AI Solutions Intern](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3/application?embed=true) | Rescale | Remote in USA | Internship | Remote | — |
 | [Data Engineer Intern](https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716) | Riot Games | Remote in USA | Internship | Remote | — |
 | [Marketing & Operations Analytics Co-op - Strategy & Analytic...](https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Marketing---Ops-Analytics-Co-Op_JR101345) | Risepoint | Remote in USA | Internship | Remote | — |
 | [Upstream Intern - Impact](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Upstream--IMPACT-_333563-1) | S&P Global | Houston, TX, Washington,  | Internship | Onsite | — |
-| [Software Engineer Intern](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771) | Salesforce | Palo Alto, CA, Seattle, W | Internship | Onsite | — |
+| [Software Engineer Intern](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771) | Salesforce | Remote / Various | Internship | Remote | — |
 | [Safety Research Scholar Intern](https://job-boards.greenhouse.io/scaleai/jobs/4744402005) | Scale AI | Remote in USA | Internship | Remote | — |
 | [Data Science Generative AI Intern](https://schnucks.wd5.myworkdayjobs.com/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/XMLNAME-2027-Data-Science---Generative-AI-Internship_R-0043971) | Schnucks | St. Louis, MO, Missouri,  | Internship | Onsite | — |
 | [Software Engineer Intern - Edge Engineering, Client Software](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors) | Seagate Technology | Bloomington, MN, Fremont, | Internship | Remote | — |
 | [Infrastructure & Security Software Engineer Intern - Electro...](https://siemens.avature.net/en_US/externaljobs/JobDetail/532871) | Siemens | Remote in USA | Internship | Remote | — |
 | [Scientific ML for Fluid Dynamics Simulations Intern](https://siemens.avature.net/en_US/externaljobs/JobDetail/531764) | Siemens | Remote in USA, Princeton, | Internship | Remote | — |
+| [Research Fellow](https://job-boards.greenhouse.io/snorkelai/jobs/6175199004) | Snorkel AI | SF, Remote in USA, NYC | Internship | Remote | — |
 | [Research Intern - Autonomy](https://job-boards.greenhouse.io/stackav/jobs/5287594007) | StackAV | Remote in USA, Pittsburgh | Internship | Remote | — |
 | [Brands Student Program Intern - Jeep](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500) | Stellantis | Auburn Hills, MI, Remote  | Internship | Remote | — |
 | [Software Engineer Intern](https://jobs.ashbyhq.com/subtotal/3891929c-0ee6-46ea-a833-4efba2862801/application?embed=true) | Subtotal | Remote in USA | Internship | Remote | — |
@@ -254,7 +254,7 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 ## Active Opportunities
 
 The 50 most recently added active opportunities across all categories.
-[View all 3575 on the website.](https://athul-s-369.github.io/Placement_Pulse)
+[View all 3578 on the website.](https://athul-s-369.github.io/Placement_Pulse)
 
 | Role | Company | Location | Category | Mode | Deadline |
 |------|---------|----------|----------|------|----------|
@@ -262,6 +262,9 @@ The 50 most recently added active opportunities across all categories.
 | [Rangreza || Fashion Showcase](https://unstop.com/events/rangreza-fashion-showcase-kaizen27-iit-dehi-1908489) | IIT Dehi | India | Hackathon | Onsite | 2027-02-07 |
 | [Boeing National Aeromodelling Competition](https://unstop.com/competitions/boeing-national-aeromodelling-competition-kiit-deemed-to-be-university-1908350) | KIIT Deemed to be University | India | Hackathon | Onsite | 2027-02-11 |
 | [MockAgent AI Hackathon 2027 – Build, Test & Innovate AI Agen...](https://unstop.com/hackathons/mockagent-ai-hackathon-2027-build-test-innovate-ai-agents-mockagent-ai-innovation-challenge-2027-mockagent-1908207) | Mockagent | India | Hackathon | Onsite | 2027-01-14 |
+| [Echelon 2.0 AIxCyberSecurity Hackathon](https://unstop.com/hackathons/echelon-20-aixcybersecurity-hackathon-acm-nit-surat-1903911) | ACM NIT Surat | India | Hackathon | Onsite | 2027-03-21 |
+| [AI and Jobs Quiz 2027: 15 questions in 7 minutes](https://unstop.com/quiz/ai-and-jobs-quiz-2027-15-questions-in-7-minutes-stuket-1908983) | Stuket | India | Hackathon | Onsite | 2027-01-24 |
+| [PROMPT TO PIXEL | VEKTO ’27 × OSEN Tech Fest](https://unstop.com/hackathons/prompt-to-pixel-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-col-1909299) | Government Polytechnic Colle | India | Hackathon | Onsite | 2027-01-12 |
 | [AI Voice Evaluation Specialist](https://job-boards.greenhouse.io/innodatainc/jobs/4508284009) | Innodata | Remote in Canada | Fresher Job | Remote | Open |
 | [Robo Drive](https://unstop.com/competitions/robo-drive-meraki-2027-indian-institute-of-information-technology-iiit-una-1906285) | Indian Institute of Informat | India | Hackathon | Onsite | 2027-01-31 |
 | [Non Tech Execution Workshop](https://unstop.com/workshops-webinars/non-tech-execution-workshop-xcifus-1892199) | XCIFUS | India | Hackathon | Onsite | 2027-01-10 |
@@ -305,9 +308,6 @@ The 50 most recently added active opportunities across all categories.
 | [Automation Specialist Intern](https://ats.rippling.com/veracityinsurance-careers/jobs/e0e9d2a0-6877-4e2b-a8be-cc0f79ceaf7f) | Veracity Insurance Solutions | Remote in USA, Pleasant G | Internship | Remote | Open |
 | [Software Development Intern](https://job-boards.greenhouse.io/eginterns/jobs/8770427002) | E-gineering | Indianapolis, IN | Internship | Onsite | Open |
 | [Egocentric Video Data Contributor](https://ats.rippling.com/perle/jobs/52a3f5ca-3d2e-41ef-b407-9fdd16015f2c) | Perle | Remote in USA, Remote in  | Fresher Job | Remote | Open |
-| [Product Manager](https://careers.landisgyr.com/job/United-States-(Remote)-Product-Manager/1440735933/?ats=successfactors) | Landis+Gyr | Remote in USA | Fresher Job | Remote | Open |
-| [Software Engineer 1 New Grad](https://collegeboard.wd1.myworkdayjobs.com/CBCareers/job/Remote---USA/Software-Engineer-I--New-Grad-_REQ002974-1) | College Board | Remote in USA, United Sta | Fresher Job | Remote | Open |
-| [Simulation Software Engineer](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Simulation-Software-Engineer_R24263) | Lanteris Space Systems | San Jose, CA, Remote in U | Fresher Job | Remote | Open |
 
 ---
 
@@ -316,7 +316,7 @@ The 50 most recently added active opportunities across all categories.
 | Category | Total |
 |----------|-------|
 | [Fresher Job](categories/fresher-job/) | 1558 |
-| [Hackathon](categories/hackathon/) | 1016 |
+| [Hackathon](categories/hackathon/) | 1019 |
 | [Internship](categories/internship/) | 995 |
 | [Open Source Program](categories/open-source-program/) | 2 |
 | [Fellowship](categories/fellowship/) | 2 |
@@ -367,6 +367,6 @@ The 50 most recently added active opportunities across all categories.
 
 <sub>Open-source &nbsp;·&nbsp; No paid APIs &nbsp;·&nbsp; 100% free &nbsp;·&nbsp; Built for Indian students</sub>
 
-<sub>Last generated: 2027-01-01 07:31 UTC</sub>
+<sub>Last generated: 2027-01-01 16:54 UTC</sub>
 
 </div>

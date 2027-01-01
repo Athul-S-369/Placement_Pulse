@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Novato, CA, San Jose, CA, St. Louis, MO, Alpharetta, GA, NYC
+- **Categories:** Internship, Fresher Job
+- **Locations:** Jacksonville, FL, Hartford, CT, St. Louis, MO, Novato, CA, Sunnyvale, CA
 
 ## Current Opportunities
 

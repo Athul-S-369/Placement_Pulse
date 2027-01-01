@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Waukegan, IL, Madison, WI, Oakland, CA, Calgary, AB, Canada, Alameda, CA
+- **Locations:** Calgary, AB, Canada, Radcliff, KY, Princeton, NJ, Alameda, CA, Madison, WI
 
 ## Current Opportunities
 

@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Fresher Job, Internship
-- **Locations:** Goleta, CA, Arlington, VA, Indianapolis, IN, Huntsville, AL, Remote in USA, Richardson, TX
+- **Categories:** Internship, Fresher Job
+- **Locations:** Longueuil, QC, Canada, Cedar Rapids, IA, Indianapolis, IN, Remote in USA, Richardson, TX, Fort Wayne, IN
 
 ## Current Opportunities
 

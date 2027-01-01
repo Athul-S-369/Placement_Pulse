@@ -5,7 +5,7 @@
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Albany, GA, Irvine, CA, Brooklyn, NY, Queens, NY, Rochester, NY, Coppell, TX
+- **Locations:** Coppell, TX, Irvine, CA, Plainview, NY, Albany, GA, Rochester, NY
 
 ## Current Opportunities
 
