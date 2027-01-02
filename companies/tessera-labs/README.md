@@ -1,11 +1,11 @@
 # 🏢 Tessera Labs
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-01*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** San Jose, CA, Remote in USA, NYC, Remote in USA
+- **Locations:** Remote in USA, San Jose, CA, Remote in USA, NYC
 
 ## Current Opportunities
 

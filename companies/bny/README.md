@@ -1,11 +1,11 @@
 # 🏢 BNY
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2027-01-01*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Houston, TX, Pittsburgh, PA, Manchester, UK, Lake Mary, FL
+- **Locations:** Manchester, UK, Lake Mary, FL, Houston, TX, Pittsburgh, PA
 
 ## Current Opportunities
 

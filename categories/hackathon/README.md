@@ -1,13 +1,14 @@
 # 🏆 Hackathon
 
-**175 active** | **844 expired** | **1019 total**
+**172 active** | **848 expired** | **1020 total**
 
-*Last updated: 2027-01-01*
+*Last updated: 2027-01-02*
 
 ## Active Opportunities
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [IPL Auction](https://unstop.com/competitions/ipl-auction-e-summit-2027-iiitn-1910789) | Indian Institute of Information Technology (IIIT), Nagpur | India | 🏢 Onsite | — | 2027-01-15 | Unstop |
 | [Stuket Growth Challenge 2027: a live marketing project for student teams](https://unstop.com/competitions/stuket-growth-challenge-2027-a-live-marketing-project-for-student-teams-stuketin-1908950) | Stuket.in | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
 | [Rangreza || Fashion Showcase](https://unstop.com/events/rangreza-fashion-showcase-kaizen27-iit-dehi-1908489) | IIT Dehi | India | 🏢 Onsite | — | 2027-02-07 | Unstop |
 | [Boeing National Aeromodelling Competition](https://unstop.com/competitions/boeing-national-aeromodelling-competition-kiit-deemed-to-be-university-1908350) | KIIT Deemed to be University | India | 🏢 Onsite | — | 2027-02-11 | Unstop |
@@ -53,7 +54,6 @@
 | [Chaos Captain - Campus Ambassador Program 2027](https://unstop.com/competitions/chaos-captain-campus-ambassador-program-2027-iim-bangalore-1893683) | IIM Bangalore | India | 🏢 Onsite | — | 2027-01-02 | Unstop |
 | [AWS Student Community Day : Dehradun](https://unstop.com/conferences/aws-student-community-day-dehradun-jb-institute-of-technology-jbit-dehradun-1889624) | JB Institute of Technology - [JBIT], Dehradun | India | 🏢 Onsite | — | 2027-03-20 | Unstop |
 | [SSOJet Hackathon India 2027: Build a B2B SaaS App](https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873) | SSOJET | India | 🏢 Onsite | — | 2027-02-28 | Unstop |
-| [Wellness Vault – National Health-Tech Hackathon | ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity](https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657) | VNIT Ventures Vault Foundation (V3F) | India | 🏢 Onsite | — | 2027-01-01 | Unstop |
 | [MESH CUP 2027 – The Great Indian Campus Battle](https://unstop.com/competitions/mesh-cup-2027-the-great-indian-campus-battle-campusmesh-1889707) | CampusMesh | India | 🏢 Onsite | — | 2027-01-30 | Unstop |
 | [Colours of Branding](https://unstop.com/competitions/colours-of-branding-lal-bahadur-shastri-institute-of-management-lbsim-delhi-1878209) | Lal Bahadur Shastri Institute of Management (LBSIM), Delhi | India | 🏢 Onsite | — | 2027-01-20 | Unstop |
 | [Global Insights](https://unstop.com/competitions/global-insights-itm-business-school-kharghar-mumbai-1889342) | ITM Business School, Kharghar, Mumbai | India | 🏢 Onsite | — | 2027-01-24 | Unstop |
@@ -90,7 +90,6 @@
 | [HACKMoR 2027](https://unstop.com/hackathons/hackmor-2027-manav-rachna-university-faridabad-1851375) | Manav Rachna University (MRU), Faridabad | India | 🏢 Onsite | — | 2027-01-07 | Unstop |
 | [HackTheThrone Hackathon](https://unstop.com/hackathons/hackthethrone-hackathon-hackwithpune-1874819) | HackWithPune | India | 🏢 Onsite | — | 2027-01-22 | Unstop |
 | [Coderrr Hackathon 001 — ₹30,000 Cash Prize Pool](https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821) | Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra | India | 🏢 Onsite | — | 2027-01-09 | Unstop |
-| [Inner Circle Hack '26](https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073) | Jaypee Institute of Information Technology (JIIT), Noida | India | 🏢 Onsite | — | 2027-01-01 | Unstop |
 | [Boardroom Crisis 2026](https://unstop.com/competitions/boardroom-crisis-2026-pune-institute-of-business-management-1872466) | Pune Institute of Business Management | India | 🏢 Onsite | — | 2027-01-27 | Unstop |
 | [GREEN INNOVATION CHALLENGE](https://unstop.com/competitions/green-innovation-challenge-bharati-vidyapeeth-deemed-to-be-university-college-of-architecture-pune-1872329) | Bharati Vidyapeeth (Deemed to be University) College of Architecture, Pune | India | 🏢 Onsite | — | 2027-01-05 | Unstop |
 | [CloudQuest - Guru nanak university hyderabad](https://unstop.com/quiz/cloudquest-guru-nanak-university-hyderabad-guru-nanak-university-secunderabad-telangana-1872331) | Guru Nanak University, Secunderabad, Telangana | India | 🏢 Onsite | — | 2027-01-05 | Unstop |
@@ -108,11 +107,16 @@
 | [Chakravyuh 2.0](https://unstop.com/competitions/chakravyuh-20-lal-bahadur-shastri-institute-of-management-1868695) | Lal Bahadur Shastri Institute of Management | India | 🏢 Onsite | — | 2027-01-18 | Unstop |
 | [AWS SBG SVSU Meetup 2027](https://unstop.com/conferences/aws-sbg-svsu-meetup-2027-aws-sbg-svsu-1868364) | AWS SBG SVSU | India | 🏢 Onsite | — | 2027-01-29 | Unstop |
 | [HackNovax'27](https://unstop.com/hackathons/hacknovax27-hacknovax27-saveetha-school-of-engineering-1864049) | SAVEETHA SCHOOL OF ENGINEERING | India | 🏢 Onsite | — | 2027-01-24 | Unstop |
+| [Quackathon - 24-Hour Coding Agent Hackathon by Produck](https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011) | Produck | India | 🏢 Onsite | — | 2027-01-06 | Unstop |
 
 ## Recently Expired
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
+| [OpenVerse '26](https://unstop.com/hackathons/openverse-26-campus-code-1821473) | Campus Code | India | 🏢 Onsite | — | 2027-01-01 | Unstop |
+| [Stratagem 2026 - 27](https://unstop.com/competitions/stratagem-2026-27-fore-school-of-management-new-delhi-1851396) | FORE School of Management (FSM), New Delhi | India | 🏢 Onsite | — | 2027-01-01 | Unstop |
+| [Inner Circle Hack '26](https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073) | Jaypee Institute of Information Technology (JIIT), Noida | India | 🏢 Onsite | — | 2027-01-01 | Unstop |
+| [Wellness Vault – National Health-Tech Hackathon | ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity](https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657) | VNIT Ventures Vault Foundation (V3F) | India | 🏢 Onsite | — | 2027-01-01 | Unstop |
 | [Can you solve what 4100+ professionals were struggling with?](https://unstop.com/competitions/can-you-solve-what-4100-professionals-were-struggling-with-generally-critical-1710246) | Generally Critical | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [Hack Uttar Pradesh 2026](https://unstop.com/hackathons/hack-uttar-pradesh-2026-riwa-creatives-1817499) | Riwa Creatives | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [PDH Open Tech & Innovation Challenge 2026](https://unstop.com/competitions/pdh-tech-ecosystem-chapter-builder-challenge-2026-prayagraj-devhub-1829032) | Prayagraj DevHub | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
@@ -129,7 +133,3 @@
 | [Exclusive MBA Event: Accelerate Your Career at Access MBA Bangalore](https://unstop.com/conferences/exclusive-mba-event-accelerate-your-career-at-access-mba-bangalore-advent-group-1870605) | Advent Group | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [Free GenAI Masterclass 2027 – Explore Generative AI & AI Tools](https://unstop.com/workshops-webinars/free-genai-masterclass-2027-explore-generative-ai-ai-tools-netcradus-private-limited-1900914) | Netcradus Private Limited | India | 🏢 Onsite | — | 2026-12-31 | Unstop |
 | [Buildfest 2026](https://unstop.com/hackathons/buildfest-2026-learnix-labs-1814814) | Learnix Labs | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
-| [WinterArc: 30 Days of Money](https://unstop.com/competitions/winterarc-30-days-of-money-fined-1819963) | Fined | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
-| [BIOFORGE 2026 – Interdisciplinary Healthcare Innovation Hackathon](https://unstop.com/hackathons/bioforge-2026-interdisciplinary-healthcare-innovation-hackathon-dayananda-sagar-college-of-engineering-dsce-b-1819682) | Dayananda Sagar College of Engineering (DSCE), Bengaluru | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
-| [HansInnoverse 2.0](https://unstop.com/competitions/hansinnoverse-20-ordinateur-1803411) | Ordinateur | India | 🏢 Onsite | — | 2026-12-30 | Unstop |
-| [Ecoyaan Reel Revolution](https://unstop.com/events/ecoyaan-reel-revolution-ecoyaan-1832565) | Ecoyaan | India | 🏢 Onsite | — | 2026-12-30 | Unstop |

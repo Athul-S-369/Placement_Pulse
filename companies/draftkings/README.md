@@ -1,11 +1,11 @@
 # 🏢 DraftKings
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2027-01-01*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Remote in USA, Boston, MA, Remote in Canada
+- **Locations:** Remote in Canada, Remote in USA, Boston, MA
 
 ## Current Opportunities
 

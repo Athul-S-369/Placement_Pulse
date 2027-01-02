@@ -1,11 +1,11 @@
 # 🏢 Major League Baseball
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-01*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Baltimore, MD, Phoenix, AZ
+- **Locations:** Phoenix, AZ, Baltimore, MD
 
 ## Current Opportunities
 

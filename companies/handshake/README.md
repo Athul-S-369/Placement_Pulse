@@ -1,11 +1,11 @@
 # 🏢 Handshake
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-01*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Remote in USA, SF
+- **Locations:** SF, Remote in USA
 
 ## Current Opportunities
 

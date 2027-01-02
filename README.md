@@ -6,11 +6,11 @@
 
 **India's open-source aggregator for software internships, fresher jobs,<br>hackathons, fellowships, and placement opportunities.**
 
-[![Opportunities](https://img.shields.io/badge/Opportunities-3578-0d1117?style=flat-square&labelColor=0d1117&color=c9a84c)](#active-opportunities)
-[![Active](https://img.shields.io/badge/Active-2733-0d1117?style=flat-square&labelColor=0d1117&color=10b981)](#active-opportunities)
-[![Companies](https://img.shields.io/badge/Companies-2779-0d1117?style=flat-square&labelColor=0d1117&color=3b82f6)](#companies)
+[![Opportunities](https://img.shields.io/badge/Opportunities-3579-0d1117?style=flat-square&labelColor=0d1117&color=c9a84c)](#active-opportunities)
+[![Active](https://img.shields.io/badge/Active-2730-0d1117?style=flat-square&labelColor=0d1117&color=10b981)](#active-opportunities)
+[![Companies](https://img.shields.io/badge/Companies-2780-0d1117?style=flat-square&labelColor=0d1117&color=3b82f6)](#companies)
 [![India Only](https://img.shields.io/badge/India-Only-0d1117?style=flat-square&labelColor=FF9933&color=138808)](#)
-[![Updated](https://img.shields.io/badge/Updated-Jan%2001%202027-0d1117?style=flat-square&labelColor=0d1117&color=64748b)](#)
+[![Updated](https://img.shields.io/badge/Updated-Jan%2002%202027-0d1117?style=flat-square&labelColor=0d1117&color=64748b)](#)
 
 [Latest Run](#latest-run) &nbsp;·&nbsp;
 [Active Opportunities](#active-opportunities) &nbsp;·&nbsp;
@@ -37,9 +37,9 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 
 ## Latest Run
 
-**January 01, 2027** &nbsp;—&nbsp; **100** Fresher Job &nbsp;·&nbsp; **93** Internship &nbsp;·&nbsp; **6** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
+**January 02, 2027** &nbsp;—&nbsp; **100** Fresher Job &nbsp;·&nbsp; **93** Internship &nbsp;·&nbsp; **4** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
 
-**205 opportunities** added or updated in the latest run (January 01, 2027).
+**203 opportunities** added or updated in the latest run (January 02, 2027).
 
 | Role | Company | Location | Category | Mode | Deadline |
 |------|---------|----------|----------|------|----------|
@@ -146,11 +146,9 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Data Engineer](https://apply.workable.com/neurohire-dot-a-i/j/C81E83EEFA/apply) | neurohire.ai | Remote in Canada | Fresher Job | Remote | — |
 | [C++ Developer](https://job-boards.eu.greenhouse.io/thinkcellsoftware/jobs/4844280101) | think-cell | Remote in UK | Fresher Job | Remote | — |
 | [Echelon 2.0 AIxCyberSecurity Hackathon](https://unstop.com/hackathons/echelon-20-aixcybersecurity-hackathon-acm-nit-surat-1903911) | ACM NIT Surat | India | Hackathon | Onsite | 2027-03-21 |
-| [PROMPT TO PIXEL | VEKTO ’27 × OSEN Tech Fest](https://unstop.com/hackathons/prompt-to-pixel-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-col-1909299) | Government Polytechnic Colle | India | Hackathon | Onsite | 2027-01-12 |
+| [IPL Auction](https://unstop.com/competitions/ipl-auction-e-summit-2027-iiitn-1910789) | Indian Institute of Informat | India | Hackathon | Onsite | 2027-01-15 |
 | [TIH Aqua Venture](https://unstop.com/competitions/tih-aqua-venture-udgam27-iit-guwahati-1909716) | Indian Institute of Technolo | India | Hackathon | Onsite | 2027-01-24 |
 | [BIZQUIZ: THE BUSINESS QUIZ COMPETITION](https://unstop.com/competitions/bizquiz-the-business-quiz-competition-commxcelsior-2027-kamala-nehru-college-knc-du-delhi-1908011) | Kamala Nehru College (KNC),  | India | Hackathon | Onsite | 2027-01-20 |
-| [Job Readiness Challenge 2027: 15 questions and your CV](https://unstop.com/quiz/job-readiness-challenge-2027-15-questions-and-your-cv-stuket-1908917) | Stuket | India | Hackathon | Onsite | 2027-01-17 |
-| [AI Is Changing Software Engineering: Are You Ready for What ...](https://unstop.com/workshops-webinars/ai-is-changing-software-engineering-are-you-ready-for-what-the-industry-expects-techbairn-research-1909410) | TechBairn Research | India | Hackathon | Onsite | 2027-01-26 |
 | [Software Engineer Intern](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217) | Acuity Insurance | Remote in USA, Sheboygan, | Internship | Remote | — |
 | [Modelling Resident](https://jobs.ashbyhq.com/adaption/3acd56ba-3085-441e-ba75-e6252ce3d566/application) | Adaption Labs | Remote in USA | Internship | Remote | — |
 | [Careers at Adobe](https://careers.adobe.com/us/en/) | Adobe | India | Internship | Onsite | — |
@@ -226,6 +224,7 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Infrastructure & Security Software Engineer Intern - Electro...](https://siemens.avature.net/en_US/externaljobs/JobDetail/532871) | Siemens | Remote in USA | Internship | Remote | — |
 | [Scientific ML for Fluid Dynamics Simulations Intern](https://siemens.avature.net/en_US/externaljobs/JobDetail/531764) | Siemens | Remote in USA, Princeton, | Internship | Remote | — |
 | [Research Fellow](https://job-boards.greenhouse.io/snorkelai/jobs/6175199004) | Snorkel AI | SF, Remote in USA, NYC | Internship | Remote | — |
+| [Software Developer Intern](https://boards.greenhouse.io/embed/job_app?token=7905463) | Squarepoint Capital | Remote / Various | Internship | Remote | — |
 | [Research Intern - Autonomy](https://job-boards.greenhouse.io/stackav/jobs/5287594007) | StackAV | Remote in USA, Pittsburgh | Internship | Remote | — |
 | [Brands Student Program Intern - Jeep](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500) | Stellantis | Auburn Hills, MI, Remote  | Internship | Remote | — |
 | [Software Engineer Intern](https://jobs.ashbyhq.com/subtotal/3891929c-0ee6-46ea-a833-4efba2862801/application?embed=true) | Subtotal | Remote in USA | Internship | Remote | — |
@@ -233,7 +232,6 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Software Application Developer Intern](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002570) | Trinzic | Remote in USA, Silver Spr | Internship | Remote | — |
 | [Research Engineer Intern - Core Platform](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true) | Twin Labs | Remote in Finland, Remote | Internship | Remote | — |
 | [Student Intern](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1) | University Corporation for A | Remote in USA, Boulder, C | Internship | Remote | — |
-| [Data Engineer Intern](https://uop.avature.net/careers/JobDetail/26122) | University of Phoenix | Remote in USA | Internship | Remote | — |
 | [Applied Scientist Intern](https://careers.upstart.com/jobs?gh_jid=8213476) | Upstart | Remote in USA | Internship | Remote | — |
 | [AI Engineering Intern](https://careers.gov2x.com/jobs/63949?icims=1&lang=en-us) | V2X | Indianapolis, IN | Internship | Onsite | — |
 | [Automation Specialist Intern](https://ats.rippling.com/veracityinsurance-careers/jobs/e0e9d2a0-6877-4e2b-a8be-cc0f79ceaf7f) | Veracity Insurance Solutions | Remote in USA, Pleasant G | Internship | Remote | — |
@@ -254,10 +252,11 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 ## Active Opportunities
 
 The 50 most recently added active opportunities across all categories.
-[View all 3578 on the website.](https://athul-s-369.github.io/Placement_Pulse)
+[View all 3579 on the website.](https://athul-s-369.github.io/Placement_Pulse)
 
 | Role | Company | Location | Category | Mode | Deadline |
 |------|---------|----------|----------|------|----------|
+| [IPL Auction](https://unstop.com/competitions/ipl-auction-e-summit-2027-iiitn-1910789) | Indian Institute of Informat | India | Hackathon | Onsite | 2027-01-15 |
 | [Stuket Growth Challenge 2027: a live marketing project for s...](https://unstop.com/competitions/stuket-growth-challenge-2027-a-live-marketing-project-for-student-teams-stuketin-1908950) | Stuket.in | India | Hackathon | Onsite | 2027-01-31 |
 | [Rangreza || Fashion Showcase](https://unstop.com/events/rangreza-fashion-showcase-kaizen27-iit-dehi-1908489) | IIT Dehi | India | Hackathon | Onsite | 2027-02-07 |
 | [Boeing National Aeromodelling Competition](https://unstop.com/competitions/boeing-national-aeromodelling-competition-kiit-deemed-to-be-university-1908350) | KIIT Deemed to be University | India | Hackathon | Onsite | 2027-02-11 |
@@ -307,7 +306,6 @@ The 50 most recently added active opportunities across all categories.
 | [Engineering/Program Management Intern](https://careers.modine.com/job/Remote-EngineeringProgram-Management-Intern/1440080900/?ats=successfactors) | Modine | Remote in USA | Internship | Remote | Open |
 | [Automation Specialist Intern](https://ats.rippling.com/veracityinsurance-careers/jobs/e0e9d2a0-6877-4e2b-a8be-cc0f79ceaf7f) | Veracity Insurance Solutions | Remote in USA, Pleasant G | Internship | Remote | Open |
 | [Software Development Intern](https://job-boards.greenhouse.io/eginterns/jobs/8770427002) | E-gineering | Indianapolis, IN | Internship | Onsite | Open |
-| [Egocentric Video Data Contributor](https://ats.rippling.com/perle/jobs/52a3f5ca-3d2e-41ef-b407-9fdd16015f2c) | Perle | Remote in USA, Remote in  | Fresher Job | Remote | Open |
 
 ---
 
@@ -316,7 +314,7 @@ The 50 most recently added active opportunities across all categories.
 | Category | Total |
 |----------|-------|
 | [Fresher Job](categories/fresher-job/) | 1558 |
-| [Hackathon](categories/hackathon/) | 1019 |
+| [Hackathon](categories/hackathon/) | 1020 |
 | [Internship](categories/internship/) | 995 |
 | [Open Source Program](categories/open-source-program/) | 2 |
 | [Fellowship](categories/fellowship/) | 2 |
@@ -342,13 +340,13 @@ The 50 most recently added active opportunities across all categories.
 
 ## Archive
 
-- [January 01, 2027 — Today](daily/2027/January/2027-01-01.md)
+- [January 02, 2027 — Today](daily/2027/January/2027-01-02.md)
+- [January 01, 2027](daily/2027/January/2027-01-01.md)
 - [December 31, 2026](daily/2026/December/2026-12-31.md)
 - [December 30, 2026](daily/2026/December/2026-12-30.md)
 - [December 29, 2026](daily/2026/December/2026-12-29.md)
 - [December 28, 2026](daily/2026/December/2026-12-28.md)
 - [December 27, 2026](daily/2026/December/2026-12-27.md)
-- [December 26, 2026](daily/2026/December/2026-12-26.md)
 
 [Full archive](daily/)
 
@@ -367,6 +365,6 @@ The 50 most recently added active opportunities across all categories.
 
 <sub>Open-source &nbsp;·&nbsp; No paid APIs &nbsp;·&nbsp; 100% free &nbsp;·&nbsp; Built for Indian students</sub>
 
-<sub>Last generated: 2027-01-01 22:26 UTC</sub>
+<sub>Last generated: 2027-01-02 06:59 UTC</sub>
 
 </div>

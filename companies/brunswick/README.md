@@ -1,11 +1,11 @@
 # 🏢 Brunswick
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-01*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Urbana, IL, Oshkosh, WI
+- **Locations:** Oshkosh, WI, Urbana, IL
 
 ## Current Opportunities
 

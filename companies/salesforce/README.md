@@ -1,11 +1,11 @@
 # 🏢 Salesforce
 
-**10 active opportunities** | **10 total tracked** | *Last updated: 2027-01-01*
+**10 active opportunities** | **10 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Hackathon, Internship, Fresher Job
-- **Locations:** Indianapolis, IN, Dallas, TX, Indianapolis, IN, Atlanta, GA, Palo Alto, CA, Seattle, WA, Indianapolis, IN, SF, Dallas, TX, Bellevue, WA, Remote / Various, London, UK
+- **Locations:** Indianapolis, IN, Chicago, IL, Remote / Various, Indianapolis, IN, India, Palo Alto, CA, Seattle, WA, Indianapolis, IN, SF, Dallas, TX, Bellevue, WA
 
 ## Current Opportunities
 

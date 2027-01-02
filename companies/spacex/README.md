@@ -1,11 +1,11 @@
 # 🏢 SpaceX
 
-**12 active opportunities** | **12 total tracked** | *Last updated: 2027-01-01*
+**12 active opportunities** | **12 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Remote in UK, Remote in USA, Sunnyvale, CA, Redmond, WA, Bothell, WA
+- **Locations:** Palo Alto, CA, Redmond, WA, West Athens, CA, Texas, Remote in UK
 
 ## Current Opportunities
 

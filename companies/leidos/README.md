@@ -1,11 +1,11 @@
 # 🏢 Leidos
 
-**9 active opportunities** | **9 total tracked** | *Last updated: 2027-01-01*
+**9 active opportunities** | **9 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Remote in USA, Huntsville, AL, Reston, VA, Remote in USA, Shiloh, IL, Odenton, MD, Chesapeake, VA
+- **Locations:** Columbia, MD, Annapolis Junction, MD, Chesapeake, VA, Indianapolis, IN, Huntsville, AL
 
 ## Current Opportunities
 

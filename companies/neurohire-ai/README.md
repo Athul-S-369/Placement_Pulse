@@ -1,11 +1,11 @@
 # 🏢 neurohire.ai
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-01*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Remote in USA, Remote in Canada
+- **Locations:** Remote in Canada, Remote in USA
 
 ## Current Opportunities
 

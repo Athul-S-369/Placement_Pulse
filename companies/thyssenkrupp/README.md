@@ -1,11 +1,11 @@
 # 🏢 thyssenkrupp
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-01*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Toronto, ON, Canada, Remote / Various
+- **Locations:** Remote / Various, Toronto, ON, Canada
 
 ## Current Opportunities
 

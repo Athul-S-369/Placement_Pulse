@@ -1,6 +1,6 @@
 # 🏢 Jaypee Institute of Information Technology (JIIT), Noida
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2027-01-01*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Inner Circle Hack '26](https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073) | Jaypee Institute of Information Technology (JIIT), Noida | India | 🏢 Onsite | — | 2027-01-01 | Unstop |
 
 ## 📖 Interview Preparation
 

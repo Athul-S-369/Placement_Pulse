@@ -1,11 +1,11 @@
 # 🏢 Atria Group
 
-**13 active opportunities** | **13 total tracked** | *Last updated: 2027-01-01*
+**13 active opportunities** | **13 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Hartford, CT, Sunnyvale, CA, Dallas, TX, Thousand Oaks, CA, Plainview, NY
+- **Locations:** San Jose, CA, Jacksonville, FL, Alpharetta, GA, Chicago, IL, Thousand Oaks, CA
 
 ## Current Opportunities
 

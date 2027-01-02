@@ -1,11 +1,11 @@
 # 🏢 Saxon Global
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-01*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Denver, CO, Westchester County, NY
+- **Locations:** Westchester County, NY, Denver, CO
 
 ## Current Opportunities
 

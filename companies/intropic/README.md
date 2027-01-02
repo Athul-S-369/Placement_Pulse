@@ -1,11 +1,11 @@
 # 🏢 Intropic
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-01*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Internship
-- **Locations:** Remote / Various, London, UK
+- **Locations:** London, UK, Remote / Various
 
 ## Current Opportunities
 

@@ -1,11 +1,11 @@
 # 🏢 USM Business Systems
 
-**21 active opportunities** | **21 total tracked** | *Last updated: 2027-01-01*
+**21 active opportunities** | **21 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Bluemont, VA, Bloomington, MN, St. Louis, MO, Jefferson City, MO, El Segundo, CA
+- **Locations:** Chicago, IL, Alexandria, VA, Rochester, MI, Washington, DC, California City, CA
 
 ## Current Opportunities
 

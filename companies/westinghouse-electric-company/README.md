@@ -1,11 +1,11 @@
 # 🏢 Westinghouse Electric Company
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-01*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Palm Beach Gardens, FL, Cranberry Twp, PA
+- **Locations:** Cranberry Twp, PA, Palm Beach Gardens, FL
 
 ## Current Opportunities
 

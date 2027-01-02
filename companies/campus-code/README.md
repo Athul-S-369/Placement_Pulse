@@ -1,6 +1,6 @@
 # 🏢 Campus Code
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2027-01-01*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [OpenVerse '26](https://unstop.com/hackathons/openverse-26-campus-code-1821473) | Campus Code | India | 🏢 Onsite | — | 2027-01-01 | Unstop |
 
 ## 📖 Interview Preparation
 

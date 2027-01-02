@@ -1,6 +1,6 @@
 # 🏢 FORE School of Management (FSM), New Delhi
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2027-01-01*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
@@ -11,7 +11,6 @@
 
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
-| [Stratagem 2026 - 27](https://unstop.com/competitions/stratagem-2026-27-fore-school-of-management-new-delhi-1851396) | FORE School of Management (FSM), New Delhi | India | 🏢 Onsite | — | 2027-01-01 | Unstop |
 
 ## 📖 Interview Preparation
 

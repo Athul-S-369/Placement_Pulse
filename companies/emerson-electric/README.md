@@ -1,11 +1,11 @@
 # 🏢 Emerson Electric
 
-**3 active opportunities** | **3 total tracked** | *Last updated: 2027-01-01*
+**3 active opportunities** | **3 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Austin, TX, Houston, TX, Iowa
+- **Locations:** Iowa, Houston, TX, Austin, TX
 
 ## Current Opportunities
 

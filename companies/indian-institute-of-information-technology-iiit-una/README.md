@@ -1,6 +1,6 @@
 # 🏢 Indian Institute of Information Technology (IIIT), Una
 
-**1 active opportunities** | **1 total tracked** | *Last updated: 2027-01-01*
+**1 active opportunities** | **1 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 

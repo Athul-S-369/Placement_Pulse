@@ -1,11 +1,11 @@
 # 🏢 Aflac
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-01*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Remote in USA, United States, Remote in USA, Georgia
+- **Locations:** Remote in USA, Georgia, Remote in USA, United States
 
 ## Current Opportunities
 

@@ -1,11 +1,11 @@
 # 🏢 Collabera
 
-**9 active opportunities** | **9 total tracked** | *Last updated: 2027-01-01*
+**9 active opportunities** | **9 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Eagan, MN, Oakland, CA, Radcliff, KY, Madison, WI, Calgary, AB, Canada
+- **Locations:** Eagan, MN, Calgary, AB, Canada, Princeton, NJ, Oakland, CA, Alameda, CA
 
 ## Current Opportunities
 

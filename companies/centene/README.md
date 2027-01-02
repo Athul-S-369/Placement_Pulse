@@ -1,11 +1,11 @@
 # 🏢 Centene
 
-**4 active opportunities** | **4 total tracked** | *Last updated: 2027-01-01*
+**4 active opportunities** | **4 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Kansas, Pennsylvania, North Dakota, Delaware, Iowa, Washington, DC, Vermont, Connecticut, Texas, Florida, New Hampshire, South Carolina, South Dakota, Georgia, Mississippi, Tennessee, Virginia, Arkansas, Minnesota, Nebraska, Rhode Island, Kentucky, West Virginia, NYC, Maryland, Wisconsin, Maine, Massachusetts, North Carolina, Oklahoma, Missouri, Ohio, New Jersey, Indiana, Louisiana, Michigan, Illinois, Alabama, Remote in USA, Florida, Remote in USA, North Carolina, Missouri, Pennsylvania, Iowa, California, Texas, Florida, South Carolina, Georgia, Arizona, Tennessee, Colorado, NYC, Massachusetts, North Carolina, Missouri, Ohio, Indiana, Michigan, Illinois
+- **Locations:** Florida, Remote in USA, North Carolina, Missouri, Remote in USA, Kansas, Pennsylvania, North Dakota, Delaware, Iowa, Washington, DC, Vermont, Connecticut, Texas, Florida, New Hampshire, South Carolina, South Dakota, Georgia, Mississippi, Tennessee, Virginia, Arkansas, Minnesota, Nebraska, Rhode Island, Kentucky, West Virginia, NYC, Maryland, Wisconsin, Maine, Massachusetts, North Carolina, Oklahoma, Missouri, Ohio, New Jersey, Indiana, Louisiana, Michigan, Illinois, Alabama, Pennsylvania, Iowa, California, Texas, Florida, South Carolina, Georgia, Arizona, Tennessee, Colorado, NYC, Massachusetts, North Carolina, Missouri, Ohio, Indiana, Michigan, Illinois
 
 ## Current Opportunities
 

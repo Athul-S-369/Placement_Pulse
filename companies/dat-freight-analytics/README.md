@@ -1,11 +1,11 @@
 # 🏢 DAT Freight & Analytics
 
-**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-01*
+**2 active opportunities** | **2 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Fresher Job
-- **Locations:** Seattle, WA, Denver, CO
+- **Locations:** Denver, CO, Seattle, WA
 
 ## Current Opportunities
 

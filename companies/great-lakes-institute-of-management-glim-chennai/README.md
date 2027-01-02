@@ -1,6 +1,6 @@
 # 🏢 Great Lakes Institute of Management (GLIM), Chennai
 
-**0 active opportunities** | **1 total tracked** | *Last updated: 2027-01-01*
+**0 active opportunities** | **1 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 

@@ -1,11 +1,11 @@
 # 🏢 Apple
 
-**17 active opportunities** | **17 total tracked** | *Last updated: 2027-01-01*
+**17 active opportunities** | **17 total tracked** | *Last updated: 2027-01-02*
 
 ## Overview
 
 - **Categories:** Internship, Fresher Job
-- **Locations:** Austin, TX, Santa Clara, CA, Beaverton, OR, San Diego, CA, Lafayette, KS
+- **Locations:** San Jose, CA, Cupertino, CA, Austin, TX, Santa Clara, CA, San Diego, CA
 
 ## Current Opportunities
 
