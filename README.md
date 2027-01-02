@@ -6,9 +6,9 @@
 
 **India's open-source aggregator for software internships, fresher jobs,<br>hackathons, fellowships, and placement opportunities.**
 
-[![Opportunities](https://img.shields.io/badge/Opportunities-3579-0d1117?style=flat-square&labelColor=0d1117&color=c9a84c)](#active-opportunities)
-[![Active](https://img.shields.io/badge/Active-2730-0d1117?style=flat-square&labelColor=0d1117&color=10b981)](#active-opportunities)
-[![Companies](https://img.shields.io/badge/Companies-2780-0d1117?style=flat-square&labelColor=0d1117&color=3b82f6)](#companies)
+[![Opportunities](https://img.shields.io/badge/Opportunities-3585-0d1117?style=flat-square&labelColor=0d1117&color=c9a84c)](#active-opportunities)
+[![Active](https://img.shields.io/badge/Active-2736-0d1117?style=flat-square&labelColor=0d1117&color=10b981)](#active-opportunities)
+[![Companies](https://img.shields.io/badge/Companies-2786-0d1117?style=flat-square&labelColor=0d1117&color=3b82f6)](#companies)
 [![India Only](https://img.shields.io/badge/India-Only-0d1117?style=flat-square&labelColor=FF9933&color=138808)](#)
 [![Updated](https://img.shields.io/badge/Updated-Jan%2002%202027-0d1117?style=flat-square&labelColor=0d1117&color=64748b)](#)
 
@@ -37,9 +37,9 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 
 ## Latest Run
 
-**January 02, 2027** &nbsp;—&nbsp; **100** Fresher Job &nbsp;·&nbsp; **93** Internship &nbsp;·&nbsp; **4** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
+**January 02, 2027** &nbsp;—&nbsp; **100** Fresher Job &nbsp;·&nbsp; **92** Internship &nbsp;·&nbsp; **10** Hackathon &nbsp;·&nbsp; **2** Open Source Program &nbsp;·&nbsp; **2** Fellowship &nbsp;·&nbsp; **2** Student Ambassador
 
-**203 opportunities** added or updated in the latest run (January 02, 2027).
+**208 opportunities** added or updated in the latest run (January 02, 2027).
 
 | Role | Company | Location | Category | Mode | Deadline |
 |------|---------|----------|----------|------|----------|
@@ -145,10 +145,16 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Data Analyst](https://apply.workable.com/neurohire-dot-a-i/j/EFA503D5EE/apply) | neurohire.ai | Remote in USA | Fresher Job | Remote | — |
 | [Data Engineer](https://apply.workable.com/neurohire-dot-a-i/j/C81E83EEFA/apply) | neurohire.ai | Remote in Canada | Fresher Job | Remote | — |
 | [C++ Developer](https://job-boards.eu.greenhouse.io/thinkcellsoftware/jobs/4844280101) | think-cell | Remote in UK | Fresher Job | Remote | — |
-| [Echelon 2.0 AIxCyberSecurity Hackathon](https://unstop.com/hackathons/echelon-20-aixcybersecurity-hackathon-acm-nit-surat-1903911) | ACM NIT Surat | India | Hackathon | Onsite | 2027-03-21 |
-| [IPL Auction](https://unstop.com/competitions/ipl-auction-e-summit-2027-iiitn-1910789) | Indian Institute of Informat | India | Hackathon | Onsite | 2027-01-15 |
-| [TIH Aqua Venture](https://unstop.com/competitions/tih-aqua-venture-udgam27-iit-guwahati-1909716) | Indian Institute of Technolo | India | Hackathon | Onsite | 2027-01-24 |
-| [BIZQUIZ: THE BUSINESS QUIZ COMPETITION](https://unstop.com/competitions/bizquiz-the-business-quiz-competition-commxcelsior-2027-kamala-nehru-college-knc-du-delhi-1908011) | Kamala Nehru College (KNC),  | India | Hackathon | Onsite | 2027-01-20 |
+| [BIRTS INNOVATE 2027](https://unstop.com/hackathons/birts-innovate-2027-bansal-institute-of-research-technology-science-1911304) | Bansal Institute of Research | India | Hackathon | Onsite | 2027-01-20 |
+| [Kahani Apno Ki – Every Life Has a Story Worth Telling](https://unstop.com/competitions/kahani-apno-ki-every-life-has-a-story-worth-telling-devadiya-foundation-1909750) | Devadiya Foundation | India | Hackathon | Onsite | 2027-02-06 |
+| [PITCH PERFECT 8.0 – YES 2027](https://unstop.com/competitions/pitch-perfect-80-yes-2027-youth-entrepreneurship-summit-2027-iim-bodh-gaya-1911600) | Indian Institute of Manageme | India | Hackathon | Onsite | 2027-02-05 |
+| [Consulting Knights 2027](https://unstop.com/competitions/consulting-knights-2027-iim-kashipur-1909423) | Indian Institute of Manageme | India | Hackathon | Onsite | 2027-01-15 |
+| [NeuroVerse : Where Minds Meet Machines](https://unstop.com/competitions/neuroverse-where-minds-meet-machines--1910553) | Maulana Azad National Instit | India | Hackathon | Onsite | 2027-01-21 |
+| [BUILD WITH ADAPTION](https://unstop.com/hackathons/build-with-adaption-national-institute-of-technology-nit-delhi-1911508) | National Institute of Techno | India | Hackathon | Onsite | 2027-02-28 |
+| [PU Code Hackathon 4.0 | ₹3 Lakh Prize Pool](https://unstop.com/hackathons/pu-code-hackathon-40-rs3-lakh-prize-pool-parul-university-1906958) | Parul University | India | Hackathon | Onsite | 2027-02-26 |
+| [AgentSprint India 2027: AI Agent Hackathon](https://unstop.com/hackathons/agentsprint-india-2027-ai-agent-hackathon-studio-hexraei-1909602) | Studio Hexraei | India | Hackathon | Onsite | 2027-02-07 |
+| [HackXetra | TechXetra 2027 x Tezpur University](https://unstop.com/hackathons/hackxetra-techxetra-2027-x-tezpur-university-tezpur-university-1911309) | Tezpur University | India | Hackathon | Onsite | 2027-01-28 |
+| [Inflexion: A National Case Study Competition](https://unstop.com/competitions/inflexion-a-national-case-study-competition-xlri-delhi-1895426) | Xavier School of Management  | India | Hackathon | Onsite | 2027-01-16 |
 | [Software Engineer Intern](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217) | Acuity Insurance | Remote in USA, Sheboygan, | Internship | Remote | — |
 | [Modelling Resident](https://jobs.ashbyhq.com/adaption/3acd56ba-3085-441e-ba75-e6252ce3d566/application) | Adaption Labs | Remote in USA | Internship | Remote | — |
 | [Careers at Adobe](https://careers.adobe.com/us/en/) | Adobe | India | Internship | Onsite | — |
@@ -172,7 +178,6 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 | [Data Visualization Analyst Intern](https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---Remote/Data-Visualization-Analyst-Spring-Intern_JR15000) | Chemours | Remote in USA, Wilmington | Internship | Remote | — |
 | [Managed Care Pharmacy Resident - Product Strategy & Developm...](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Managed-Care-Resident---Evernorth---Remote-Hybrid--Product-Strategy---Development-_26015016) | Cigna Group | Bloomington, MN, Remote i | Internship | Remote | — |
 | [Software Development Intern](https://cisive.wd108.myworkdayjobs.com/Cisive/job/Remote---Maryland/Software-Development-Intern_JR100290) | Cisive | New Mexico, Washington, K | Internship | Onsite | — |
-| [AI Intern](https://jobs-cesi.icims.com/jobs/10965/ai-intern/job) | Cole Engineering Services | Remote / Various | Internship | Remote | — |
 | [Research Scientist Intern - Applied Scientist](https://jobs.ashbyhq.com/collinear-ai/ae85fd08-dfd8-42e5-9b3b-9921ba24742b/application?embed=true) | Collinear AI | SF, India, Bengaluru, Kar | Internship | Onsite | — |
 | [AI Engineering Intern](https://myjobs.adp.com/constelliscareers/cx/job-details?reqId=5001225003506) | Constellis | Remote in USA, Herndon, V | Internship | Remote | — |
 | [AI Engineer Intern](https://careers-cotiviti.icims.com/jobs/19531/job?mobile=true&needsRedirect=false) | Cotiviti | Remote in USA | Internship | Remote | — |
@@ -252,11 +257,17 @@ via [GitHub Actions](.github/workflows/daily_update.yml).
 ## Active Opportunities
 
 The 50 most recently added active opportunities across all categories.
-[View all 3579 on the website.](https://athul-s-369.github.io/Placement_Pulse)
+[View all 3585 on the website.](https://athul-s-369.github.io/Placement_Pulse)
 
 | Role | Company | Location | Category | Mode | Deadline |
 |------|---------|----------|----------|------|----------|
 | [IPL Auction](https://unstop.com/competitions/ipl-auction-e-summit-2027-iiitn-1910789) | Indian Institute of Informat | India | Hackathon | Onsite | 2027-01-15 |
+| [AgentSprint India 2027: AI Agent Hackathon](https://unstop.com/hackathons/agentsprint-india-2027-ai-agent-hackathon-studio-hexraei-1909602) | Studio Hexraei | India | Hackathon | Onsite | 2027-02-07 |
+| [Inflexion: A National Case Study Competition](https://unstop.com/competitions/inflexion-a-national-case-study-competition-xlri-delhi-1895426) | Xavier School of Management  | India | Hackathon | Onsite | 2027-01-16 |
+| [PITCH PERFECT 8.0 – YES 2027](https://unstop.com/competitions/pitch-perfect-80-yes-2027-youth-entrepreneurship-summit-2027-iim-bodh-gaya-1911600) | Indian Institute of Manageme | India | Hackathon | Onsite | 2027-02-05 |
+| [HackXetra | TechXetra 2027 x Tezpur University](https://unstop.com/hackathons/hackxetra-techxetra-2027-x-tezpur-university-tezpur-university-1911309) | Tezpur University | India | Hackathon | Onsite | 2027-01-28 |
+| [BIRTS INNOVATE 2027](https://unstop.com/hackathons/birts-innovate-2027-bansal-institute-of-research-technology-science-1911304) | Bansal Institute of Research | India | Hackathon | Onsite | 2027-01-20 |
+| [PU Code Hackathon 4.0 | ₹3 Lakh Prize Pool](https://unstop.com/hackathons/pu-code-hackathon-40-rs3-lakh-prize-pool-parul-university-1906958) | Parul University | India | Hackathon | Onsite | 2027-02-26 |
 | [Stuket Growth Challenge 2027: a live marketing project for s...](https://unstop.com/competitions/stuket-growth-challenge-2027-a-live-marketing-project-for-student-teams-stuketin-1908950) | Stuket.in | India | Hackathon | Onsite | 2027-01-31 |
 | [Rangreza || Fashion Showcase](https://unstop.com/events/rangreza-fashion-showcase-kaizen27-iit-dehi-1908489) | IIT Dehi | India | Hackathon | Onsite | 2027-02-07 |
 | [Boeing National Aeromodelling Competition](https://unstop.com/competitions/boeing-national-aeromodelling-competition-kiit-deemed-to-be-university-1908350) | KIIT Deemed to be University | India | Hackathon | Onsite | 2027-02-11 |
@@ -300,12 +311,6 @@ The 50 most recently added active opportunities across all categories.
 | [B-Plan Case Competition](https://unstop.com/competitions/b-plan-case-competition-entrepreneurship-cell-delhi-technological-university-dtu-new-delhi-1896065) | Entrepreneurship Cell ,Delhi | India | Hackathon | Onsite | 2027-01-20 |
 | [BRAND GRAVEYARD : PITCH THE RESURRECTION](https://unstop.com/competitions/brand-graveyard-pitch-the-resurrection-kamala-nehru-college-knc-du-delhi-1895323) | Kamala Nehru College (KNC),  | India | Hackathon | Onsite | 2027-01-20 |
 | [Business Intelligence Analyst - Real Estate](https://jobs.dayforcehcm.com/en-US/ccertified/CANDIDATEPORTAL/jobs/1210) | Career Certified | Remote in USA | Fresher Job | Remote | Open |
-| [PROMPT TO PROFIT – Turn Waste into Worth with AI](https://unstop.com/competitions/prompt-to-profit-turn-waste-into-worth-with-ai-pragati-engineering-college-pec-surampalem-1890631) | Pragati Engineering College  | India | Hackathon | Onsite | 2027-01-08 |
-| [AI Engineering Intern](https://myjobs.adp.com/constelliscareers/cx/job-details?reqId=5001225003506) | Constellis | Remote in USA, Herndon, V | Internship | Remote | Open |
-| [BIM & VDC AI Automation Intern](https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009) | Endeavour | Remote in USA | Internship | Remote | Open |
-| [Engineering/Program Management Intern](https://careers.modine.com/job/Remote-EngineeringProgram-Management-Intern/1440080900/?ats=successfactors) | Modine | Remote in USA | Internship | Remote | Open |
-| [Automation Specialist Intern](https://ats.rippling.com/veracityinsurance-careers/jobs/e0e9d2a0-6877-4e2b-a8be-cc0f79ceaf7f) | Veracity Insurance Solutions | Remote in USA, Pleasant G | Internship | Remote | Open |
-| [Software Development Intern](https://job-boards.greenhouse.io/eginterns/jobs/8770427002) | E-gineering | Indianapolis, IN | Internship | Onsite | Open |
 
 ---
 
@@ -314,7 +319,7 @@ The 50 most recently added active opportunities across all categories.
 | Category | Total |
 |----------|-------|
 | [Fresher Job](categories/fresher-job/) | 1558 |
-| [Hackathon](categories/hackathon/) | 1020 |
+| [Hackathon](categories/hackathon/) | 1026 |
 | [Internship](categories/internship/) | 995 |
 | [Open Source Program](categories/open-source-program/) | 2 |
 | [Fellowship](categories/fellowship/) | 2 |
@@ -365,6 +370,6 @@ The 50 most recently added active opportunities across all categories.
 
 <sub>Open-source &nbsp;·&nbsp; No paid APIs &nbsp;·&nbsp; 100% free &nbsp;·&nbsp; Built for Indian students</sub>
 
-<sub>Last generated: 2027-01-02 06:59 UTC</sub>
+<sub>Last generated: 2027-01-02 15:42 UTC</sub>
 
 </div>

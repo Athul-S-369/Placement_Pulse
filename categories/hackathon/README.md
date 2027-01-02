@@ -1,6 +1,6 @@
 # 🏆 Hackathon
 
-**172 active** | **848 expired** | **1020 total**
+**178 active** | **848 expired** | **1026 total**
 
 *Last updated: 2027-01-02*
 
@@ -9,6 +9,12 @@
 | Role | Company | Location | Mode | Stipend/Salary | Deadline | Source |
 |------|---------|----------|------|----------------|----------|--------|
 | [IPL Auction](https://unstop.com/competitions/ipl-auction-e-summit-2027-iiitn-1910789) | Indian Institute of Information Technology (IIIT), Nagpur | India | 🏢 Onsite | — | 2027-01-15 | Unstop |
+| [AgentSprint India 2027: AI Agent Hackathon](https://unstop.com/hackathons/agentsprint-india-2027-ai-agent-hackathon-studio-hexraei-1909602) | Studio Hexraei | India | 🏢 Onsite | — | 2027-02-07 | Unstop |
+| [Inflexion: A National Case Study Competition](https://unstop.com/competitions/inflexion-a-national-case-study-competition-xlri-delhi-1895426) | Xavier School of Management (XLRI), Delhi | India | 🏢 Onsite | — | 2027-01-16 | Unstop |
+| [PITCH PERFECT 8.0 – YES 2027](https://unstop.com/competitions/pitch-perfect-80-yes-2027-youth-entrepreneurship-summit-2027-iim-bodh-gaya-1911600) | Indian Institute of Management (IIM), Bodh Gaya | India | 🏢 Onsite | — | 2027-02-05 | Unstop |
+| [HackXetra | TechXetra 2027 x Tezpur University](https://unstop.com/hackathons/hackxetra-techxetra-2027-x-tezpur-university-tezpur-university-1911309) | Tezpur University | India | 🏢 Onsite | — | 2027-01-28 | Unstop |
+| [BIRTS INNOVATE 2027](https://unstop.com/hackathons/birts-innovate-2027-bansal-institute-of-research-technology-science-1911304) | Bansal Institute of Research, Technology & Science | India | 🏢 Onsite | — | 2027-01-20 | Unstop |
+| [PU Code Hackathon 4.0 | ₹3 Lakh Prize Pool](https://unstop.com/hackathons/pu-code-hackathon-40-rs3-lakh-prize-pool-parul-university-1906958) | Parul University | India | 🏢 Onsite | — | 2027-02-26 | Unstop |
 | [Stuket Growth Challenge 2027: a live marketing project for student teams](https://unstop.com/competitions/stuket-growth-challenge-2027-a-live-marketing-project-for-student-teams-stuketin-1908950) | Stuket.in | India | 🏢 Onsite | — | 2027-01-31 | Unstop |
 | [Rangreza || Fashion Showcase](https://unstop.com/events/rangreza-fashion-showcase-kaizen27-iit-dehi-1908489) | IIT Dehi | India | 🏢 Onsite | — | 2027-02-07 | Unstop |
 | [Boeing National Aeromodelling Competition](https://unstop.com/competitions/boeing-national-aeromodelling-competition-kiit-deemed-to-be-university-1908350) | KIIT Deemed to be University | India | 🏢 Onsite | — | 2027-02-11 | Unstop |
@@ -102,12 +108,6 @@
 | [Call for Papers: 12th Global Leadership Research Conference (GLRC 2027)| HR TRACK](https://unstop.com/conferences/call-for-papers-12th-global-leadership-research-conference-glrc-2027-hr-track-abs-noida-1867368) | Amity School of Business, Noida | India | 🏢 Onsite | — | 2027-01-25 | Unstop |
 | [Open Terminal Season 1](https://unstop.com/hackathons/open-terminal-season-1-eleccio-1867333) | eleccio | India | 🏢 Onsite | — | 2027-03-31 | Unstop |
 | [CADDATHON](https://unstop.com/hackathons/caddathon-cadd-centre-sriperumbudur-1866812) | Cadd Centre Sriperumbudur | India | 🏢 Onsite | — | 2027-01-03 | Unstop |
-| [HABITia 2027](https://unstop.com/competitions/habitia-2027-vesim-vivekanand-educational-societys-institute-of-management-1847628) | VESIM - Vivekanand Educational Society's Institute of Management | India | 🏢 Onsite | — | 2027-01-30 | Unstop |
-| [VishwaNova 2.0 - National Level Project Hackathon](https://unstop.com/hackathons/vishwanova-20-national-level-project-hackathon-mit-world-peace-university-pune-maharashtra-1858769) | MIT World Peace University, Pune, Maharashtra | India | 🏢 Onsite | — | 2027-02-11 | Unstop |
-| [Chakravyuh 2.0](https://unstop.com/competitions/chakravyuh-20-lal-bahadur-shastri-institute-of-management-1868695) | Lal Bahadur Shastri Institute of Management | India | 🏢 Onsite | — | 2027-01-18 | Unstop |
-| [AWS SBG SVSU Meetup 2027](https://unstop.com/conferences/aws-sbg-svsu-meetup-2027-aws-sbg-svsu-1868364) | AWS SBG SVSU | India | 🏢 Onsite | — | 2027-01-29 | Unstop |
-| [HackNovax'27](https://unstop.com/hackathons/hacknovax27-hacknovax27-saveetha-school-of-engineering-1864049) | SAVEETHA SCHOOL OF ENGINEERING | India | 🏢 Onsite | — | 2027-01-24 | Unstop |
-| [Quackathon - 24-Hour Coding Agent Hackathon by Produck](https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011) | Produck | India | 🏢 Onsite | — | 2027-01-06 | Unstop |
 
 ## Recently Expired
 

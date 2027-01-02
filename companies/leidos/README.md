@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Columbia, MD, Annapolis Junction, MD, Chesapeake, VA, Indianapolis, IN, Huntsville, AL
+- **Categories:** Fresher Job, Internship
+- **Locations:** Chesapeake, VA, Remote in USA, Shiloh, IL, Odenton, MD, Indianapolis, IN, Annapolis Junction, MD, Huntsville, AL
 
 ## Current Opportunities
 

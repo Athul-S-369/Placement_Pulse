@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** San Jose, CA, Jacksonville, FL, Alpharetta, GA, Chicago, IL, Thousand Oaks, CA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Plainview, NY, Broomfield, CO, Thousand Oaks, CA, Jacksonville, FL, Chicago, IL
 
 ## Current Opportunities
 

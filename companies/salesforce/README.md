@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Hackathon, Internship, Fresher Job
-- **Locations:** Indianapolis, IN, Chicago, IL, Remote / Various, Indianapolis, IN, India, Palo Alto, CA, Seattle, WA, Indianapolis, IN, SF, Dallas, TX, Bellevue, WA
+- **Categories:** Fresher Job, Internship, Hackathon
+- **Locations:** Indianapolis, IN, Dallas, TX, Remote / Various, Palo Alto, CA, SF, Bellevue, WA, Seattle, WA, India, London, UK
 
 ## Current Opportunities
 

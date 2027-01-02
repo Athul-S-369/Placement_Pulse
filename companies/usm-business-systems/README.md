@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** Chicago, IL, Alexandria, VA, Rochester, MI, Washington, DC, California City, CA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Chantilly, VA, Westminster, CO, Manassas, VA, Augusta, ME, El Segundo, CA
 
 ## Current Opportunities
 

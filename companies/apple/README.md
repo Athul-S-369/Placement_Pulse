@@ -4,8 +4,8 @@
 
 ## Overview
 
-- **Categories:** Internship, Fresher Job
-- **Locations:** San Jose, CA, Cupertino, CA, Austin, TX, Santa Clara, CA, San Diego, CA
+- **Categories:** Fresher Job, Internship
+- **Locations:** Cambridge, MA, Cupertino, CA, San Diego, CA, Lafayette, KS, Morrisville, NC
 
 ## Current Opportunities
 
